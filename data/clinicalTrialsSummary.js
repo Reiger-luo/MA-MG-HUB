@@ -1,7 +1,7 @@
 window.MG_CLINICAL_TRIALS_SUMMARY = {
   "meta": {
-    "generated_at": "2026-11-22",
-    "total_count": 490,
+    "generated_at": "2026-11-29",
+    "total_count": 491,
     "sources_order": [
       "ClinicalTrials.gov",
       "ChiCTR",
@@ -10,15 +10,15 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
   },
   "pipeline_matrix_count": 142,
   "recruiting_count": 129,
-  "recent_registration_count": 47,
+  "recent_registration_count": 48,
   "leading_mechanism": {
     "label": "B细胞/抗CD19/CD20",
-    "count": 78
+    "count": 77
   },
   "source_counts": [
     {
       "source": "ClinicalTrials.gov",
-      "count": 319,
+      "count": 320,
       "mode": "cache"
     },
     {
@@ -34,8 +34,8 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
   ],
   "source_updates": {
     "ClinicalTrials.gov": {
-      "updated_at": "2026-11-22",
-      "revision": "semantic-v1:430a86f2352bad8bde7a542aa62567d82692f1694f10713eb2843ec29d87b0a0",
+      "updated_at": "2026-11-29",
+      "revision": "semantic-v1:89771640d3dd1382ac18fce89c0ff47ecde261b55e82d0bcc5128c6200e3b6ca",
       "mode": "cache"
     },
     "ChiCTR": {
@@ -44,8 +44,8 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
       "mode": "live"
     },
     "ChinaDrugTrials": {
-      "updated_at": "2026-11-22",
-      "revision": "semantic-v1:9f88a36132a0002474442a6c184aabac23d9607cba4deabaf18f29111e833fbc",
+      "updated_at": "2026-11-29",
+      "revision": "semantic-v1:fff82eb959bf1cdc4326efde90dd2571e83cab39c600827c72e88dafbdf5678d",
       "mode": "live_crawl"
     }
   },
@@ -57,44 +57,111 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
     },
     {
       "title": "药物机制热点",
-      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 78 项。",
+      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 77 项。",
       "tag": "药物分类"
     },
     {
       "title": "近 6 个月新登记",
-      "detail": "截至 2026-11-22，近 6 个月登记 47 项试验。",
+      "detail": "截至 2026-11-29，近 6 个月登记 48 项试验。",
       "tag": "近期登记"
     }
   ],
   "weekly_changes": {
     "schema_version": "1.0",
     "source": "ClinicalTrials.gov",
-    "generated_at": "2026-11-22",
+    "generated_at": "2026-11-29",
     "previous_snapshot_at": "2026-11-22",
     "comparison_available": true,
     "window_days": 7,
-    "window_start": "2026-11-15",
-    "added_count": 0,
-    "status_change_count": 0,
+    "window_start": "2026-11-22",
+    "added_count": 1,
+    "status_change_count": 1,
     "results_posted_count": 0,
-    "updated_count": 0,
+    "updated_count": 1,
     "removed_count": 0,
-    "added": [],
-    "status_changes": [],
+    "added": [
+      {
+        "registry_id": "NCT07954102",
+        "title": "Single-center Retrospective Study of Patients Presenting With Myasthenic Crisis Admitted to the Medical Intensive Care Unit at Nice University Hospital Between December 2009 and September 2026",
+        "first_post_date": "2026-11-23",
+        "url": "https://clinicaltrials.gov/study/NCT07954102",
+        "drug_name": "",
+        "phase_label": "未标注"
+      }
+    ],
+    "status_changes": [
+      {
+        "registry_id": "NCT05451212",
+        "title": "A Phase 1, Open-label, Safety and Dose-finding Study of Autologous Muscle-specific Tyrosine Kinase Chimeric Autoantibody Receptor T Cells (MuSK-CAART) in Subjects With Anti-MuSK-antibody-positive Myasthenia Gravis",
+        "from_status": "COMPLETED",
+        "to_status": "ACTIVE_NOT_RECRUITING",
+        "from_label": "已完成",
+        "to_label": "进行中",
+        "updated_date": "2026-11-25",
+        "url": "https://clinicaltrials.gov/study/NCT05451212",
+        "change_summary": "状态：已完成 → 进行中",
+        "drug_name": "MuSK-CAART",
+        "phase_label": "Phase 1"
+      }
+    ],
     "results_posted": [],
-    "updated": [],
+    "updated": [
+      {
+        "registry_id": "NCT06987539",
+        "title": "A Phase 2 Open-label Multicenter Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety and Tolerability of Inebilizumab in Children From 2 Years to Less Than 18 Years of Age With Generalized Myasthenia Gravis (gMG)",
+        "updated_date": "2026-11-27",
+        "url": "https://clinicaltrials.gov/study/NCT06987539",
+        "change_summary": "其他字段更新",
+        "drug_name": "Inebilizumab (伊奈利珠单抗)",
+        "phase_label": "Phase 2"
+      }
+    ],
     "removed": [],
-    "candidate_changes": []
+    "candidate_changes": [
+      {
+        "event_type": "added",
+        "registry_id": "NCT07954102",
+        "title": "Single-center Retrospective Study of Patients Presenting With Myasthenic Crisis Admitted to the Medical Intensive Care Unit at Nice University Hospital Between December 2009 and September 2026",
+        "first_post_date": "2026-11-23",
+        "url": "https://clinicaltrials.gov/study/NCT07954102",
+        "drug_name": "",
+        "phase_label": "未标注"
+      },
+      {
+        "event_type": "status_change",
+        "registry_id": "NCT05451212",
+        "title": "A Phase 1, Open-label, Safety and Dose-finding Study of Autologous Muscle-specific Tyrosine Kinase Chimeric Autoantibody Receptor T Cells (MuSK-CAART) in Subjects With Anti-MuSK-antibody-positive Myasthenia Gravis",
+        "from_status": "COMPLETED",
+        "to_status": "ACTIVE_NOT_RECRUITING",
+        "from_label": "已完成",
+        "to_label": "进行中",
+        "updated_date": "2026-11-25",
+        "url": "https://clinicaltrials.gov/study/NCT05451212",
+        "change_summary": "状态：已完成 → 进行中",
+        "drug_name": "MuSK-CAART",
+        "phase_label": "Phase 1"
+      },
+      {
+        "event_type": "updated",
+        "registry_id": "NCT06987539",
+        "title": "A Phase 2 Open-label Multicenter Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety and Tolerability of Inebilizumab in Children From 2 Years to Less Than 18 Years of Age With Generalized Myasthenia Gravis (gMG)",
+        "updated_date": "2026-11-27",
+        "url": "https://clinicaltrials.gov/study/NCT06987539",
+        "change_summary": "其他字段更新",
+        "drug_name": "Inebilizumab (伊奈利珠单抗)",
+        "phase_label": "Phase 2"
+      }
+    ]
   },
   "trial_insights": {
     "population_distribution": [
       {
         "label": "含成人",
-        "count": 348
+        "count": 349
       },
       {
         "label": "含老年",
-        "count": 331
+        "count": 332
       },
       {
         "label": "含儿童/青少年",
@@ -104,7 +171,7 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
     "phase_concentration": [
       {
         "label": "未标注",
-        "count": 241
+        "count": 243
       },
       {
         "label": "Phase 3",
@@ -112,7 +179,7 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
       },
       {
         "label": "Phase 2",
-        "count": 49
+        "count": 48
       },
       {
         "label": "Phase 1",
@@ -136,7 +203,7 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
       }
     ],
     "recent_registrations": {
-      "count": 47,
+      "count": 48,
       "top_drugs": [
         {
           "label": "溴吡斯的明片",
@@ -154,7 +221,7 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
       "top_phases": [
         {
           "label": "未标注",
-          "count": 26
+          "count": 27
         },
         {
           "label": "Phase 2",

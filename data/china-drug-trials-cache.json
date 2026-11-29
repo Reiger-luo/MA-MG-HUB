@@ -3,7 +3,7 @@
   "source": "ChinaDrugTrials.org.cn",
   "source_url": "https://www.chinadrugtrials.org.cn/",
   "mode": "live_crawl",
-  "generated_at": "2026-11-22T21:03:17.515402+00:00",
+  "generated_at": "2026-11-29T21:01:50.257233+00:00",
   "query": "重症肌无力",
   "total": 52,
   "inputs": [
@@ -111,7 +111,7 @@
       "first_enrollment_date": "国内：2026-09-01；",
       "completion_date": "国内：登记人暂未填写该信息；",
       "enrollment_target": "国内: 20 ；",
-      "enrollment_actual": "国内: 6 ；"
+      "enrollment_actual": "国内: 10 ；"
     },
     {
       "registry": "ChinaDrugTrials",

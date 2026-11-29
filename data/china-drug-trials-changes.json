@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "ChinaDrugTrials.org.cn",
-  "generated_at": "2026-11-22T21:03:17.515402+00:00",
+  "generated_at": "2026-11-29T21:01:50.257233+00:00",
   "inputs": [
     {
       "name": "cde-live-crawl",
@@ -11,12 +11,22 @@
   "old_count": 52,
   "new_count": 52,
   "added_count": 0,
-  "updated_count": 0,
+  "updated_count": 1,
   "removed_count": 0,
   "enriched_count": 0,
-  "unchanged_count": 52,
+  "unchanged_count": 51,
   "added": [],
-  "updated": [],
+  "updated": [
+    {
+      "registry_id": "CTR20262539",
+      "changes": {
+        "enrollment_actual": {
+          "before": "国内: 6 ；",
+          "after": "国内: 10 ；"
+        }
+      }
+    }
+  ],
   "removed": [],
   "enriched": []
 }

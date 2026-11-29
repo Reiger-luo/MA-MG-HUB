@@ -1,7 +1,7 @@
 window.MG_CLINICAL_TRIALS_DATA = {
   "meta": {
-    "generated_at": "2026-11-22",
-    "total_count": 490,
+    "generated_at": "2026-11-29",
+    "total_count": 491,
     "sources_order": [
       "ClinicalTrials.gov",
       "ChiCTR",
@@ -16,12 +16,12 @@ window.MG_CLINICAL_TRIALS_DATA = {
     },
     {
       "title": "药物机制热点",
-      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 78 项。",
+      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 77 项。",
       "tag": "药物分类"
     },
     {
       "title": "近 6 个月新登记",
-      "detail": "截至 2026-11-22，近 6 个月登记 47 项试验。",
+      "detail": "截至 2026-11-29，近 6 个月登记 48 项试验。",
       "tag": "近期登记"
     }
   ],
@@ -2756,13 +2756,13 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "name": "Descartes-08",
       "highest_phase_label": "Phase 3",
       "stage_number": 3,
-      "study_count": 2,
-      "status_summary": "招募 0 · 进行 2 · 完成 0",
+      "study_count": 1,
+      "status_summary": "招募 0 · 进行 1 · 完成 0",
       "sponsors": [
         "Cartesian Therapeutics"
       ],
       "sources": {
-        "ClinicalTrials.gov": 2
+        "ClinicalTrials.gov": 1
       },
       "key_trial": {
         "registry": "ClinicalTrials.gov",
@@ -2771,19 +2771,6 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "url": "https://clinicaltrials.gov/study/NCT06799247"
       },
       "trials": [
-        {
-          "registry": "ClinicalTrials.gov",
-          "registry_id": "NCT04146051",
-          "title": "Descartes-08 CAR-T Cells in Generalized Myasthenia Gravis (MG)",
-          "status_label": "进行中",
-          "status_class": "active",
-          "phase_label": "Phase 2",
-          "start_date": "2019-12-04",
-          "readout_date": "2026-01-05",
-          "completion_date": "2026-09-30",
-          "sponsor": "Cartesian Therapeutics",
-          "url": "https://clinicaltrials.gov/study/NCT04146051"
-        },
         {
           "registry": "ClinicalTrials.gov",
           "registry_id": "NCT06799247",
@@ -2799,19 +2786,13 @@ window.MG_CLINICAL_TRIALS_DATA = {
         }
       ],
       "timeline": {
-        "start": "2019-12-04",
+        "start": "2025-05-06",
         "readout": "2026-12-30",
         "completion": "2027-09-30"
       },
-      "first_registered": "2019-10-31",
+      "first_registered": "2025-01-29",
       "latest_registered": "2025-01-29",
-      "linked_registries": [
-        {
-          "registry": "ClinicalTrials.gov",
-          "registry_id": "NCT06381284",
-          "url": "https://clinicaltrials.gov/study/NCT06381284"
-        }
-      ]
+      "linked_registries": []
     },
     {
       "drug_class": "B细胞/抗CD19/CD20",
@@ -3940,7 +3921,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "highest_phase_label": "Phase 1",
       "stage_number": 1,
       "study_count": 1,
-      "status_summary": "招募 0 · 进行 0 · 完成 1",
+      "status_summary": "招募 0 · 进行 1 · 完成 0",
       "sponsors": [
         "Cabaletta Bio"
       ],
@@ -3958,20 +3939,20 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ClinicalTrials.gov",
           "registry_id": "NCT05451212",
           "title": "Open-label Study to Evaluate the Safety of Various Dosing Regimens of MuSK-CAART for MuSK Myasthenia Gravis",
-          "status_label": "已完成",
-          "status_class": "completed",
+          "status_label": "进行中",
+          "status_class": "active",
           "phase_label": "Phase 1",
           "start_date": "2022-11-23",
-          "readout_date": "2025-07-24",
-          "completion_date": "2025-07-24",
+          "readout_date": "",
+          "completion_date": "",
           "sponsor": "Cabaletta Bio",
           "url": "https://clinicaltrials.gov/study/NCT05451212"
         }
       ],
       "timeline": {
         "start": "2022-11-23",
-        "readout": "2025-07-24",
-        "completion": "2025-07-24"
+        "readout": "",
+        "completion": ""
       },
       "first_registered": "2022-07-11",
       "latest_registered": "2022-07-11",
@@ -9285,9 +9266,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ClinicalTrials.gov",
       "meta": {
-        "generated_at": "2026-11-22",
+        "generated_at": "2026-11-29",
         "mode": "cache",
-        "revision": "semantic-v1:430a86f2352bad8bde7a542aa62567d82692f1694f10713eb2843ec29d87b0a0"
+        "revision": "semantic-v1:89771640d3dd1382ac18fce89c0ff47ecde261b55e82d0bcc5128c6200e3b6ca"
       },
       "records": [
         {
@@ -11162,34 +11143,6 @@ window.MG_CLINICAL_TRIALS_DATA = {
         },
         {
           "registry": "ClinicalTrials.gov",
-          "registry_id": "NCT04146051",
-          "title": "Descartes-08 CAR-T Cells in Generalized Myasthenia Gravis (MG)",
-          "url": "https://clinicaltrials.gov/study/NCT04146051",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "status_label": "进行中",
-          "status_class": "active",
-          "drug_class": "B细胞/抗CD19/CD20",
-          "drug_name": "Descartes-08",
-          "drug_names": [
-            "Descartes-08"
-          ],
-          "indication": "重症肌无力",
-          "phase_label": "Phase 2",
-          "sponsor": "Cartesian Therapeutics",
-          "start_date": "2019-12-04",
-          "readout_date": "2026-01-05",
-          "completion_date": "2026-09-30",
-          "registered_date": "2019-10-31",
-          "linked_registries": [
-            {
-              "registry": "ClinicalTrials.gov",
-              "registry_id": "NCT06381284",
-              "url": "https://clinicaltrials.gov/study/NCT06381284"
-            }
-          ]
-        },
-        {
-          "registry": "ClinicalTrials.gov",
           "registry_id": "NCT04158661",
           "title": "Influence of Minimally Invasive Thymectomy on the Subsequent Clinical Course of Myasthenia Gravis",
           "url": "https://clinicaltrials.gov/study/NCT04158661",
@@ -12356,9 +12309,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry_id": "NCT05451212",
           "title": "Open-label Study to Evaluate the Safety of Various Dosing Regimens of MuSK-CAART for MuSK Myasthenia Gravis",
           "url": "https://clinicaltrials.gov/study/NCT05451212",
-          "status": "COMPLETED",
-          "status_label": "已完成",
-          "status_class": "completed",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "status_label": "进行中",
+          "status_class": "active",
           "drug_class": "B细胞/抗CD19/CD20",
           "drug_name": "MuSK-CAART",
           "drug_names": [
@@ -12368,8 +12321,8 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "phase_label": "Phase 1",
           "sponsor": "Cabaletta Bio",
           "start_date": "2022-11-23",
-          "readout_date": "2025-07-24",
-          "completion_date": "2025-07-24",
+          "readout_date": "2027-07",
+          "completion_date": "2027-07",
           "registered_date": "2022-07-11",
           "linked_registries": []
         },
@@ -13304,6 +13257,32 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "completion_date": "2026-12-01",
           "registered_date": "2024-04-17",
           "linked_registries": []
+        },
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT06381284",
+          "title": "Expediting Myasthenia Gravis (MG) Diagnostic Evaluation: A Novel, Proof-of-Concept for Undiagnosed, Symptomatic Patients That Uses Social Media Targeting and Self-Assessment",
+          "url": "https://clinicaltrials.gov/study/NCT06381284",
+          "status": "COMPLETED",
+          "status_label": "已完成",
+          "status_class": "completed",
+          "drug_class": "其他",
+          "drug_name": "",
+          "drug_names": [],
+          "indication": "重症肌无力",
+          "phase_label": "未标注",
+          "sponsor": "ZS Associates",
+          "start_date": "2024-03-28",
+          "readout_date": "2025-03-03",
+          "completion_date": "2025-03-03",
+          "registered_date": "2024-04-24",
+          "linked_registries": [
+            {
+              "registry": "ClinicalTrials.gov",
+              "registry_id": "NCT04146051",
+              "url": "https://clinicaltrials.gov/study/NCT04146051"
+            }
+          ]
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -16095,6 +16074,26 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "completion_date": "2029-03-20",
           "registered_date": "2026-11-16",
           "linked_registries": []
+        },
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT07954102",
+          "title": "CRISE-MG Single-center Retrospective Study of Patients Presenting With Myasthenic Crisis Admitted to the Medical Intensive Care",
+          "url": "https://clinicaltrials.gov/study/NCT07954102",
+          "status": "NOT_YET_RECRUITING",
+          "status_label": "尚未招募",
+          "status_class": "recruiting",
+          "drug_class": "其他",
+          "drug_name": "",
+          "drug_names": [],
+          "indication": "重症肌无力",
+          "phase_label": "未标注",
+          "sponsor": "Centre Hospitalier Universitaire de Nice",
+          "start_date": "2026-12-01",
+          "readout_date": "2026-12-31",
+          "completion_date": "2027-01-31",
+          "registered_date": "2026-11-23",
+          "linked_registries": []
         }
       ]
     },
@@ -18670,10 +18669,10 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ChinaDrugTrials",
       "meta": {
-        "generated_at": "2026-11-22",
+        "generated_at": "2026-11-29",
         "mode": "live_crawl",
         "warning": "",
-        "revision": "semantic-v1:9f88a36132a0002474442a6c184aabac23d9607cba4deabaf18f29111e833fbc"
+        "revision": "semantic-v1:fff82eb959bf1cdc4326efde90dd2571e83cab39c600827c72e88dafbdf5678d"
       },
       "records": [
         {
