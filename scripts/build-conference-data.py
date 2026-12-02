@@ -225,12 +225,12 @@ FUTURE_MEETINGS = [
         "url": "https://www.aanem.org/meetings/future-annual-meetings",
     },
     {
-        "meeting": "MGFA National Patient Conference 2027",
+        "meeting": "MGFA Scientific Session 2027（随 AANEM 年会）",
         "organization": "MGFA",
-        "date": "2027-04-11 至 2027-04-13",
-        "location": "Huntington Beach, California",
-        "status": "75 周年患者大会已定档；Scientific Session 通常随 AANEM 年会举办，2027 日程待官网公布",
-        "url": "https://myasthenia.org/events/2027-mgfa-national-patient-conference",
+        "date": "随 AANEM 2027（2027-10-27 至 10-30）",
+        "location": "San Antonio, Texas（随 AANEM 2027）",
+        "status": "学术专场，随 AANEM 年会举办、摘要经 AANEM 提交；专场具体日期与 2027 投稿细则待官网公布",
+        "url": "https://myasthenia.org/events/2026-scientific-session",
     },
 ]
 
