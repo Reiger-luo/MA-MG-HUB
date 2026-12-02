@@ -203,7 +203,8 @@ def collect_mg_trials(
             "indication": row["indication"],
             "status": _clean(row["status_raw"]),
             "status_raw": _clean(row["status_raw"]),
-            "official_url": f"https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword={row['registry_id']}",
+            # 用详情页 id 直达该试验；旧的 searchlistpage?keyword= 链接已失效（404）。
+            "official_url": f"https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id={row['detail_id']}",
         }
         if with_detail:
             try:

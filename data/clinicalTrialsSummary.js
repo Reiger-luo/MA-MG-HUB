@@ -45,7 +45,7 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
     },
     "ChinaDrugTrials": {
       "updated_at": "2026-11-29",
-      "revision": "semantic-v1:fff82eb959bf1cdc4326efde90dd2571e83cab39c600827c72e88dafbdf5678d",
+      "revision": "semantic-v1:26a1db1786995cb3c47c9c0f2ef713714197bf0546ea3afdceb88eabf91c618c",
       "mode": "live_crawl"
     }
   },

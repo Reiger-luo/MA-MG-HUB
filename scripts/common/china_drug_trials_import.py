@@ -271,9 +271,10 @@ def normalize_export_records(raw_records: Iterable[dict[str, Any]]) -> list[dict
         if not record["registry_id"] or not record["title"] or not _is_mg_record(record):
             continue
         if not record.get("official_url"):
+            # searchlistpage.dhtml 已下线（404）；prosearch 是平台现用的查询入口。
             record["official_url"] = (
                 "https://www.chinadrugtrials.org.cn/"
-                "clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword="
+                "clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword="
                 + record["registry_id"]
             )
         by_id[record["registry_id"]] = record

@@ -230,7 +230,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "argenx BV/ 再鼎医药（上海）有限公司/ Patheon Italia S.p.A.",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20211805"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20211805"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -243,7 +243,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "argenx BV/ 再鼎医药（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20211952"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20211952"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -256,7 +256,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "argenx BV/ 再鼎医药（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ 初级包装厂：Vetter Pharma-Fertigung GmbH & Co. KG；次级包装厂：Vetter Pharma-Fertigung GmbH & Co. KG",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240846"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240846"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -269,7 +269,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "argenx BV/ 再鼎医药（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20243878"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243878"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -282,7 +282,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "argenx BV/ 再鼎医药（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244895"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244895"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -678,7 +678,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20254130",
         "title": "在中国全身型重症肌无力成人受试者中评价罗泽利昔珠单抗有效性和安全性的IV期研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20254130"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20254130"
       },
       "trials": [
         {
@@ -692,7 +692,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "UCB, Inc./ 优时比贸易（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ UCB Pharma SA",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20254130"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20254130"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -705,7 +705,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "UCB Pharma S.A./ 优时比贸易（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ UCB Pharma SA",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262520"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262520"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -718,7 +718,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "UCB Pharma S.A./ 优时比贸易（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ UCB Pharma SA",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262521"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262521"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -947,7 +947,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "和铂医药(广州)有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20201048"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20201048"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -960,7 +960,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "和铂医药(广州)有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20212099"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212099"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -973,7 +973,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Harbour BioMed Therapeutics Limited/ 和铂医药（苏州）有限公司/ Samsung Biologics Co., Ltd.",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220701"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220701"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1070,7 +1070,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20212693",
         "title": "Nipocalimab IV 输注给药治疗全身型重症肌无力成人受试者的疗效和安全性研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20212693"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212693"
       },
       "trials": [
         {
@@ -1084,7 +1084,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Janssen Research & Development, LLC/ 强生（中国）投资有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ Janssen R&D, a Division of Janssen Pharmaceutica, NV；Catalent CTS, LLC；Catalent Pharma Solutions, LLC；Catalent Germany Schorndorf GmbH；Fisher Clinical Services UK；Fisher Clinical Services；Fisher Clinical Services (Allentown)/ Janssen Pharmaceutica NV, Division of Janssen Research and Development；Fisher Clinical Services, Inc.；Fisher Clinical Services UK Limited；Fisher Clinical Services GmbH",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20212693"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212693"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -1097,7 +1097,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Janssen Research & Development, LLC/ 强生（中国）投资有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ Janssen R&D, a Division of Janssen Pharmaceutica, NV；Catalent CTS, LLC；Catalent Pharma Solutions, LLC；Catalent Germany Schorndorf GmbH；Fisher Clinical Services UK；Fisher Clinical Services；Fisher Clinical Services (Allentown)",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20213446"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20213446"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1294,7 +1294,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Alexion Europe SAS/ 阿斯利康全球研发（中国）有限公司/ Alexion Pharma International Operations Limited, Alexion Athlone Manufacturing Facility (AAMF)",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262539"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=90b6ca6dbba040fbbd16eeab8e9e1b06"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1580,7 +1580,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20244003",
         "title": "依库珠单抗治疗中国难治性全身型重症肌无力（gMG）受试者的研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244003"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244003"
       },
       "trials": [
         {
@@ -1620,7 +1620,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operation Unlimited Company (APIOUC)/ Alexion Pharma International Operations Unlimited Company (APIOUC)",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244003"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244003"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1716,7 +1716,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20232711",
         "title": "ALXN1720治疗全身型重症肌无力成人患者",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20232711"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232711"
       },
       "trials": [
         {
@@ -1730,7 +1730,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "不适用/ 阿斯利康全球研发（中国）有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20232711"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232711"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1787,7 +1787,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20241295",
         "title": "一项旨在全身型重症肌无力患者中评价Pozelimab和Cemdisiran联合治疗以及Cemdisiran单药治疗的安全性和有效性的研究。",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20241295"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241295"
       },
       "trials": [
         {
@@ -1801,7 +1801,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Regeneron Pharmaceuticals, Inc./ 再鼎医药（上海）有限公司/ Curia (Scotland) Limited",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20241295"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241295"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1828,7 +1828,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20241294",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20241294"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241294"
         }
       ]
     },
@@ -2060,7 +2060,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20263476",
         "title": "CG001 注射液在全身型重症肌无力（gMG）患者中的安全性、耐受性、有效性和药代动力学/药效动力学特征",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263476"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263476"
       },
       "trials": [
         {
@@ -2074,7 +2074,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海康景生物医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263476"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263476"
         }
       ],
       "timeline": {
@@ -2191,7 +2191,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20263335",
         "title": "一项评估EA5人源化单抗在成人抗AChR抗体阳性全身型重症肌无力患者中多次给药的安全性、耐受性、药代动力学、药效学和初步有效性的开放、剂量递增的 Ib 期临床试验",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263335"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263335"
       },
       "trials": [
         {
@@ -2205,7 +2205,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海览屹医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263335"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263335"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -2343,7 +2343,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "荣昌生物制药（烟台）有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20230297"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20230297"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -2356,7 +2356,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "荣昌生物制药（烟台）有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20255007"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255007"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -2369,7 +2369,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Vor Biopharma Inc./ 荣昌生物制药（烟台）股份有限公司/ Patheon Italia S.p.A./ Fisher Clinical Services GmbH",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262341"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262341"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -2474,7 +2474,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20253415",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20253415"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20253415"
         }
       ]
     },
@@ -2699,7 +2699,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20210474",
         "title": "一项在成年重症肌无力患者中评价INEBILIZUMAB疗效和安全性的随机、双盲、多中心、安慰剂对照、Ⅲ期研究（含一个开放标签期）",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20210474"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20210474"
       },
       "trials": [
         {
@@ -2713,7 +2713,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Viela Bio, Inc./ MedImmune Pharma, BV/ 杭州泰格医药科技股份有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20210474"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20210474"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -2813,7 +2813,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20240865",
         "title": "B007治疗全身型重症肌无力的II/III期临床研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240865"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240865"
       },
       "trials": [
         {
@@ -2827,7 +2827,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海上药交联医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240865"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240865"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -2971,7 +2971,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20200317",
         "title": "泰爱治疗全身型重症肌无力患者的临床试验",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20200317"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20200317"
       },
       "trials": [
         {
@@ -2985,7 +2985,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "荣昌生物制药（烟台）有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20200317"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20200317"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -3172,7 +3172,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "长春金赛药业有限责任公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20264227"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20264227"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -3374,7 +3374,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海坦蒂生物医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252892"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252892"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -3518,7 +3518,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "河北森朗生物科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20253934"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20253934"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -3618,7 +3618,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20244175",
         "title": "SYS6020注射液（一种针对表达BCMA抗原的B细胞和浆细胞的细胞治疗）在难治性全身型重症肌无力患者中的临床I期研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244175"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244175"
       },
       "trials": [
         {
@@ -3632,7 +3632,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "石药集团中奇制药技术（石家庄）有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244175"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244175"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -4421,7 +4421,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20220092",
         "title": "评价萨特利珠单抗对比安慰剂在全身型重症肌无力治疗的有效性、安全性、药代动力学和药效学的III 期、随机、双盲、 安慰剂对照、多中心研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220092"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220092"
       },
       "trials": [
         {
@@ -4435,7 +4435,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "F. Hoffmann-La Roche Ltd/ 罗氏（中国）投资有限公司/ Chugai Pharma Manufacturing Co., Ltd.",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220092"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220092"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -4632,7 +4632,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "安斯泰来制药（中国）有限公司/ Astellas Pharma Co. Limited/ Astellas Ireland Co., Ltd.",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20132669"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20132669"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -4731,7 +4731,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "浙江奥托康制药集团股份有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20190650"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20190650"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -4744,7 +4744,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海上药信谊药厂有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20221213"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20221213"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -5345,7 +5345,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20243857",
         "title": "新型克拉屈滨口服制剂与安慰剂相比治疗全身型重症肌无力试验参与者的有效性和安全性",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20243857"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243857"
       },
       "trials": [
         {
@@ -5359,7 +5359,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Merck Healthcare KGaA/ 默克雪兰诺（北京）医药研发有限公司/ Almac Pharma Services Limited/ Fisher Clinical Services GmbH",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20243857"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243857"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -5403,7 +5403,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20252589",
         "title": "在全身型重症肌无力患者中评价LOU064的疗效、安全性和耐受性的随机、双盲、安慰剂对照III期研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252589"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252589"
       },
       "trials": [
         {
@@ -5417,7 +5417,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "不适用/ 诺华（中国）生物医学研究有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252589"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252589"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -5461,7 +5461,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20220329",
         "title": "Tolebrutinib（SAR442168）片在成人全身型重症肌无力受试者中的有效性和安全性",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220329"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220329"
       },
       "trials": [
         {
@@ -5475,7 +5475,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司/ sanofi-aventis Recherche & Développement; Sanofi Winthrop Industrie/ sanofi-aventis Recherche & Développement; Sanofi Winthrop Industrie; Creapharm Clinical Supplies",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220329"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220329"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -6258,7 +6258,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海上药中西制药有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20213266"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20213266"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6271,7 +6271,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Alvogen, Inc./ 北京罕友医药科技有限公司/ Norwich Pharmaceuticals Inc",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20230340"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20230340"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6284,7 +6284,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海上药中西制药有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20232530"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232530"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6297,7 +6297,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "吉林省博大伟业制药有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240187"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240187"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6310,7 +6310,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "吉林省博大伟业制药有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20242481"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20242481"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6323,7 +6323,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "四川科瑞德制药股份有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252198"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252198"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6336,7 +6336,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "四川科瑞德制药股份有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252199"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252199"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6349,7 +6349,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "成都明德至远医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262306"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262306"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6362,7 +6362,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海上药中西制药有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262309"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262309"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -6570,7 +6570,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20255231",
         "title": "石杉碱甲口服溶液与石杉碱甲注射液药代动力学比较研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20255231"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255231"
       },
       "trials": [
         {
@@ -6584,7 +6584,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "万邦德制药集团有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20255231"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255231"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -6597,7 +6597,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "万邦德制药集团有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263154"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263154"
         }
       ],
       "timeline": {
@@ -6626,7 +6626,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20182086",
         "title": "依酚氯铵注射液人体药代动力学、安全性和有效性研究",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20182086"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20182086"
       },
       "trials": [
         {
@@ -6640,7 +6640,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "济南博世医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20182086"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20182086"
         }
       ],
       "timeline": {
@@ -7013,7 +7013,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20262007",
         "title": "SHR-2173注射液治疗重症肌无力的II期临床试验",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262007"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262007"
       },
       "trials": [
         {
@@ -7027,7 +7027,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "广东恒瑞医药有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262007"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262007"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -18679,7 +18679,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20132669",
           "title": "评价他克莫司对激素耐受重症肌无力的III期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20132669",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20132669",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18701,7 +18701,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20182086",
           "title": "依酚氯铵注射液人体药代动力学、安全性和有效性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20182086",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20182086",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -18723,7 +18723,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20190650",
           "title": "硫唑嘌呤片在健康受试者中的空腹生物等效性试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20190650",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20190650",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18745,7 +18745,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20200317",
           "title": "泰爱治疗全身型重症肌无力患者的临床试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20200317",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20200317",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18767,7 +18767,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20201048",
           "title": "HBM9161注射液对全身型重症肌无力患者的研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20201048",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20201048",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18789,7 +18789,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20210474",
           "title": "一项在成年重症肌无力患者中评价INEBILIZUMAB疗效和安全性的随机、双盲、多中心、安慰剂对照、Ⅲ期研究（含一个开放标签期）",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20210474",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20210474",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -18811,7 +18811,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20211805",
           "title": "Efgartigimod与rHuPH20在健康受试者中混合皮下给药的I期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20211805",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20211805",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18833,7 +18833,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20211952",
           "title": "Efgartigimod在健康受试者中静脉输注的I期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20211952",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20211952",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18855,7 +18855,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20212099",
           "title": "HBM9161皮下注射治疗全身型重症肌无力患者的有效性、安全性的多中心、随机、双盲、安慰剂对照、2/3 期运营无缝、成组序贯设计研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20212099",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212099",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18877,7 +18877,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20212693",
           "title": "Nipocalimab IV 输注给药治疗全身型重症肌无力成人受试者的疗效和安全性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20212693",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212693",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -18899,7 +18899,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20213266",
           "title": "溴吡斯的明缓释片生物等效性试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20213266",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20213266",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18921,7 +18921,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20213446",
           "title": "评价JNJ-80202135在中国健康成人中的药代动力学、安全性和耐受性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20213446",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20213446",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -18943,7 +18943,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20220092",
           "title": "评价萨特利珠单抗对比安慰剂在全身型重症肌无力治疗的有效性、安全性、药代动力学和药效学的III 期、随机、双盲、 安慰剂对照、多中心研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220092",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220092",
           "status": "TERMINATED",
           "status_label": "已终止",
           "status_class": "terminated",
@@ -18965,7 +18965,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20220329",
           "title": "Tolebrutinib（SAR442168）片在成人全身型重症肌无力受试者中的有效性和安全性",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220329",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220329",
           "status": "TERMINATED",
           "status_label": "已终止",
           "status_class": "terminated",
@@ -18987,7 +18987,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20220701",
           "title": "经HBM9161 (HL161)皮下注射治疗全身型重症肌无力患者的治疗期间安全性的开放标签长期扩展研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20220701",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220701",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19009,7 +19009,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20221213",
           "title": "硫唑嘌呤片人体生物等效性预试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20221213",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20221213",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19031,7 +19031,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20230297",
           "title": "泰爱治疗全身型重症肌无力患者的Ⅲ期临床试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20230297",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20230297",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19053,7 +19053,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20230340",
           "title": "溴吡斯的明片与溴吡斯的明缓释片人体药代动力学对比研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20230340",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20230340",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19075,7 +19075,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20232530",
           "title": "溴吡斯的明缓释片的单/多次给药的PK和安全性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20232530",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232530",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19097,7 +19097,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20232711",
           "title": "ALXN1720治疗全身型重症肌无力成人患者",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20232711",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232711",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -19119,7 +19119,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20240187",
           "title": "溴吡斯的明片人体生物等效性试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240187",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240187",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19141,7 +19141,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20240846",
           "title": "艾加莫德α注射液在中国成人全身型重症肌无力患者中的上市后4 期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240846",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240846",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -19163,7 +19163,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20240865",
           "title": "B007治疗全身型重症肌无力的II/III期临床研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20240865",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240865",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19185,7 +19185,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20241295",
           "title": "一项旨在全身型重症肌无力患者中评价Pozelimab和Cemdisiran联合治疗以及Cemdisiran单药治疗的安全性和有效性的研究。",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20241295",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241295",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -19205,7 +19205,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
             {
               "registry": "ChinaDrugTrials",
               "registry_id": "CTR20241294",
-              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20241294"
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241294"
             }
           ]
         },
@@ -19213,7 +19213,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20242481",
           "title": "溴吡斯的明片人体生物等效性试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20242481",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20242481",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19235,7 +19235,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20243185",
           "title": "一项在全身型重症肌无力参与者中比较伊普可泮与安慰剂的疗效、安全性和耐受性的研究。",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20243185",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243185",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19255,7 +19255,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20243857",
           "title": "新型克拉屈滨口服制剂与安慰剂相比治疗全身型重症肌无力试验参与者的有效性和安全性",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20243857",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243857",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19277,7 +19277,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20243878",
           "title": "一项在乙酰胆碱受体抗体血清阴性的全身型重症肌无力成人受试者中评价 Efgartigimod IV 的有效性和安全性的随机、双盲、安慰剂对照、III 期、平行组设计研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20243878",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243878",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -19299,7 +19299,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20244003",
           "title": "依库珠单抗治疗中国难治性全身型重症肌无力（gMG）受试者的研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244003",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244003",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19321,7 +19321,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20244175",
           "title": "SYS6020注射液（一种针对表达BCMA抗原的B细胞和浆细胞的细胞治疗）在难治性全身型重症肌无力患者中的临床I期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244175",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244175",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19343,7 +19343,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20244895",
           "title": "评价Efgartigimod PH20 SC给药治疗眼肌型重症肌无力成人受试者的有效性和安全性",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20244895",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244895",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -19365,7 +19365,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20252198",
           "title": "溴吡斯的明片在中国健康受试者中空腹状态下的人体生物等效性试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252198",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252198",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19387,7 +19387,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20252199",
           "title": "溴吡斯的明片在中国健康受试者中餐后状态下的人体生物等效性试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252199",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252199",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19409,7 +19409,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20252589",
           "title": "在全身型重症肌无力患者中评价LOU064的疗效、安全性和耐受性的随机、双盲、安慰剂对照III期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252589",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252589",
           "status": "TERMINATED",
           "status_label": "已终止",
           "status_class": "terminated",
@@ -19431,7 +19431,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20252892",
           "title": "Cizutamig在全身型重症肌无力（gMG）疾病的临床研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20252892",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252892",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19453,7 +19453,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20253934",
           "title": "S103治疗难治性全身型重症肌无力的I期临床研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20253934",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20253934",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19475,7 +19475,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20254130",
           "title": "在中国全身型重症肌无力成人受试者中评价罗泽利昔珠单抗有效性和安全性的IV期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20254130",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20254130",
           "status": "ACTIVE_NOT_RECRUITING",
           "status_label": "进行中",
           "status_class": "active",
@@ -19497,7 +19497,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20255007",
           "title": "泰它西普治疗眼肌型重症肌无力患者的Ⅲ期临床试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20255007",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255007",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19519,7 +19519,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20255231",
           "title": "石杉碱甲口服溶液与石杉碱甲注射液药代动力学比较研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20255231",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255231",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19541,7 +19541,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262007",
           "title": "SHR-2173注射液治疗重症肌无力的II期临床试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262007",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262007",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19563,7 +19563,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262306",
           "title": "溴吡斯的明片在中国健康试验参与者空腹状态下的单中心、随机、开放、两制剂、两周期、两序列、单次给药、交叉设计生物等效性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262306",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262306",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19585,7 +19585,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262309",
           "title": "溴吡斯的明片（60mg）在健康试验参与者中空腹给药条件下随机、开放、单剂量、两制剂、两序列、两周期、双交叉生物等效性预试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262309",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262309",
           "status": "COMPLETED",
           "status_label": "已完成",
           "status_class": "completed",
@@ -19607,7 +19607,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262341",
           "title": "一项在全身型重症肌无力患者中评价泰它西普疗效和安全性的III期、随机、双盲、安慰剂对照研究（含开放标签扩展期）",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262341",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262341",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19627,7 +19627,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
             {
               "registry": "ChinaDrugTrials",
               "registry_id": "CTR20253415",
-              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20253415"
+              "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20253415"
             }
           ]
         },
@@ -19635,7 +19635,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262520",
           "title": "一项在oMG研究参与者中评价罗泽利昔珠单抗有效性和安全性的III期研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262520",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262520",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19657,7 +19657,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262521",
           "title": "一项在oMG研究参与者中评价罗泽利昔珠单抗的长期安全性和有效性的开放标签、扩展研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262521",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262521",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19679,7 +19679,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262539",
           "title": "瑞利珠单抗在中国成人全身型重症肌无力患者中的有效性和安全性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20262539",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=90b6ca6dbba040fbbd16eeab8e9e1b06",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",
@@ -19701,7 +19701,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20263154",
           "title": "评估石杉碱甲口服溶液在健康试验参与者中的单中心、随机、双盲、多次给药、剂量递增的药代动力学研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263154",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263154",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19723,7 +19723,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20263335",
           "title": "一项评估EA5人源化单抗在成人抗AChR抗体阳性全身型重症肌无力患者中多次给药的安全性、耐受性、药代动力学、药效学和初步有效性的开放、剂量递增的 Ib 期临床试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263335",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263335",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19745,7 +19745,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20263476",
           "title": "CG001 注射液在全身型重症肌无力（gMG）患者中的安全性、耐受性、有效性和药代动力学/药效动力学特征",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20263476",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263476",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
@@ -19767,7 +19767,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20264227",
           "title": "GenSci136在重症肌无力患者中的Ib/II期临床试验",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistpage.dhtml?searchtype=keyword&keyword=CTR20264227",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20264227",
           "status": "NOT_YET_RECRUITING",
           "status_label": "尚未招募",
           "status_class": "recruiting",
