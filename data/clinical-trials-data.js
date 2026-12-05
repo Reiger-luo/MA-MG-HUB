@@ -1,7 +1,7 @@
 window.MG_CLINICAL_TRIALS_DATA = {
   "meta": {
-    "generated_at": "2026-11-29",
-    "total_count": 491,
+    "generated_at": "2026-12-02",
+    "total_count": 493,
     "sources_order": [
       "ClinicalTrials.gov",
       "ChiCTR",
@@ -16,12 +16,12 @@ window.MG_CLINICAL_TRIALS_DATA = {
     },
     {
       "title": "药物机制热点",
-      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 77 项。",
+      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 78 项。",
       "tag": "药物分类"
     },
     {
       "title": "近 6 个月新登记",
-      "detail": "截至 2026-11-29，近 6 个月登记 48 项试验。",
+      "detail": "截至 2026-12-02，近 6 个月登记 50 项试验。",
       "tag": "近期登记"
     }
   ],
@@ -32,7 +32,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "highest_phase_label": "Phase 4",
       "stage_number": 4,
       "study_count": 46,
-      "status_summary": "招募 20 · 进行 6 · 完成 12",
+      "status_summary": "招募 19 · 进行 6 · 完成 12",
       "sponsors": [
         "Affiliated Hospital of Zunyi Medical University",
         "BioSensics",
@@ -483,8 +483,8 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ClinicalTrials.gov",
           "registry_id": "NCT06688253",
           "title": "Intravenous Human IgG1 Fc Fragment (Efgartigimod) in Myasthenic Crisis",
-          "status_label": "尚未招募",
-          "status_class": "recruiting",
+          "status_label": "未知",
+          "status_class": "other",
           "phase_label": "Phase 4",
           "start_date": "2024-11-15",
           "readout_date": "2025-01-15",
@@ -1702,15 +1702,15 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "name": "Gefurulimab (戈鲁利单抗)",
       "highest_phase_label": "Phase 3",
       "stage_number": 3,
-      "study_count": 3,
-      "status_summary": "招募 1 · 进行 2 · 完成 0",
+      "study_count": 4,
+      "status_summary": "招募 2 · 进行 2 · 完成 0",
       "sponsors": [
         "Alexion Pharmaceuticals, Inc.",
         "不适用/ 阿斯利康全球研发（中国）有限公司"
       ],
       "sources": {
         "ChinaDrugTrials": 1,
-        "ClinicalTrials.gov": 2
+        "ClinicalTrials.gov": 3
       },
       "key_trial": {
         "registry": "ChinaDrugTrials",
@@ -1757,15 +1757,28 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "completion_date": "2029-01-23",
           "sponsor": "Alexion Pharmaceuticals, Inc.",
           "url": "https://clinicaltrials.gov/study/NCT06607627"
+        },
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT07968220",
+          "title": "A Study to Investigate Safety and Efficacy of Gefurulimab SC Compared With Placebo in Participants Aged ≥18 Years of Age With MGFA Class I MG",
+          "status_label": "尚未招募",
+          "status_class": "recruiting",
+          "phase_label": "Phase 3",
+          "start_date": "2026-12-15",
+          "readout_date": "2028-09-15",
+          "completion_date": "2029-01-01",
+          "sponsor": "Alexion Pharmaceuticals, Inc.",
+          "url": "https://clinicaltrials.gov/study/NCT07968220"
         }
       ],
       "timeline": {
         "start": "2022-11-21",
-        "readout": "2026-12-15",
+        "readout": "2028-09-15",
         "completion": "2029-01-23"
       },
       "first_registered": "2022-09-27",
-      "latest_registered": "2024-09-23",
+      "latest_registered": "2026-12-01",
       "linked_registries": []
     },
     {
@@ -2756,13 +2769,13 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "name": "Descartes-08",
       "highest_phase_label": "Phase 3",
       "stage_number": 3,
-      "study_count": 1,
-      "status_summary": "招募 0 · 进行 1 · 完成 0",
+      "study_count": 2,
+      "status_summary": "招募 0 · 进行 2 · 完成 0",
       "sponsors": [
         "Cartesian Therapeutics"
       ],
       "sources": {
-        "ClinicalTrials.gov": 1
+        "ClinicalTrials.gov": 2
       },
       "key_trial": {
         "registry": "ClinicalTrials.gov",
@@ -2771,6 +2784,19 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "url": "https://clinicaltrials.gov/study/NCT06799247"
       },
       "trials": [
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT04146051",
+          "title": "Descartes-08 CAR-T Cells in Generalized Myasthenia Gravis (MG)",
+          "status_label": "进行中",
+          "status_class": "active",
+          "phase_label": "Phase 2",
+          "start_date": "2019-12-04",
+          "readout_date": "2026-01-05",
+          "completion_date": "2026-09-30",
+          "sponsor": "Cartesian Therapeutics",
+          "url": "https://clinicaltrials.gov/study/NCT04146051"
+        },
         {
           "registry": "ClinicalTrials.gov",
           "registry_id": "NCT06799247",
@@ -2786,13 +2812,19 @@ window.MG_CLINICAL_TRIALS_DATA = {
         }
       ],
       "timeline": {
-        "start": "2025-05-06",
+        "start": "2019-12-04",
         "readout": "2026-12-30",
         "completion": "2027-09-30"
       },
-      "first_registered": "2025-01-29",
+      "first_registered": "2019-10-31",
       "latest_registered": "2025-01-29",
-      "linked_registries": []
+      "linked_registries": [
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT06381284",
+          "url": "https://clinicaltrials.gov/study/NCT06381284"
+        }
+      ]
     },
     {
       "drug_class": "B细胞/抗CD19/CD20",
@@ -2858,7 +2890,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "highest_phase_label": "Phase 2 / Phase 3",
       "stage_number": 2.5,
       "study_count": 2,
-      "status_summary": "招募 2 · 进行 0 · 完成 0",
+      "status_summary": "招募 1 · 进行 0 · 完成 0",
       "sponsors": [
         "Da, Yuwei, M.D.",
         "Zhongming Qiu"
@@ -2877,8 +2909,8 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ClinicalTrials.gov",
           "registry_id": "NCT06684184",
           "title": "Blinatumomab in Refractory Myasthenia Gravis (BLINA-MG)",
-          "status_label": "尚未招募",
-          "status_class": "recruiting",
+          "status_label": "未知",
+          "status_class": "other",
           "phase_label": "Phase 2 / Phase 3",
           "start_date": "2024-11-30",
           "readout_date": "2025-12-31",
@@ -3123,7 +3155,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "status_label": "招募中",
           "status_class": "recruiting",
           "phase_label": "Phase 2",
-          "start_date": "2026-11-01",
+          "start_date": "2026-12-01",
           "readout_date": "2028-07-01",
           "completion_date": "2030-01-01",
           "sponsor": "TG Therapeutics, Inc.",
@@ -3131,7 +3163,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         }
       ],
       "timeline": {
-        "start": "2026-11-01",
+        "start": "2026-12-01",
         "readout": "2028-07-01",
         "completion": "2030-01-01"
       },
@@ -9266,9 +9298,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ClinicalTrials.gov",
       "meta": {
-        "generated_at": "2026-11-29",
+        "generated_at": "2026-12-02",
         "mode": "cache",
-        "revision": "semantic-v1:89771640d3dd1382ac18fce89c0ff47ecde261b55e82d0bcc5128c6200e3b6ca"
+        "revision": "semantic-v1:aecb263ec6123cb11ca8b879e0e89fa3bea699d6d9c490bc94e10191da673055"
       },
       "records": [
         {
@@ -11140,6 +11172,34 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "completion_date": "2021-09-01",
           "registered_date": "2019-10-14",
           "linked_registries": []
+        },
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT04146051",
+          "title": "Descartes-08 CAR-T Cells in Generalized Myasthenia Gravis (MG)",
+          "url": "https://clinicaltrials.gov/study/NCT04146051",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "status_label": "进行中",
+          "status_class": "active",
+          "drug_class": "B细胞/抗CD19/CD20",
+          "drug_name": "Descartes-08",
+          "drug_names": [
+            "Descartes-08"
+          ],
+          "indication": "重症肌无力",
+          "phase_label": "Phase 2",
+          "sponsor": "Cartesian Therapeutics",
+          "start_date": "2019-12-04",
+          "readout_date": "2026-01-05",
+          "completion_date": "2026-09-30",
+          "registered_date": "2019-10-31",
+          "linked_registries": [
+            {
+              "registry": "ClinicalTrials.gov",
+              "registry_id": "NCT06381284",
+              "url": "https://clinicaltrials.gov/study/NCT06381284"
+            }
+          ]
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -13260,32 +13320,6 @@ window.MG_CLINICAL_TRIALS_DATA = {
         },
         {
           "registry": "ClinicalTrials.gov",
-          "registry_id": "NCT06381284",
-          "title": "Expediting Myasthenia Gravis (MG) Diagnostic Evaluation: A Novel, Proof-of-Concept for Undiagnosed, Symptomatic Patients That Uses Social Media Targeting and Self-Assessment",
-          "url": "https://clinicaltrials.gov/study/NCT06381284",
-          "status": "COMPLETED",
-          "status_label": "已完成",
-          "status_class": "completed",
-          "drug_class": "其他",
-          "drug_name": "",
-          "drug_names": [],
-          "indication": "重症肌无力",
-          "phase_label": "未标注",
-          "sponsor": "ZS Associates",
-          "start_date": "2024-03-28",
-          "readout_date": "2025-03-03",
-          "completion_date": "2025-03-03",
-          "registered_date": "2024-04-24",
-          "linked_registries": [
-            {
-              "registry": "ClinicalTrials.gov",
-              "registry_id": "NCT04146051",
-              "url": "https://clinicaltrials.gov/study/NCT04146051"
-            }
-          ]
-        },
-        {
-          "registry": "ClinicalTrials.gov",
           "registry_id": "NCT06392386",
           "title": "A Study of Efgartigimod PH20 SC in Children Between 2 and Less Than 18 Years of Age With Generalized Myasthenia Gravis",
           "url": "https://clinicaltrials.gov/study/NCT06392386",
@@ -13822,9 +13856,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry_id": "NCT06684184",
           "title": "Blinatumomab in Refractory Myasthenia Gravis (BLINA-MG)",
           "url": "https://clinicaltrials.gov/study/NCT06684184",
-          "status": "NOT_YET_RECRUITING",
-          "status_label": "尚未招募",
-          "status_class": "recruiting",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "status_class": "other",
           "drug_class": "B细胞/抗CD19/CD20",
           "drug_name": "Blinatumomab",
           "drug_names": [
@@ -13844,9 +13878,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry_id": "NCT06688253",
           "title": "Intravenous Human IgG1 Fc Fragment (Efgartigimod) in Myasthenic Crisis",
           "url": "https://clinicaltrials.gov/study/NCT06688253",
-          "status": "NOT_YET_RECRUITING",
-          "status_label": "尚未招募",
-          "status_class": "recruiting",
+          "status": "UNKNOWN",
+          "status_label": "未知",
+          "status_class": "other",
           "drug_class": "FcRn 拮抗剂",
           "drug_name": "IV efgartigimod",
           "drug_names": [
@@ -15859,7 +15893,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "indication": "重症肌无力",
           "phase_label": "Phase 2",
           "sponsor": "TG Therapeutics, Inc.",
-          "start_date": "2026-11-01",
+          "start_date": "2026-12-01",
           "readout_date": "2028-07-01",
           "completion_date": "2030-01-01",
           "registered_date": "2026-06-29",
@@ -16093,6 +16127,48 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "2026-12-31",
           "completion_date": "2027-01-31",
           "registered_date": "2026-11-23",
+          "linked_registries": []
+        },
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT07965152",
+          "title": "Outcomes After Thymectomy in Myasthenia Gravis Patients",
+          "url": "https://clinicaltrials.gov/study/NCT07965152",
+          "status": "NOT_YET_RECRUITING",
+          "status_label": "尚未招募",
+          "status_class": "recruiting",
+          "drug_class": "其他",
+          "drug_name": "",
+          "drug_names": [],
+          "indication": "重症肌无力",
+          "phase_label": "未标注",
+          "sponsor": "Assiut University",
+          "start_date": "2026-11-26",
+          "readout_date": "2027-11-26",
+          "completion_date": "2028-03-20",
+          "registered_date": "2026-11-30",
+          "linked_registries": []
+        },
+        {
+          "registry": "ClinicalTrials.gov",
+          "registry_id": "NCT07968220",
+          "title": "A Study to Investigate Safety and Efficacy of Gefurulimab SC Compared With Placebo in Participants Aged ≥18 Years of Age With MGFA Class I MG",
+          "url": "https://clinicaltrials.gov/study/NCT07968220",
+          "status": "NOT_YET_RECRUITING",
+          "status_label": "尚未招募",
+          "status_class": "recruiting",
+          "drug_class": "补体抑制剂",
+          "drug_name": "Gefurulimab",
+          "drug_names": [
+            "Gefurulimab (戈鲁利单抗)"
+          ],
+          "indication": "重症肌无力",
+          "phase_label": "Phase 3",
+          "sponsor": "Alexion Pharmaceuticals, Inc.",
+          "start_date": "2026-12-15",
+          "readout_date": "2028-09-15",
+          "completion_date": "2029-01-01",
+          "registered_date": "2026-12-01",
           "linked_registries": []
         }
       ]
@@ -18672,7 +18748,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "generated_at": "2026-11-29",
         "mode": "live_crawl",
         "warning": "",
-        "revision": "semantic-v1:fff82eb959bf1cdc4326efde90dd2571e83cab39c600827c72e88dafbdf5678d"
+        "revision": "semantic-v1:26a1db1786995cb3c47c9c0f2ef713714197bf0546ea3afdceb88eabf91c618c"
       },
       "records": [
         {

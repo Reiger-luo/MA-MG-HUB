@@ -33,7 +33,7 @@ MG Intelligence Hub 是面向 MG 医学事务团队的静态情报工作站。�
 | 首页（工作台） | `index.html` | 全宽分组扫描本周文献信号与临床试验信号；每张信号卡支持"传递卡"导出；发布状态条查看数据源与更新时间 |
 | 情报中心 | `pages/literature.html` | 浏览公开文献、中国情报、会议、临床试验与领域重大事件（新III期/获批/新指南/周更强中试验信号，按时间降序），并按当前标签与筛选条件生成简报；中国情报支持月份 / 证据等级 / 新锐分区交叉筛选并重算期刊与机构榜单；临床试验底部常驻「更新进展」，沉淀最近 10 条跨周信号供错过周更时回溯 |
 | 诊治格局 | `pages/landscape.html` | 解释竞争定位、诊疗现状章节（中外指南综合框架+分歧分支）、临床问题库（未解决问题+证据回答）、两个独立差异模块（近一年文献主题差异 / 指南共识差异）；领域重大事件时间线已迁移至情报中心 |
-| 知识库 | `pages/knowledge.html` | 沉淀层：同心圆概念图（中心 MG + 五环）+ 大白话控制区 + 精读三镜（知识 / 连接 / 思考）；编辑层每周 LLM 校对、人工批准后更新；另有中国作者联络图 |
+| 知识库 | `pages/knowledge.html` | 沉淀层：同心圆概念图（中心 MG + 五环）+ 大白话控制区 + 精读三镜（知识 / 连接 / 思考）；编辑层每周 LLM 校对、人工批准后更新；另有中国医院网络（文章合作 / 试验执行 / 交叉分层三视角） |
 | MSL 工作台 | `pages/msl.html` | China-only 专家检索与拜访前准备 |
 
 历史 URL 由重定向页兼容，不进入主导航。
@@ -105,6 +105,8 @@ MG-core 与证据门控
 | `knowledgeEditorial.js` | 知识库编辑层：逐概念导语 / 思考问题 / 重点关系解读；每周待审队列见 [知识库编辑层维护](runbooks/knowledgeEditorial.md) |
 | `curated-topics.js` | 策展专题（wiki 覆盖层 `wikiTopicCoverage.js` 已退役，不再产出） |
 | `china-author-network.js` | 中国医院、作者、合作关系和药物线索 |
+| `clinical-trial-sites-network.js` | 中国临床试验分中心医院、同一 NCT 共试边、机制分类与试验明细（不含联系人信息） |
+| `china-network-crosslens.js` | 文章×试验交叉分层：按医院 ID join 两图，取交集中位数分四象限 |
 | `expert-profiles*.js` | China-only 前端画像与离线国际分片 |
 | `clinical-trials-data.js` | 多注册源临床试验数据 |
 | `clinicalTrialsSummary.js` | 工作台临床试验轻量摘要 |
@@ -134,7 +136,7 @@ PubMed 主文献流必须先通过 MG-core，再通过证据等级 I–V 门控�
   - 精读区三镜：「知识」= 编辑导语 + **逐节点策展专题白名单**（`knowledgeEditorial.js.topics`，不再使用 `bridge_by_node` 原样铺开的 223 条指派）+ 代表文献；「连接」= 最多 8 条最相关关系（相关度 ≥2）、每条都有定制"这一对怎么读"，下方交叉证据附"证据该看什么"；「思考」= 编辑策展问题 + 自动资产。概念 chip 与速览图圆点只"在图谱中定位"，换概念必须点图谱圆点。
   - 连接镜沿用三段式：左栏选关系，右栏解释两者同现强度并列出一起出现的专题、共同关联的问题与信号，下方展开 `evidence_matrix` 的交叉证据文献清单（references/limitation/证据等级）；证据矩阵未收录的关系回退用边上的代表 PMID 并标注"非完整清单"，不得伪装成完整文献库。收起即退出选关系。
   - 落点规则：信号 / 临床问题 / 指南分歧到概念的"落点"由前端关键词加权匹配推断（专有名词与药物名权重最高，得分达到门槛才计为落点；指南分歧另把与命中机制或人群概念有强特异关联的药物计为间接相关，并注明"经某概念关联"）。落点只用于导航，不代表证据归属。药物的中文显示名只沿用本站药物词典已有的名称，不自拟。
-  - 回链与按需加载：编辑层锚点一律指向站内确切位置——`landscape.html?tab=questions&question=<id>`、`?tab=chapters&chapter=<id>`、`?tab=overview&divergence=<gdNN>`、知识库 `?topic=<id>&node=<id>`、首页 `?signal=<id>`；诊治格局侧会定位并高亮对应卡片。指南分歧数据（`landscape-data.js`）与中国作者网络数据（`china-author-network.js`）体积较大，首次用到时才按需加载。
+  - 回链与按需加载：编辑层锚点一律指向站内确切位置——`landscape.html?tab=questions&question=<id>`、`?tab=chapters&chapter=<id>`、`?tab=overview&divergence=<gdNN>`、知识库 `?topic=<id>&node=<id>`、首页 `?signal=<id>`；诊治格局侧会定位并高亮对应卡片。指南分歧数据（`landscape-data.js`）、中国作者网络数据（`china-author-network.js`）、试验中心网络数据（`clinical-trial-sites-network.js`）与交叉分层数据（`china-network-crosslens.js`）体积较大，首次用到时才按需加载。
   - 导出与深链：「导出精读卡」输出当前概念的知识 / 连接 / 思考 Markdown（预览 + 复制，全站统一脚注）。深链 `?node=<id>`、`?lens=knowledge|connect|think`、`?topic=<id>`、`?tab=china-network`（会触发联络图数据加载）。
 - 社区语义层在知识库前端显示为"主题分类"，仅用于图谱筛选与染色；数据层仍保留 community 命名，两者是同一套产物的显示名与内部名。
 - 图谱关系属于 abstract-level 线索，不代表全文级因果。
@@ -144,7 +146,7 @@ PubMed 主文献流必须先通过 MG-core，再通过证据等级 I–V 门控�
 
 策展专题层（`curated-topics.js`）自 2026-11-25 起随周更从本地 wiki vault 同步（管线步骤 `sync-wiki-curated-topics`；vault 缺失时保留 last-good）。它是长期话术素材（静态策展知识底座），与每周滚动的文献层分工；前端仍按"静态策展快照"标注来源日期，不使用"本周新证据"角标。新专题只有满足"中文摘要 + 有 PMID + 非低置信"才由 LLM 校对步骤自动纳入节点的专题白名单；被人工收缩掉的低质量条目不自动回滚。
 
-图谱节点和关系状态由 `data/graphHealth.js` 提供；知识库徽标优先跟随发布清单的发布时间，缺失时回退图谱生成时间。中国作者网络的医院数和合作边在知识库页面显示；机构解析率读取 `data/china-author-network.js` 的 `summary.graph_author_hospital_parse_rate`。首页发布状态条不重复展示该解析率。
+图谱节点和关系状态由 `data/graphHealth.js` 提供；知识库徽标优先跟随发布清单的发布时间，缺失时回退图谱生成时间。中国作者网络的医院数和合作边在知识库页面显示；机构解析率读取 `data/china-author-network.js` 的 `summary.graph_author_hospital_parse_rate`。首页发布状态条不重复展示该解析率。中国医院网络的「试验执行」视角读取 `clinical-trial-sites-network.js`，节点为注册库分中心医院、边为同一 NCT 共现，默认边阈值为 2；该视角禁用药物标签筛选，改用药物机制分类展示，并显式声明仅供参考、不代表学术合作或因果关系。「交叉分层」视角读取 `china-network-crosslens.js`，按医院 ID join 两图后取交集内文章数与试验数的中位数划四象限（双高 / 高文章低试验 / 低文章高试验 / 双低），阈值随周更重算；表格行内可回跳文章或试验视角并选中该医院。四种分层只用于中心筛选，不代表学术合作、疗效或因果关系。
 
 ## 7. 情报中心与会议
 

@@ -222,6 +222,19 @@ def pipeline_steps(args, full_available: bool | None = None) -> list[PipelineSte
             py("build-clinical-trials-data.py"),
             outputs=[DATA / "clinical-trials-data.js", DATA / "clinicalTrialsSummary.js", DATA / "clinicaltrials-weekly-changes-snapshot.json"],
         ),
+        # 试验中心协作图依赖上一步刷新后的 CT.gov 分中心缓存；
+        # 抓取失败时 builder 仍按 last-good 缓存产出，不阻塞文章视角。
+        PipelineStep(
+            "build-clinical-trial-sites-network",
+            py("buildClinicalTrialSitesNetwork.py"),
+            outputs=[DATA / "clinical-trial-sites-network.js"],
+        ),
+        # 交叉分层按医院 ID join 上面两张图；两图齐备后重算中位阈值。
+        PipelineStep(
+            "build-china-network-crosslens",
+            py("buildChinaNetworkCrossLens.py"),
+            outputs=[DATA / "china-network-crosslens.js"],
+        ),
         *([] if args.skip_llm else [PipelineStep(
             "enrich-clinical-trial-signals",
             py("enrich-clinical-trial-signals.py"),

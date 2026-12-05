@@ -206,7 +206,9 @@ def test_china_network_province_map_content_order_and_fallback_stack():
         frontend.index("function renderProvinceMap()"):
         frontend.index("function renderProvinceMapFallback()")
     ]
-    map_heading = province_map.index("全作者医院热力线索 · 中国省级图")
+    # 标题由 heatmapTitle() 按视角返回：文章视角为“全作者医院热力线索”，
+    # 试验视角为“试验医院热力线索”；断言仍锁定标题在画布/图例/排行之前。
+    map_heading = province_map.index("heatmapTitle() + ' · 中国省级图")
     map_canvas = province_map.index('class="china-network-map-canvas"')
     map_legend = province_map.index('class="china-network-map-legend"')
     map_divider = province_map.index('class="china-network-map-divider"')

@@ -169,11 +169,18 @@
     <div class="workspace-panel china-network-panel">
       <div class="panel-head">
         <div>
-          <h2>中国作者医院联络图</h2>
-          <p class="panel-caption">医院合作图的节点、合作边、指标与文献均使用第一作者 + 通讯作者口径（PubMed 无标准化通讯作者标签时使用 email-derived 候选，缺失时末位作者 fallback）；省级证据图与医院排行使用全作者 affiliation 口径。地域与药物是两图共享的全局筛选，医院搜索与合作强度只影响合作图。标题药物命中优先于摘要、关键词、MeSH/Chemicals，仅表示文献相关线索，不等同于干预结论。</p>
+          <h2>中国医院网络</h2>
+          <div class="kg-lens-tabs" role="tablist" aria-label="医院网络视角">
+            <button class="kg-lens-tab active" type="button" role="tab" aria-selected="true" data-china-network-lens="paper">文章合作</button>
+            <button class="kg-lens-tab" type="button" role="tab" aria-selected="false" data-china-network-lens="trial">试验执行</button>
+            <button class="kg-lens-tab" type="button" role="tab" aria-selected="false" data-china-network-lens="cross">交叉分层</button>
+          </div>
+          <p class="panel-caption" id="chinaNetworkCaption">医院合作图的节点、合作边、指标与文献均使用第一作者 + 通讯作者口径（PubMed 无标准化通讯作者标签时使用 email-derived 候选，缺失时末位作者 fallback）；省级证据图与医院排行使用全作者 affiliation 口径。地域与药物是两图共享的全局筛选，医院搜索与合作强度只影响合作图。标题药物命中优先于摘要、关键词、MeSH/Chemicals，仅表示文献相关线索，不等同于干预结论。</p>
         </div>
         <span class="update-badge" id="chinaNetworkBadge">Loading…</span>
       </div>
+
+      <div class="china-network-lens-notice" id="chinaNetworkLensNotice" hidden></div>
 
       <section class="knowledge-stat-grid china-network-stats" id="chinaNetworkStats"></section>
 
@@ -247,6 +254,16 @@
             </div>
           </div>
           <div class="china-network-heatmap" id="chinaNetworkHeatmap"></div>
+        </section>
+
+        <section class="china-network-visual-card china-network-cross-card" id="chinaNetworkCrossCard" aria-labelledby="chinaNetworkCrossTitle" hidden>
+          <div class="china-network-card-head">
+            <div>
+              <h3 id="chinaNetworkCrossTitle">文章 × 试验交叉分层</h3>
+              <p id="chinaNetworkCrossCaption">同一医院在两种网络中的位置对照</p>
+            </div>
+          </div>
+          <div class="china-network-cross-table" id="chinaNetworkCrossTable"></div>
         </section>
       </div>
 

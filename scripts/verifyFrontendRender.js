@@ -565,6 +565,51 @@ try {
     knowledgeLandscape, true, '?tab=china-network');
   check('深链 ?tab=china-network 触发联络图数据加载',
     Boolean(tabDoc.querySelector('script[src*="china-author-network.js"]')), '');
+
+  // 视角切换：文章合作 / 试验执行共用渲染器，切换时必须换数据源并声明口径
+  const lensDoc = bootPage('pages/knowledge.html',
+    knowledgeScripts.concat(['assets/china-provinces-map.js', 'assets/chinaAuthorNetwork.js']),
+    knowledgeLandscape, true);
+  const trialLens = lensDoc.querySelector('[data-china-network-lens="trial"]');
+  if (trialLens) trialLens.click();
+  check('试验执行视角切换：加载试验中心数据并声明 NCT 共现口径',
+    Boolean(trialLens) &&
+    Boolean(lensDoc.querySelector('script[src*="clinical-trial-sites-network.js"]')) &&
+    !lensDoc.querySelector('#chinaNetworkLensNotice').hidden &&
+    lensDoc.querySelector('#chinaNetworkLensNotice').textContent.indexOf('同一 NCT') >= 0 &&
+    trialLens.getAttribute('aria-selected') === 'true', '');
+
+  const trialRenderDoc = bootPage('pages/knowledge.html',
+    knowledgeScripts.concat(['assets/china-provinces-map.js', 'assets/chinaAuthorNetwork.js']),
+    read('data/clinical-trial-sites-network.js'), true);
+  const trialRenderButton = trialRenderDoc.querySelector('[data-china-network-lens="trial"]');
+  if (trialRenderButton) trialRenderButton.click();
+  check('试验执行视角用真实数据渲染医院节点与 NCT 明细',
+    Boolean(trialRenderDoc.querySelector('#chinaAuthorNetworkGraph line[data-edge-id]')) &&
+    trialRenderDoc.querySelector('#chinaNetworkStats').textContent.indexOf('试验医院') >= 0 &&
+    trialRenderDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('NCT') >= 0 &&
+    trialRenderDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('试验中心视图') >= 0, '');
+
+  const crossData = read('data/china-author-network.js') + '\n' + read('data/china-network-crosslens.js');
+  const crossDoc = bootPage('pages/knowledge.html',
+    knowledgeScripts.concat(['assets/china-provinces-map.js', 'assets/chinaAuthorNetwork.js']),
+    crossData, true);
+  const crossButton = crossDoc.querySelector('[data-china-network-lens="cross"]');
+  if (crossButton) crossButton.click();
+  const crossPayload = crossDoc.defaultView.MG_CHINA_NETWORK_CROSSLENS || {};
+  check('交叉分层视角渲染四象限表格与中位数阈值',
+    Boolean(crossButton) &&
+    crossDoc.querySelector('#chinaNetworkCrossTable').textContent.indexOf('双高') >= 0 &&
+    crossDoc.querySelector('#chinaNetworkCrossTable').textContent.indexOf('合作机会') >= 0 &&
+    crossDoc.querySelector('#chinaNetworkCrossCaption').textContent.indexOf(
+      '文章 ≥ ' + ((crossPayload.method || {}).paper_threshold || 0) + ' 篇') >= 0 &&
+    Boolean(crossDoc.querySelector('[data-cross-jump="paper"]')), '');
+
+  const jumpButton = crossDoc.querySelector('[data-cross-jump="paper"]');
+  if (jumpButton) jumpButton.click();
+  check('交叉分层行内回跳文章视角并选中医院',
+    crossDoc.querySelector('[data-china-network-lens="paper"]').getAttribute('aria-selected') === 'true' &&
+    crossDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('医院联络视图') >= 0, '');
 } catch (error) {
   check('知识库深链运行时异常', false, String(error));
 }

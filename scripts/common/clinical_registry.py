@@ -186,7 +186,18 @@ def compact_raw_clinical_study(study: dict[str, Any]) -> dict[str, Any]:
         "identificationModule", "statusModule", "sponsorCollaboratorsModule", "conditionsModule",
         "designModule", "armsInterventionsModule", "eligibilityModule",
     )
-    return {"protocolSection": {key: protocol.get(key) or {} for key in keys}}
+    compact = {key: protocol.get(key) or {} for key in keys}
+    # 分中心供试验中心协作网络使用。只保留机构与地理字段，不落地联系人
+    # 姓名/电话/邮箱：注册库联系人角色是 CONTACT 而非 PI，既不能当作者，
+    # 也不应进入公开缓存与产物。
+    site_fields = ("facility", "city", "state", "country", "status")
+    locations = [
+        {field: location.get(field) for field in site_fields if location.get(field)}
+        for location in ((protocol.get("contactsLocationsModule") or {}).get("locations") or [])
+        if isinstance(location, dict)
+    ]
+    compact["contactsLocationsModule"] = {"locations": locations}
+    return {"protocolSection": compact}
 
 
 def load_clinicaltrials_studies(cache_path: Path, *, requests_module=None):

@@ -44,6 +44,8 @@ PUBLIC_ARTIFACTS = [
     ("knowledgeEditorial.js", "知识库编辑层", "MG_KNOWLEDGE_EDITORIAL"),
     ("graphHealth.js", "图谱健康", "MG_GRAPH_HEALTH"),
     ("china-author-network.js", "中国作者医院联络图", "MG_CHINA_AUTHOR_NETWORK"),
+    ("china-network-crosslens.js", "文章×试验交叉分层", "MG_CHINA_NETWORK_CROSSLENS"),
+    ("clinical-trial-sites-network.js", "中国临床试验中心协作图", "MG_CLINICAL_TRIAL_SITES_NETWORK"),
     ("curated-topics.js", "专题层", "MG_CURATED_TOPICS"),
     ("communityTaxonomy.js", "社区 Taxonomy", "MG_COMMUNITY_TAXONOMY"),
     ("communityAssignmentIndex.js", "社区归类索引", "MG_COMMUNITY_ASSIGNMENT_INDEX"),

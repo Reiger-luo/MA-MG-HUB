@@ -46,6 +46,8 @@
 | `data/content-modules.js` | `window.MG_CONTENT_MODULES` | 现有 6 个 MSL 内容模块、claims、references、boundary |
 | `data/china-intelligence.js` | `window.MG_CHINA_DATA` | 严格 recent 的中国文献、机构、期刊和证据结构 |
 | `data/china-author-network.js` | `window.MG_CHINA_AUTHOR_NETWORK` | 中国机构合作、作者、主题、药物和 PMID |
+| `data/clinical-trial-sites-network.js` | `window.MG_CLINICAL_TRIAL_SITES_NETWORK` | 中国试验分中心医院、同一 NCT 共试边、机制分类和试验明细 |
+| `data/china-network-crosslens.js` | `window.MG_CHINA_NETWORK_CROSSLENS` | 文章量与试验数交叉分层、四象限阈值和双视角医院指标 |
 | `data/expert-profiles-china.js` | `window.MG_EXPERT_PROFILE_CHINA` | China-only 公开作者画像、机构、兴趣和时间线 |
 | `data/china-regulatory-status.json` | JSON `drugs[]` | 仅承载 NMPA/CDE 中国监管；保留为诊治格局 NMPA 竞争列与情报中心监管频道的数据源；仅在适用人群、剂量或说明书边界必须核查时被 Brief 引用 |
 | `data/global-regulatory-status.json` | JSON `drugs[]` | 境外 FDA/EU 获批独立存储，构建时并入情报中心监管频道；逐条标注审批机构与真实获批日，与 NMPA 数据文件分离以免误标 |
@@ -601,6 +603,8 @@ NMPA/CDE/NHSA、政务、支付、市场准入和 HEOR 不进入本模块。监�
 
 - `china-intelligence.js`：严格 recent 的中国文献、人群和证据等级。
 - `china-author-network.js`：中国机构、作者、研究主题、药物和 PMID。
+- `clinical-trial-sites-network.js`：中国试验分中心医院、同一 NCT 共试关系、机制分类和注册库明细。
+- `china-network-crosslens.js`：文章量与试验数的交叉分层，按四象限筛选中心。
 - `expert-profiles-china.js`：China-only 公开学术画像。
 - `curated-topics.js` 与 efgar-wiki 中国 RWE 专题：患者轨迹、终点口径和研究限制。
 - `clinicaltrials-pipeline-cache.json` 与 `chictr-trials-cache.json`：识别未来将生成什么证据，不讨论审批进度。
