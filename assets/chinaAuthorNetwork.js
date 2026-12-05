@@ -5,6 +5,7 @@
   'use strict';
 
   var hub = window.MgHub || {};
+  var payload = window.MG_CHINA_AUTHOR_NETWORK || null;
   var svgNs = 'http://www.w3.org/2000/svg';
   var lens = 'paper';
   var lensPayloads = {
@@ -477,8 +478,10 @@
       return;
     }
     var summary = payload.summary || {};
-    var hospitalCount = summary.hospitals != null ? summary.hospitals : summary.nodes;
-    el.badge.textContent = (payload.generated_at || '—') + ' · ' + compactNumber(hospitalCount) + ' hospitals';
+    var hospitalCount = summary.hospitals != null ? summary.hospitals
+      : (summary.nodes != null ? summary.nodes : summary.aligned_nodes);
+    el.badge.textContent = (payload.generated_at || '—') + ' · ' + compactNumber(hospitalCount) +
+      (lens === 'cross' ? ' aligned hospitals' : ' hospitals');
   }
 
   function renderStats() {
@@ -1428,6 +1431,7 @@
       lensPayloads[lens] = window[config.global];
       clearActiveDetail();
       refreshData();
+      renderLensCopy();
       refresh();
       if (focusNodeId && lens !== 'cross') selectNode(focusNodeId);
       else if (nodes.length && lens !== 'cross') selectNode(nodes[0].id);

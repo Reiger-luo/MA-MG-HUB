@@ -6,7 +6,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { JSDOM } = require('jsdom');
+const { JSDOM, VirtualConsole } = require('jsdom');
 
 const ROOT = path.resolve(__dirname, '..');
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
@@ -24,13 +24,18 @@ function textOf(nodes) {
   return Array.from(nodes).map((node) => node.textContent.trim());
 }
 
+const runtimeErrors = [];
+
 function bootPage(htmlRel, scriptRels, prelude, fireDomReady, query) {
   // 去掉带 src 的 script，避免 jsdom 发起网络请求；数据脚本按顺序手动注入。
   const html = read(htmlRel).replace(/<script\b[^>]*\bsrc="[^"]*"[^>]*><\/script>/g, '');
+  const virtualConsole = new VirtualConsole();
+  virtualConsole.on('jsdomError', (error) => runtimeErrors.push(String(error && error.message || error)));
   const dom = new JSDOM(html, {
     url: 'https://example.test/' + htmlRel + (query || ''),
     runScripts: 'outside-only',
-    pretendToBeVisual: true
+    pretendToBeVisual: true,
+    virtualConsole
   });
   const win = dom.window;
   win.eval('window.MG_RELEASE_MANIFEST = ' + JSON.stringify({ run_id: 'frontend-smoke' }) + ';');
@@ -644,6 +649,9 @@ try {
 } catch (error) {
   check('诊治格局问题深链运行时异常', false, String(error));
 }
+
+check('页面脚本无未捕获运行时错误', runtimeErrors.length === 0,
+  runtimeErrors.slice(0, 3).join(' | '));
 
 const ok = checks.every((item) => item.ok);
 process.stdout.write(JSON.stringify({ ok: ok, checks: checks }, null, 2) + '\n');
