@@ -593,7 +593,10 @@ try {
     Boolean(trialRenderDoc.querySelector('#chinaAuthorNetworkGraph line[data-edge-id]')) &&
     trialRenderDoc.querySelector('#chinaNetworkStats').textContent.indexOf('试验医院') >= 0 &&
     trialRenderDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('NCT') >= 0 &&
-    trialRenderDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('试验中心视图') >= 0, '');
+    trialRenderDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('试验中心视图') >= 0 &&
+    trialRenderDoc.querySelector('#chinaNetworkMapTitle').textContent.indexOf('试验中心') >= 0 &&
+    trialRenderDoc.querySelector('#chinaNetworkMapCaption').textContent.indexOf('ClinicalTrials.gov') >= 0 &&
+    trialRenderDoc.querySelector('#chinaNetworkHeatmap').textContent.indexOf(' 项') >= 0, '');
 
   const crossData = read('data/china-author-network.js') + '\n' + read('data/china-network-crosslens.js');
   const crossDoc = bootPage('pages/knowledge.html',

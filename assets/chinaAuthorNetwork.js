@@ -184,6 +184,16 @@
     return lens === 'trial' ? '试验医院热力线索' : '全作者医院热力线索';
   }
 
+  function mapCardTitle() {
+    return lens === 'trial' ? '中国省级试验中心分布' : '中国省级医院分布';
+  }
+
+  function mapCardCaption() {
+    return lens === 'trial'
+      ? 'ClinicalTrials.gov 注册分中心口径'
+      : '全部作者 affiliation 口径';
+  }
+
   function toTags(dict) {
     return Object.keys(dict || {}).map(function (key) {
       return { label: key, count: Number(dict[key] || 0) };
@@ -1120,7 +1130,7 @@
         var selected = selectedMapProvince === name && !selectedMapHospitalId ? ' active' : '';
         return '<li><button type="button" class="china-network-rank-button' + selected +
           '" data-china-province-rank="' + escapeHtml(name) + '"><span>' + escapeHtml(name) +
-          '</span><strong>' + escapeHtml(stats[name].paper_count) + ' 篇</strong></button></li>';
+          '</span><strong>' + escapeHtml(stats[name].paper_count) + ' ' + unitWord() + '</strong></button></li>';
       }).join('') + '</ol></aside>';
     }
     var hospitals = provinceHospitalRanking(province);
@@ -1130,7 +1140,7 @@
       var active = selectedMapHospitalId === hospital.id ? ' active' : '';
       return '<li><button type="button" class="china-network-rank-button' + active + '" data-china-hospital="' +
         escapeHtml(hospital.id) + '" data-china-province="' + escapeHtml(node.province || province) + '"><span>' +
-        escapeHtml(hospital.label) + '</span><strong>' + escapeHtml(hospital.count) + ' 篇</strong></button></li>';
+        escapeHtml(hospital.label) + '</span><strong>' + escapeHtml(hospital.count) + ' ' + unitWord() + '</strong></button></li>';
     }).join('') + (hospitals.length ? '' : '<li class="kg-ref-meta">暂无匹配医院</li>') + '</ol></aside>';
   }
 
@@ -1168,9 +1178,9 @@
       path.style.fill = mapFill(row ? row.paper_count : 0, maximum);
       path.setAttribute('tabindex', '0');
       path.setAttribute('role', 'button');
-      path.setAttribute('aria-label', province + ' · ' + (row ? row.paper_count : 0) + ' 篇');
+      path.setAttribute('aria-label', province + ' · ' + (row ? row.paper_count : 0) + ' ' + unitWord());
       var title = document.createElementNS(svgNs, 'title');
-      title.textContent = province + ' · ' + (row ? row.paper_count : 0) + ' 篇 · ' + (row ? row.hospital_count : 0) + ' 个医院节点';
+      title.textContent = province + ' · ' + (row ? row.paper_count : 0) + ' ' + unitWord() + ' · ' + (row ? row.hospital_count : 0) + ' 个医院节点';
       path.appendChild(title);
       path.addEventListener('click', function (event) {
         event.stopPropagation();
@@ -1214,7 +1224,7 @@
       '<div class="china-network-heatmap-grid">' + rows.map(function (row) {
         var top = (row.top_hospitals || []).slice(0, 3).map(function (item) { return item.label + ' ' + item.count; }).join('；');
         return '<article class="china-network-heatmap-card"><span>' + escapeHtml(row.province || row.region || row.geo_scope) + '</span><strong>' +
-          escapeHtml(heatmapRowPaperCount(row)) + ' 篇' + (drugLabel ? ' · ' + escapeHtml(drugLabel) : '') + '</strong><em>' + escapeHtml(row.hospital_count || 0) + ' hospitals · ' +
+          escapeHtml(heatmapRowPaperCount(row)) + ' ' + unitWord() + (drugLabel ? ' · ' + escapeHtml(drugLabel) : '') + '</strong><em>' + escapeHtml(row.hospital_count || 0) + ' hospitals · ' +
           escapeHtml(row.all_author_occurrences || 0) + ' affiliations</em><p>' + escapeHtml(top || '—') + '</p></article>';
       }).join('') + '</div>';
   }
@@ -1453,6 +1463,10 @@
     if (el.caption) el.caption.textContent = text.caption;
     var graphTitle = document.getElementById('chinaNetworkGraphTitle');
     if (graphTitle) graphTitle.textContent = text.graphTitle;
+    var mapTitle = document.getElementById('chinaNetworkMapTitle');
+    if (mapTitle) mapTitle.textContent = mapCardTitle();
+    var mapCaption = document.getElementById('chinaNetworkMapCaption');
+    if (mapCaption) mapCaption.textContent = mapCardCaption();
     if (!el.notice) return;
     el.notice.hidden = lens === 'paper';
     if (lens === 'paper') return;
