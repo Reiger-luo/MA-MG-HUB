@@ -1,19 +1,19 @@
 window.MG_CLINICAL_TRIALS_SUMMARY = {
   "meta": {
-    "generated_at": "2026-12-02",
-    "total_count": 493,
+    "generated_at": "2026-12-06",
+    "total_count": 494,
     "sources_order": [
       "ClinicalTrials.gov",
       "ChiCTR",
       "ChinaDrugTrials"
     ]
   },
-  "pipeline_matrix_count": 142,
-  "recruiting_count": 129,
+  "pipeline_matrix_count": 143,
+  "recruiting_count": 131,
   "recent_registration_count": 50,
   "leading_mechanism": {
     "label": "B细胞/抗CD19/CD20",
-    "count": 78
+    "count": 77
   },
   "source_counts": [
     {
@@ -28,174 +28,186 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
     },
     {
       "source": "ChinaDrugTrials",
-      "count": 50,
+      "count": 51,
       "mode": "live_crawl"
     }
   ],
   "source_updates": {
     "ClinicalTrials.gov": {
-      "updated_at": "2026-12-02",
-      "revision": "semantic-v1:aecb263ec6123cb11ca8b879e0e89fa3bea699d6d9c490bc94e10191da673055",
+      "updated_at": "2026-12-06",
+      "revision": "semantic-v1:7c437941f41ed418b0d7b664a569d3b721b6fec933bf4e2dcaaf605cb1036366",
       "mode": "cache"
     },
     "ChiCTR": {
-      "updated_at": "2026-11-22",
-      "revision": "semantic-v1:0facb145dba27a8d26dfa2ed669412567fa497272945b4e5f8b96a5f7859a470",
+      "updated_at": "2026-12-06",
+      "revision": "semantic-v1:e495a098e053e042aa759462249968ccc677f99dcc2753682682189b927b6222",
       "mode": "live"
     },
     "ChinaDrugTrials": {
-      "updated_at": "2026-11-29",
-      "revision": "semantic-v1:26a1db1786995cb3c47c9c0f2ef713714197bf0546ea3afdceb88eabf91c618c",
+      "updated_at": "2026-12-06",
+      "revision": "semantic-v1:752a69ec4f24c6af09394c82a86b7c64d08cd6ce93c4a3b1e409628b48fbbb09",
       "mode": "live_crawl"
     }
   },
   "decision_signals": [
     {
       "title": "招募中试验",
-      "detail": "当前共有 129 项招募中或邀请入组试验。",
+      "detail": "当前共有 131 项招募中或邀请入组试验。",
       "tag": "招募"
     },
     {
       "title": "药物机制热点",
-      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 78 项。",
+      "detail": "B细胞/抗CD19/CD20在可识别机制中最多，共 77 项。",
       "tag": "药物分类"
     },
     {
       "title": "近 6 个月新登记",
-      "detail": "截至 2026-12-02，近 6 个月登记 50 项试验。",
+      "detail": "截至 2026-12-06，近 6 个月登记 50 项试验。",
       "tag": "近期登记"
     }
   ],
   "weekly_changes": {
     "schema_version": "1.0",
     "source": "ClinicalTrials.gov",
-    "generated_at": "2026-12-02",
-    "previous_snapshot_at": "2026-11-29",
+    "generated_at": "2026-12-06",
+    "previous_snapshot_at": "2026-12-02",
     "comparison_available": true,
     "window_days": 7,
-    "window_start": "2026-11-25",
-    "added_count": 2,
-    "status_change_count": 0,
+    "window_start": "2026-11-29",
+    "added_count": 0,
+    "status_change_count": 1,
     "results_posted_count": 0,
-    "updated_count": 4,
+    "updated_count": 5,
     "removed_count": 0,
-    "added": [
+    "added": [],
+    "status_changes": [
       {
-        "registry_id": "NCT07968220",
-        "title": "A Phase 3, Randomized, Double-masked, Parallel Group, Placebo-controlled, Multicenter Study to Evaluate the Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Gefurulimab Versus Placebo Administered Subcutaneously in Participants ≥ 18 Years of Age With MGFA Class I Myasthenia Gravis",
-        "first_post_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07968220",
-        "drug_name": "Gefurulimab (戈鲁利单抗)",
-        "phase_label": "Phase 3"
-      },
-      {
-        "registry_id": "NCT07965152",
-        "title": "Thymectomy in Patients With Myasthenia Gravis: A Retrospective Cohort Study",
-        "first_post_date": "2026-11-30",
-        "url": "https://clinicaltrials.gov/study/NCT07965152",
+        "registry_id": "NCT05635266",
+        "title": "A Single-Site Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+        "from_status": "UNKNOWN",
+        "to_status": "RECRUITING",
+        "from_label": "未知",
+        "to_label": "招募中",
+        "updated_date": "2026-12-02",
+        "url": "https://clinicaltrials.gov/study/NCT05635266",
+        "change_summary": "状态：未知 → 招募中",
         "drug_name": "",
         "phase_label": "未标注"
       }
     ],
-    "status_changes": [],
     "results_posted": [],
     "updated": [
       {
-        "registry_id": "NCT07673744",
-        "title": "A Phase 2, Randomized, Double-blind, Multicenter, Placebo-controlled Study to Evaluate the Efficacy and Safety of Maintenance Ublituximab Treatment Following Induction With Efgartigimod Administration in Adults With Myasthenia Gravis",
-        "updated_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07673744",
-        "change_summary": "研究地点：0 → 9 个",
-        "drug_name": "Ublituximab (抗CD20单抗)",
-        "phase_label": "Phase 2"
-      },
-      {
-        "registry_id": "NCT07647510",
-        "title": "A Phase 3 Global, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Demonstrate the Efficacy, Safety, and Tolerability of Claseprubart (DNTH103) in Patients With Generalized Myasthenia Gravis (EMERGE)",
-        "updated_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07647510",
-        "change_summary": "研究地点：0 → 17 个",
-        "drug_name": "Claseprubart",
+        "registry_id": "NCT07463521",
+        "title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Rozanolixizumab in Adult Participants With Ocular Myasthenia Gravis",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT07463521",
+        "change_summary": "研究地点：36 → 37 个",
+        "drug_name": "Rozanolixizumab (罗泽利昔珠单抗)",
         "phase_label": "Phase 3"
       },
       {
-        "registry_id": "NCT05265273",
-        "title": "An Open-Label Uncontrolled Multicenter Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety and Activity of Nipocalimab in Children Aged 2 to Less Than 18 Years With Generalized Myasthenia Gravis",
-        "updated_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT05265273",
-        "change_summary": "研究地点：0 → 19 个",
-        "drug_name": "Nipocalimab (尼卡利单抗)",
-        "phase_label": "Phase 2 / Phase 3"
+        "registry_id": "NCT07246564",
+        "title": "An Open-label, Prospective, Single-arm Study Assessing the Efficacy and Safety of Rozanolixizumab in Adult Chinese Participants With Generalized Myasthenia Gravis",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT07246564",
+        "change_summary": "其他字段更新",
+        "drug_name": "Rozanolixizumab (罗泽利昔珠单抗)",
+        "phase_label": "Phase 4"
       },
       {
-        "registry_id": "NCT06680037",
-        "title": "A Phase 1, Open-label Study to Evaluate the Safety and Clinical Activity of Azercabtagene Zapreleucel in Participants With B-cell Mediated Autoimmune Disorders",
-        "updated_date": "2026-11-30",
-        "url": "https://clinicaltrials.gov/study/NCT06680037",
-        "change_summary": "研究地点：0 → 8 个",
-        "drug_name": "Azercabtagene zapreleucel (azer-cel)",
-        "phase_label": "Phase 1"
+        "registry_id": "NCT07039916",
+        "title": "A Phase 3, Multicenter, Randomized, Placebo-Controlled, Double-Blind Study to Assess the Efficacy and Safety of IMVT-1402 in Patients With Mild to Severe Generalized Myasthenia Gravis",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT07039916",
+        "change_summary": "研究地点：93 → 97 个",
+        "drug_name": "IMVT-1402",
+        "phase_label": "Phase 3"
+      },
+      {
+        "registry_id": "NCT06743490",
+        "title": "Capturing Key Symptoms Using Smartphone Recordings in Patients With Myasthenia Gravis (CAPTURE-MG)",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT06743490",
+        "change_summary": "主要完成日期：2026-08-28 → 2027-01-10",
+        "drug_name": "",
+        "phase_label": "未标注"
+      },
+      {
+        "registry_id": "NCT07939802",
+        "title": "A Phase 2 Multicenter Study Evaluating the Efficacy and Safety of Felzartamab Compared to Placebo in Adults With Generalized Myasthenia Gravis",
+        "updated_date": "2026-12-03",
+        "url": "https://clinicaltrials.gov/study/NCT07939802",
+        "change_summary": "其他字段更新",
+        "drug_name": "Felzartamab",
+        "phase_label": "Phase 2"
       }
     ],
     "removed": [],
     "candidate_changes": [
       {
-        "event_type": "added",
-        "registry_id": "NCT07968220",
-        "title": "A Phase 3, Randomized, Double-masked, Parallel Group, Placebo-controlled, Multicenter Study to Evaluate the Efficacy, Safety, Pharmacokinetics, Pharmacodynamics, and Immunogenicity of Gefurulimab Versus Placebo Administered Subcutaneously in Participants ≥ 18 Years of Age With MGFA Class I Myasthenia Gravis",
-        "first_post_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07968220",
-        "drug_name": "Gefurulimab (戈鲁利单抗)",
-        "phase_label": "Phase 3"
-      },
-      {
-        "event_type": "added",
-        "registry_id": "NCT07965152",
-        "title": "Thymectomy in Patients With Myasthenia Gravis: A Retrospective Cohort Study",
-        "first_post_date": "2026-11-30",
-        "url": "https://clinicaltrials.gov/study/NCT07965152",
+        "event_type": "status_change",
+        "registry_id": "NCT05635266",
+        "title": "A Single-Site Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+        "from_status": "UNKNOWN",
+        "to_status": "RECRUITING",
+        "from_label": "未知",
+        "to_label": "招募中",
+        "updated_date": "2026-12-02",
+        "url": "https://clinicaltrials.gov/study/NCT05635266",
+        "change_summary": "状态：未知 → 招募中",
         "drug_name": "",
         "phase_label": "未标注"
       },
       {
         "event_type": "updated",
-        "registry_id": "NCT07673744",
-        "title": "A Phase 2, Randomized, Double-blind, Multicenter, Placebo-controlled Study to Evaluate the Efficacy and Safety of Maintenance Ublituximab Treatment Following Induction With Efgartigimod Administration in Adults With Myasthenia Gravis",
-        "updated_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07673744",
-        "change_summary": "研究地点：0 → 9 个",
-        "drug_name": "Ublituximab (抗CD20单抗)",
-        "phase_label": "Phase 2"
-      },
-      {
-        "event_type": "updated",
-        "registry_id": "NCT07647510",
-        "title": "A Phase 3 Global, Multicenter, Randomized, Double-blind, Placebo-controlled Study to Demonstrate the Efficacy, Safety, and Tolerability of Claseprubart (DNTH103) in Patients With Generalized Myasthenia Gravis (EMERGE)",
-        "updated_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT07647510",
-        "change_summary": "研究地点：0 → 17 个",
-        "drug_name": "Claseprubart",
+        "registry_id": "NCT07463521",
+        "title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Rozanolixizumab in Adult Participants With Ocular Myasthenia Gravis",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT07463521",
+        "change_summary": "研究地点：36 → 37 个",
+        "drug_name": "Rozanolixizumab (罗泽利昔珠单抗)",
         "phase_label": "Phase 3"
       },
       {
         "event_type": "updated",
-        "registry_id": "NCT05265273",
-        "title": "An Open-Label Uncontrolled Multicenter Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety and Activity of Nipocalimab in Children Aged 2 to Less Than 18 Years With Generalized Myasthenia Gravis",
-        "updated_date": "2026-12-01",
-        "url": "https://clinicaltrials.gov/study/NCT05265273",
-        "change_summary": "研究地点：0 → 19 个",
-        "drug_name": "Nipocalimab (尼卡利单抗)",
-        "phase_label": "Phase 2 / Phase 3"
+        "registry_id": "NCT07246564",
+        "title": "An Open-label, Prospective, Single-arm Study Assessing the Efficacy and Safety of Rozanolixizumab in Adult Chinese Participants With Generalized Myasthenia Gravis",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT07246564",
+        "change_summary": "其他字段更新",
+        "drug_name": "Rozanolixizumab (罗泽利昔珠单抗)",
+        "phase_label": "Phase 4"
       },
       {
         "event_type": "updated",
-        "registry_id": "NCT06680037",
-        "title": "A Phase 1, Open-label Study to Evaluate the Safety and Clinical Activity of Azercabtagene Zapreleucel in Participants With B-cell Mediated Autoimmune Disorders",
-        "updated_date": "2026-11-30",
-        "url": "https://clinicaltrials.gov/study/NCT06680037",
-        "change_summary": "研究地点：0 → 8 个",
-        "drug_name": "Azercabtagene zapreleucel (azer-cel)",
-        "phase_label": "Phase 1"
+        "registry_id": "NCT07039916",
+        "title": "A Phase 3, Multicenter, Randomized, Placebo-Controlled, Double-Blind Study to Assess the Efficacy and Safety of IMVT-1402 in Patients With Mild to Severe Generalized Myasthenia Gravis",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT07039916",
+        "change_summary": "研究地点：93 → 97 个",
+        "drug_name": "IMVT-1402",
+        "phase_label": "Phase 3"
+      },
+      {
+        "event_type": "updated",
+        "registry_id": "NCT06743490",
+        "title": "Capturing Key Symptoms Using Smartphone Recordings in Patients With Myasthenia Gravis (CAPTURE-MG)",
+        "updated_date": "2026-12-04",
+        "url": "https://clinicaltrials.gov/study/NCT06743490",
+        "change_summary": "主要完成日期：2026-08-28 → 2027-01-10",
+        "drug_name": "",
+        "phase_label": "未标注"
+      },
+      {
+        "event_type": "updated",
+        "registry_id": "NCT07939802",
+        "title": "A Phase 2 Multicenter Study Evaluating the Efficacy and Safety of Felzartamab Compared to Placebo in Adults With Generalized Myasthenia Gravis",
+        "updated_date": "2026-12-03",
+        "url": "https://clinicaltrials.gov/study/NCT07939802",
+        "change_summary": "其他字段更新",
+        "drug_name": "Felzartamab",
+        "phase_label": "Phase 2"
       }
     ]
   },
@@ -217,15 +229,15 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
     "phase_concentration": [
       {
         "label": "未标注",
-        "count": 243
+        "count": 244
       },
       {
         "label": "Phase 3",
-        "count": 93
+        "count": 94
       },
       {
         "label": "Phase 2",
-        "count": 49
+        "count": 48
       },
       {
         "label": "Phase 1",
@@ -260,7 +272,7 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
           "count": 2
         },
         {
-          "label": "SHR-2173 injection",
+          "label": "Claseprubart",
           "count": 1
         }
       ],
@@ -271,10 +283,10 @@ window.MG_CLINICAL_TRIALS_SUMMARY = {
         },
         {
           "label": "Phase 3",
-          "count": 6
+          "count": 7
         },
         {
-          "label": "Phase 2",
+          "label": "Phase 1",
           "count": 5
         }
       ]
