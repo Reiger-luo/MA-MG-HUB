@@ -174,6 +174,7 @@
             <button class="kg-lens-tab active" type="button" role="tab" aria-selected="true" data-china-network-lens="paper">文章合作</button>
             <button class="kg-lens-tab" type="button" role="tab" aria-selected="false" data-china-network-lens="trial">试验执行</button>
             <button class="kg-lens-tab" type="button" role="tab" aria-selected="false" data-china-network-lens="cross">交叉分层</button>
+            <button class="kg-lens-tab" type="button" role="tab" aria-selected="false" data-china-network-lens="author">作者合作</button>
           </div>
           <p class="panel-caption" id="chinaNetworkCaption">医院合作图的节点、合作边、指标与文献均使用第一作者 + 通讯作者口径（PubMed 无标准化通讯作者标签时使用 email-derived 候选，缺失时末位作者 fallback）；省级证据图与医院排行使用全作者 affiliation 口径。地域与药物是两图共享的全局筛选，医院搜索与合作强度只影响合作图。标题药物命中优先于摘要、关键词、MeSH/Chemicals，仅表示文献相关线索，不等同于干预结论。</p>
         </div>
@@ -221,6 +222,7 @@
               <label class="china-network-control-label" for="chinaNetworkEdgeWeight">合作强度
                 <select class="filter-input compact-select" id="chinaNetworkEdgeWeight">
                   <option value="1" selected>全部边 ≥1</option>
+                  <option value="2">常用边 ≥2</option>
                   <option value="3">中强边 ≥3</option>
                   <option value="5">核心边 ≥5</option>
                 </select>

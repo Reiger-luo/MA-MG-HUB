@@ -213,6 +213,12 @@ def pipeline_steps(args, full_available: bool | None = None) -> list[PipelineSte
             # wiki 策展层与网站同步：vault 不存在时 builder 自带 last-good 保底。
             PipelineStep("sync-wiki-curated-topics", py("build-curated-topic-data.py"), outputs=[DATA / "curated-topics.js"]),
             PipelineStep("build-china-author-network", py("buildChinaAuthorNetwork.py"), outputs=[DATA / "china-author-network.js"]),
+            # 作者级合作网络依赖上一步的第一/通讯作者产物。
+            PipelineStep(
+                "build-author-collaboration-network",
+                py("buildAuthorCollaborationNetwork.py"),
+                outputs=[DATA / "author-collaboration-network.js"],
+            ),
         ])
     steps.extend([
         PipelineStep("build-landscape-insights", py("buildLandscapeInsights.py"), outputs=[DATA / "landscapeInsights.js"]),

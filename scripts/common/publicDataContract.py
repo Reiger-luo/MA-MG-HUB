@@ -11,6 +11,7 @@ from pathlib import Path
 
 publicDataGlobals = {
     "backendOptions.js": "MG_BACKEND_OPTIONS",
+    "author-collaboration-network.js": "MG_AUTHOR_COLLABORATION_NETWORK",
     "china-author-network.js": "MG_CHINA_AUTHOR_NETWORK",
     "china-network-crosslens.js": "MG_CHINA_NETWORK_CROSSLENS",
     "clinical-trial-sites-network.js": "MG_CLINICAL_TRIAL_SITES_NETWORK",

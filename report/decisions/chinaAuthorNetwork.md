@@ -60,3 +60,15 @@
 
 - 数据构建：`scripts/buildChinaNetworkCrossLens.py`
 - 公开数据：`data/china-network-crosslens.js`
+
+## 补充决定：作者合作视角（2026-12-06）
+
+18. 文章大类保留两个粒度：医院级联络图（既有）与作者级合作图（新增）。试验与交叉分层视角保持医院级，不下探作者。
+19. 作者视角只使用已保留的第一/通讯作者（`authors_graph`），不重建全作者库；重名作者按姓名 + 医院 ID 区分，同名不同院区不合并。
+20. 作者-作者边为同一 PMID 共同署名，默认边阈值 2；只输出聚合计数，不输出原始 emails 字段或联系方式。
+21. 作者视角不提供省级图；节点详情最多列 8 篇文献并回链文章视角，避免长列表淹没页面。
+
+权威实现追加：
+
+- 数据构建：`scripts/buildAuthorCollaborationNetwork.py`
+- 公开数据：`data/author-collaboration-network.js`

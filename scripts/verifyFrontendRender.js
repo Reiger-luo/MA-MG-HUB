@@ -598,6 +598,18 @@ try {
     trialRenderDoc.querySelector('#chinaNetworkMapCaption').textContent.indexOf('ClinicalTrials.gov') >= 0 &&
     trialRenderDoc.querySelector('#chinaNetworkHeatmap').textContent.indexOf(' 项') >= 0, '');
 
+  const authorRenderDoc = bootPage('pages/knowledge.html',
+    knowledgeScripts.concat(['assets/china-provinces-map.js', 'assets/chinaAuthorNetwork.js']),
+    read('data/author-collaboration-network.js'), true);
+  const authorButton = authorRenderDoc.querySelector('[data-china-network-lens="author"]');
+  if (authorButton) authorButton.click();
+  check('作者合作视角渲染作者节点与共著边，且不提供省级图',
+    Boolean(authorButton) &&
+    Boolean(authorRenderDoc.querySelector('#chinaAuthorNetworkGraph line[data-edge-id]')) &&
+    authorRenderDoc.querySelector('#chinaNetworkStats').textContent.indexOf('合作作者') >= 0 &&
+    authorRenderDoc.querySelector('#chinaNetworkDetail').textContent.indexOf('作者合作视图') >= 0 &&
+    authorRenderDoc.querySelector('#chinaNetworkHeatmap').textContent.indexOf('作者视角不提供省级图') >= 0, '');
+
   const crossData = read('data/china-author-network.js') + '\n' + read('data/china-network-crosslens.js');
   const crossDoc = bootPage('pages/knowledge.html',
     knowledgeScripts.concat(['assets/china-provinces-map.js', 'assets/chinaAuthorNetwork.js']),

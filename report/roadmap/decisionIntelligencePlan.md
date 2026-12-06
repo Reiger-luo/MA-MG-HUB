@@ -48,6 +48,7 @@
 | `data/china-author-network.js` | `window.MG_CHINA_AUTHOR_NETWORK` | 中国机构合作、作者、主题、药物和 PMID |
 | `data/clinical-trial-sites-network.js` | `window.MG_CLINICAL_TRIAL_SITES_NETWORK` | 中国试验分中心医院、同一 NCT 共试边、机制分类和试验明细 |
 | `data/china-network-crosslens.js` | `window.MG_CHINA_NETWORK_CROSSLENS` | 文章量与试验数交叉分层、四象限阈值和双视角医院指标 |
+| `data/author-collaboration-network.js` | `window.MG_AUTHOR_COLLABORATION_NETWORK` | 第一/通讯作者节点与共同署名合作边 |
 | `data/expert-profiles-china.js` | `window.MG_EXPERT_PROFILE_CHINA` | China-only 公开作者画像、机构、兴趣和时间线 |
 | `data/china-regulatory-status.json` | JSON `drugs[]` | 仅承载 NMPA/CDE 中国监管；保留为诊治格局 NMPA 竞争列与情报中心监管频道的数据源；仅在适用人群、剂量或说明书边界必须核查时被 Brief 引用 |
 | `data/global-regulatory-status.json` | JSON `drugs[]` | 境外 FDA/EU 获批独立存储，构建时并入情报中心监管频道；逐条标注审批机构与真实获批日，与 NMPA 数据文件分离以免误标 |

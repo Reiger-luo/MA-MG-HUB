@@ -16,7 +16,8 @@
   var DATA_SOURCES = {
     paper: { src: 'data/china-author-network.js', global: 'MG_CHINA_AUTHOR_NETWORK' },
     trial: { src: 'data/clinical-trial-sites-network.js', global: 'MG_CLINICAL_TRIAL_SITES_NETWORK' },
-    cross: { src: 'data/china-network-crosslens.js', global: 'MG_CHINA_NETWORK_CROSSLENS' }
+    cross: { src: 'data/china-network-crosslens.js', global: 'MG_CHINA_NETWORK_CROSSLENS' },
+    author: { src: 'data/author-collaboration-network.js', global: 'MG_AUTHOR_COLLABORATION_NETWORK' }
   };
 
   var LENS_COPY = {
@@ -76,6 +77,30 @@
       statEdge: '合作机会', statEdgeNote: 'high paper / low trial',
       statAllPaper: '执行型中心', statAllPaperNote: 'low paper / high trial',
       statAllHospital: '双低中心'
+    },
+    author: {
+      caption: '作者合作网络只看文献的第一作者与通讯作者：节点是作者（姓名 + 医院），边是两人在同一篇文献共同署名。同名不同医院视为不同作者；连线不代表私人关系或因果。',
+      graphTitle: '作者合作图',
+      statPaper: '合作文献', statPaperNote: 'unique PMID',
+      statHospital: '合作作者', statHospitalNote: 'first/corresponding',
+      statEdge: '合作边', statEdgeNote: 'co-authored PMID >= 2',
+      statAllPaper: '多作者文献', statAllPaperNote: 'papers with 2+ authors',
+      statAllHospital: '全部作者',
+      legendEdge: '线 = 两名作者共同署名 PMID，节点大小 = 参与文献量',
+      legendEmpty: '当前筛选无合作边，已显示该地区发文量最高的作者',
+      nodeView: '作者合作视图', nodeSub: '第一作者 + 通讯作者',
+      nodeCtx: '第一/通讯作者；合作边按共同署名文献',
+      nodeEmpty: '该作者在当前筛选下没有合作文献。',
+      nodeAuthors: '所属医院', nodeTopics: '角色',
+      nodeOverview: '当前上下文共同署名文献 ', nodeUnit: ' 篇 · 当前上下文合作作者 ',
+      nodeCollab: '合作作者', nodeDrugNote: '文献口径', nodeList: '文献 · 第一/通讯作者口径',
+      nodeCollaboratorNote: 'PMID',
+      nodeCollabEmpty: '暂无合作边；可能是单作者文献或未达到当前阈值。',
+      edgeView: '作者合作', edgeSub: '两名作者共同署名',
+      edgeCtx: '两名作者共同署名；edge_weight 为去重 PMID 数',
+      edgeEmpty: '所选合作边没有符合当前筛选的文献。',
+      edgeTopics: '共同主题', edgeAuthors: '署名角色',
+      edgeDrugNote: '合作文献', edgeList: '合作 PMID', idLabel: 'PMID'
     }
   };
 
@@ -185,13 +210,15 @@
   }
 
   function mapCardTitle() {
-    return lens === 'trial' ? '中国省级试验中心分布' : '中国省级医院分布';
+    if (lens === 'trial') return '中国省级试验中心分布';
+    if (lens === 'author') return '作者视角 · 无省级图';
+    return '中国省级医院分布';
   }
 
   function mapCardCaption() {
-    return lens === 'trial'
-      ? 'ClinicalTrials.gov 注册分中心口径'
-      : '全部作者 affiliation 口径';
+    if (lens === 'trial') return 'ClinicalTrials.gov 注册分中心口径';
+    if (lens === 'author') return '作者级视角仅展示署名合作';
+    return '全部作者 affiliation 口径';
   }
 
   function toTags(dict) {
@@ -269,12 +296,71 @@
     };
   }
 
+  function adaptAuthorPayload(raw) {
+    if (!raw) return null;
+    var articlePayload = window.MG_CHINA_AUTHOR_NETWORK || {};
+    var nodes = (raw.nodes || []).map(function (node) {
+      return Object.assign({}, node, {
+        paper_count: node.paper_count || 0,
+        all_author_paper_count: node.paper_count || 0,
+        paper_ids: (node.paper_ids || []).slice(0, 8),
+        all_author_paper_ids: node.paper_ids || [],
+        drug_paper_ids: {},
+        all_author_drug_paper_ids: {},
+        collaborator_count: 0,
+        degree: 0,
+        top_authors: (node.hospital_labels || []).map(function (label) { return { label: label, count: 1 }; }),
+        top_topics: [{ label: '第一作者 ' + (node.first_author_paper_count || 0), count: 1 },
+          { label: '通讯作者 ' + (node.corresponding_author_paper_count || 0), count: 1 }],
+        drug_counts: {},
+        all_author_drug_counts: {},
+        hospital_labels: node.hospital_labels || []
+      });
+    });
+    var edges = (raw.edges || []).map(function (edge) {
+      return Object.assign({}, edge, {
+        paper_ids: edge.paper_ids || [],
+        edge_weight: edge.weight || 0,
+        display_weight: edge.weight || 0,
+        top_authors: [],
+        top_topics: [],
+        drug_counts: {}
+      });
+    });
+    var degreeById = {};
+    edges.forEach(function (edge) {
+      degreeById[edge.source] = (degreeById[edge.source] || 0) + 1;
+      degreeById[edge.target] = (degreeById[edge.target] || 0) + 1;
+    });
+    nodes.forEach(function (node) {
+      node.collaborator_count = degreeById[node.id] || 0;
+      node.degree = node.collaborator_count;
+    });
+    return {
+      generated_at: raw.generated_at,
+      source_scope: raw.source_scope,
+      source: raw.source,
+      summary: raw.summary,
+      inclusion_policy: raw.inclusion_policy,
+      display_policy: raw.display_policy,
+      nodes: nodes,
+      edges: edges,
+      papers: raw.papers || {},
+      heatmap: [],
+      drug_catalog: articlePayload.drug_catalog || [],
+      _isAuthor: true
+    };
+  }
+
   function refreshData() {
     var raw;
     if (lens === 'cross') raw = lensPayloads.cross || window.MG_CHINA_NETWORK_CROSSLENS;
+    else if (lens === 'author') raw = lensPayloads.author || window.MG_AUTHOR_COLLABORATION_NETWORK;
     else if (lens === 'trial') raw = lensPayloads.trial || window.MG_CLINICAL_TRIAL_SITES_NETWORK;
     else raw = lensPayloads.paper || window.MG_CHINA_AUTHOR_NETWORK;
-    payload = lens === 'trial' ? adaptTrialPayload(raw) : (raw || null);
+    payload = lens === 'trial' ? adaptTrialPayload(raw)
+      : lens === 'author' ? adaptAuthorPayload(raw)
+      : (raw || null);
     nodes = payload && payload.nodes ? payload.nodes : [];
     edges = payload && payload.edges ? payload.edges : [];
     papers = payload && payload.papers ? payload.papers : {};
@@ -490,8 +576,10 @@
     var summary = payload.summary || {};
     var hospitalCount = summary.hospitals != null ? summary.hospitals
       : (summary.nodes != null ? summary.nodes : summary.aligned_nodes);
-    el.badge.textContent = (payload.generated_at || '—') + ' · ' + compactNumber(hospitalCount) +
-      (lens === 'cross' ? ' aligned hospitals' : ' hospitals');
+    var badgeUnit = ' hospitals';
+    if (lens === 'cross') badgeUnit = ' aligned hospitals';
+    if (lens === 'author') { hospitalCount = summary.authors || 0; badgeUnit = ' authors'; }
+    el.badge.textContent = (payload.generated_at || '—') + ' · ' + compactNumber(hospitalCount) + badgeUnit;
   }
 
   function renderStats() {
@@ -792,7 +880,8 @@
       nodeMetadata +
       '<div class="kg-detail-section"><h4>药物标签</h4>' + renderDrugCounts(node.drug_counts, text.nodeDrugNote) + '</div>' +
       '<div class="kg-detail-section china-network-node-detail-section"><h4>' + text.nodeList + '</h4>' +
-      renderPaperList(nodePaperIds, null, true, 'china-network-node-detail-list') + '</div>';
+      renderPaperList(nodePaperIds, null, true, 'china-network-node-detail-list') +
+      '</div>';
     bindDetailEdgeButtons();
   }
 
@@ -1333,7 +1422,15 @@
     if (el.crossCard) el.crossCard.hidden = true;
     renderStats();
     renderGraph();
-    renderHeatmap();
+    if (lens === 'author') {
+      if (el.heatmap) {
+        el.heatmap.innerHTML = '<div class="china-network-map-head"><div><h3>作者视角不提供省级图</h3>' +
+          '<p>本视角的节点是作者而非医院；省级证据分布请切换到「文章合作」或「试验执行」视角。' +
+          '作者所属医院在节点详情与文献清单中可见。</p></div></div>';
+      }
+    } else {
+      renderHeatmap();
+    }
   }
 
   function rerenderActiveDetail() {
@@ -1475,6 +1572,12 @@
       el.notice.textContent = '试验执行视角：节点 = ClinicalTrials.gov 注册的中国分中心医院，边 = 同一 NCT 试验的分中心共现；统计单位为试验项（非文献篇），边权重为去重 NCT 数。药物筛选在此视角不适用（试验按机制分类展示）。仅供导航，不代表学术合作或因果关系。数据来源 ClinicalTrials.gov，生成时间 ' + (src.generated_at || '未知') + '。';
       return;
     }
+    if (lens === 'author') {
+      var authorSrc = window.MG_AUTHOR_COLLABORATION_NETWORK || {};
+      el.notice.textContent = '作者合作视角：节点 = 文献的第一作者与通讯作者（姓名 + 医院），边 = 两人共同署名的文献；边权重为去重 PMID 数。同名不同医院视为不同作者，连线不代表私人关系或因果。中间作者不在本视角内。数据来源 china-author-network.js，生成时间 ' +
+        (authorSrc.generated_at || '未知') + '。';
+      return;
+    }
     var cross = window.MG_CHINA_NETWORK_CROSSLENS || {};
     var method = cross.method || {};
     el.notice.textContent = '交叉分层视角：只含两图可对齐的同一医院，按文章数与试验数的中位数分四象限；统计单位混合（篇 / 项），仅供中心筛选导航，不代表学术合作或因果关系。阈值 文章 ≥ ' +
@@ -1483,7 +1586,7 @@
   }
 
   function setLens(next, focusNodeId) {
-    if (next !== 'paper' && next !== 'trial' && next !== 'cross') return;
+    if (next !== 'paper' && next !== 'trial' && next !== 'cross' && next !== 'author') return;
     if (next === lens) {
       if (focusNodeId && lens !== 'cross') selectNode(focusNodeId);
       return;
@@ -1500,7 +1603,7 @@
     selectedMapProvince = '';
     selectedMapHospitalId = '';
     if (el.geo) el.geo.value = 'mainland';
-    if (el.edgeWeight) el.edgeWeight.value = lens === 'trial' ? '2' : '1';
+    if (el.edgeWeight) el.edgeWeight.value = (lens === 'trial' || lens === 'author') ? '2' : '1';
     if (el.search) el.search.value = '';
     if (el.hospitalSearch) el.hospitalSearch.value = '';
     if (el.drugFilter) {
