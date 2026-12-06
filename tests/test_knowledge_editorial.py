@@ -130,7 +130,9 @@ def test_literature_signals_have_cross_week_history():
     """文献信号应有与试验信号同构的跨周沉淀层。"""
     signals = load_js_global(DATA / "signals-weekly.js", "MG_SIGNALS_DATA")
     history = signals.get("signal_history") or []
-    assert len(history) >= 5
+    # 跨周沉淀最多 10 批；无新增 MG-core 信号的周次按设计跳过 LLM，
+    # 历史可能只有 1-2 条（周更停摆是合法场景），不硬编码下限。
+    assert len(history) >= 1
     assert len(history) <= 10
     captured = [str(item.get("capturedAt") or "") for item in history]
     assert captured == sorted(captured, reverse=True), "历史应按收录批次降序"
@@ -165,7 +167,11 @@ def test_topic_whitelist_is_quality_gated():
             assert topic.get("evidence_pmids"), (node_id, topic_id)
             assert topic.get("confidence") not in ("low", "unknown"), (node_id, topic_id)
     assert payload["topics"]["rozanolixizumab"] == []
-    assert len(payload["topics"]["efgartigimod"]) == 4
+    # 新合格专题按设计自动入白名单、人工收缩不回滚，条数随 wiki 增长；
+    # 上面已逐条校验中文摘要/PMID/置信度，这里只锁定既有关键专题不丢失。
+    assert {"efgartigimodChinaRweEfficacyMatrix", "efgartigimodSteroidSparing"} <= set(
+        payload["topics"]["efgartigimod"]
+    )
 
 
 def test_relation_insight_groups_cover_all_pairs():

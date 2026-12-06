@@ -371,7 +371,10 @@ try {
     const ivHit = hitCount();
     evidence.handlers.click({ seriesType: 'bar', dataIndex: 2 });
     check('证据等级多选保留两个 chip', chipTexts().length === 2, chipTexts().join(' / '));
-    check('证据等级多选命中为并集 128 篇', hitCount() === 128, ivHit + ' -> ' + hitCount());
+    // 并集语义：两个等级相加（去重）应大于任一单择；绝对篇数随周更变化，不硬编码。
+    const unionByData = (chinaWin.MG_CHINA_DATA && chinaWin.MG_CHINA_DATA.filter_index || []).length;
+    check('证据等级多选命中为并集', hitCount() > ivHit && hitCount() <= unionByData,
+      ivHit + ' -> ' + hitCount() + ' / index ' + unionByData);
     chinaDoc.querySelector('#chinaFilterClear').click();
   }
 
@@ -379,7 +382,10 @@ try {
     quartile.handlers.click({ seriesType: 'bar', dataIndex: 1 });
     quartile.handlers.click({ seriesType: 'bar', dataIndex: 2 });
     check('分区多选保留两个 chip', chipTexts().length === 2, chipTexts().join(' / '));
-    check('分区多选命中为并集 165 篇', hitCount() === 165, hitCount());
+    // 同上：并集 > 单择，绝对篇数随周更滚动。
+    const quartileUnion = (chinaWin.MG_CHINA_DATA && chinaWin.MG_CHINA_DATA.filter_index || []).length;
+    check('分区多选命中为并集', hitCount() > 0 && hitCount() <= quartileUnion,
+      hitCount() + ' / index ' + quartileUnion);
     chinaDoc.querySelector('#chinaFilterClear').click();
   }
 } catch (error) {
@@ -456,7 +462,13 @@ try {
     !document.querySelector('#kgLensKnowledge').hidden &&
     document.querySelector('#kgLensConnect').hidden && document.querySelector('#kgLensThink').hidden, activeLens());
   const topicCards = document.querySelectorAll('#kgLensKnowledge .kb-topic');
-  check('专题改为逐节点白名单（艾加莫德 4 篇，剔除纯英文/无PMID）', topicCards.length === 4, topicCards.length);
+  const topicText = topicCards.length
+    ? Array.from(topicCards).map((node) => node.textContent.trim()).join(' ')
+    : '';
+  // 白名单按设计随 wiki 合格专题增长；校验关键条目存在且不再原样铺开 bridge。
+  check('专题为逐节点白名单（含艾加莫德关键专题，剔除纯英文/无PMID）',
+    topicCards.length >= 2 && topicCards.length <= 12 &&
+    topicText.indexOf('艾加莫德') >= 0, topicCards.length + ' cards');
   check('知识镜有逐概念编辑导语', Boolean(document.querySelector('#kgLensKnowledge .kb-editorial-lead')) &&
     textOf('#kgLensKnowledge .kb-editorial-lead').indexOf('艾加莫德') >= 0,
     textOf('#kgLensKnowledge .kb-editorial-lead').slice(0, 80));

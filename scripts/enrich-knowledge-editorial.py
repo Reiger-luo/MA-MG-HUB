@@ -112,6 +112,37 @@ def valid_links() -> dict[str, set[str]]:
     }
 
 
+def repair_stale_links(editorial: dict, links: dict[str, set[str]]) -> list[dict[str, str]]:
+    """修复存量概念锚点：周更后目标（如信号 L03）可能已滚出窗口。
+
+    编辑层正文是审阅过的资产，不因锚点失效而丢弃；只把 link 降级到明确
+    存在的锚点。优先根概念 topic（最稳定），否则取第一个有效 question。
+    每次降级都记入 applied 日志，可追溯。
+    """
+    repaired: list[dict[str, str]] = []
+    for node_id, item in (editorial.get("concepts") or {}).items():
+        if not isinstance(item, dict):
+            continue
+        link = str(item.get("link") or "")
+        kind, _, value = link.partition(":")
+        if kind in links and value in links[kind]:
+            continue
+        replacement = ""
+        root_id = "myastheniaGravis"
+        if root_id in (links.get("topic") or set()):
+            replacement = f"topic:{root_id}"
+        else:
+            for candidate_kind in ("question", "chapter", "divergence"):
+                values = sorted(links.get(candidate_kind) or [])
+                if values:
+                    replacement = f"{candidate_kind}:{values[0]}"
+                    break
+        if replacement:
+            repaired.append({"id": node_id, "from": link, "to": replacement})
+            item["link"] = replacement
+    return repaired
+
+
 def parse_llm_json(text: str):
     try:
         return json.loads(text)
@@ -273,7 +304,12 @@ def main() -> int:
             llm_note += f"；wiki 专题同步跳过：{type(exc).__name__}"
 
     applied = [gap for gap in gaps if gap.get("draft")]
-    if applied or new_topics:
+    # 存量锚点失效修复独立于本轮 LLM 是否产出 draft：信号每周滚动，
+    # 旧锚点（如 signal:L03）滚出窗口后必须降级到有效锚点，否则前端回链的着陆点不存在。
+    repaired_links = repair_stale_links(editorial, links)
+    if repaired_links:
+        print("失效锚点已降级：" + ", ".join(f"{x['id']} {x['from']}->{x['to']}" for x in repaired_links))
+    if applied or new_topics or repaired_links:
         editorial["generated_at"] = payload["generated_at"]
         editorial["version"] = "llm-auto-" + payload["generated_at"][:10]
         for gap in applied:
@@ -291,6 +327,12 @@ def main() -> int:
                 "mode": "wiki_whitelist_sync",
                 "topic_ids": [t["id"] for t in new_topics],
                 "node_ids": [t["node"] for t in new_topics],
+            })
+        if repaired_links:
+            log.append({
+                "at": payload["generated_at"],
+                "mode": "stale_link_repair",
+                "links": repaired_links,
             })
         atomic_write_js_global(DATA / "knowledgeEditorial.js", "MG_KNOWLEDGE_EDITORIAL", editorial,
                                header="/* MA-MG-HUB 知识库编辑层 · 每周 LLM 自动校对写入。 */\n")
