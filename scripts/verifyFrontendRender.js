@@ -535,7 +535,25 @@ try {
   check('思考镜有编辑策展问题且锚到确切位置', Boolean(document.querySelector('#kgLensThink .kb-editorial-thought')) &&
     Array.from(document.querySelectorAll('#kgLensThink .kb-editorial-thought a'))
       .some((a) => /landscape\.html\?tab=questions&question=q-rwe-efg/.test(a.getAttribute('href'))), '');
-  check('思考镜渲染近期信号落点', document.querySelectorAll('#kgLensThink .kb-signal-card').length > 0, '');
+  // 「近期信号落点」是按关键词加权推断的前 4 命中，哪些节点有落点随每周信号措辞而变，
+  // 默认节点恰好没有落点是设计内的降级（渲染空态提示）。因此不硬编码"当前节点必须有卡片"，
+  // 改为验证落点区结构正确 + 整条落点索引确实生效（至少一个节点有卡片），避免每周假失败。
+  const thinkText = textOf('#kgLensThink');
+  const signalCardsNow = document.querySelectorAll('#kgLensThink .kb-signal-card').length;
+  check('思考镜落点区结构正确（卡片或空态）',
+    thinkText.indexOf('近期信号落点') >= 0 &&
+    (signalCardsNow > 0 || thinkText.indexOf('近期没有落在') >= 0),
+    '当前节点卡片=' + signalCardsNow);
+  const allNodeEls = Array.from(document.querySelectorAll('#knowledgeGraph .kg-node'));
+  let nodesWithSignal = 0;
+  allNodeEls.forEach((nodeEl) => {
+    nodeEl.dispatchEvent(new win.Event('click', { bubbles: true }));
+    if (document.querySelectorAll('#kgLensThink .kb-signal-card').length > 0) nodesWithSignal += 1;
+  });
+  check('落点索引生效（至少一个概念有近期信号）', nodesWithSignal > 0,
+    nodesWithSignal + '/' + allNodeEls.length + ' 个概念有落点');
+  const defaultNodeEl = document.querySelector('#knowledgeGraph .kg-node[data-id="efgartigimod"]');
+  if (defaultNodeEl) defaultNodeEl.dispatchEvent(new win.Event('click', { bubbles: true }));
   const questionLinks = Array.from(document.querySelectorAll('#kgLensThink .kb-question-card a'));
   check('开放问题卡回链诊治格局对应问题', questionLinks.length > 0 &&
     questionLinks.every((anchor) => /landscape\.html\?tab=questions&question=/.test(anchor.getAttribute('href'))), '');
