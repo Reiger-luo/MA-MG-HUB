@@ -1,81 +1,45 @@
 {
   "schema_version": "1.0",
   "source": "ChinaDrugTrials.org.cn",
-  "generated_at": "2026-12-06T21:03:30.500232+00:00",
+  "generated_at": "2026-12-13T21:01:45.576604+00:00",
   "inputs": [
     {
       "name": "cde-live-crawl",
       "sha256": ""
     }
   ],
-  "old_count": 52,
-  "new_count": 53,
+  "old_count": 53,
+  "new_count": 54,
   "added_count": 1,
-  "updated_count": 51,
+  "updated_count": 1,
   "removed_count": 0,
   "enriched_count": 0,
-  "unchanged_count": 1,
+  "unchanged_count": 52,
   "added": [
     {
       "registry": "ChinaDrugTrials",
-      "registry_id": "CTR20264604",
-      "title": "一项评价MIL62注射液治疗全身型重症肌无力有效性和安全性的Ⅲ期临床研究",
-      "drug_name": "MIL62注射液",
-      "indication": "乙酰胆碱受体（AChR）抗体阳性或肌肉特异性酪氨酸激酶（MuSK）抗体阳性的全身型重症肌无力（gMG）",
+      "registry_id": "CTR20262084",
+      "title": "一项在健康参与者中评估BTL-203安全性、耐受性、药代动力学、药效学及免疫原性的I期临床研究",
+      "drug_name": "BTL-203注射液",
+      "indication": "全身型重症肌无力",
       "status": "NOT_YET_RECRUITING",
       "status_raw": "进行中 尚未招募",
-      "phase": "3",
-      "sponsor": "北京天广实生物技术股份有限公司/ 北京华放天实生物制药有限责任公司",
-      "registered_date": "2026-12-04",
-      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=b6e49d469bf840cbaa606b5694ac9954",
-      "protocol_version": "V1.0",
-      "protocol_version_date": "2026-10-09",
+      "phase": "1",
+      "sponsor": "本道生物科技（杭州）有限公司",
+      "registered_date": "2026-05-29",
+      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f929c0de611840f4b8cd019dc493edfb",
+      "protocol_version": "2.0",
+      "protocol_version_date": "2026-10-21",
       "first_consent_date": "国内：登记人暂未填写该信息；",
       "first_enrollment_date": "国内：登记人暂未填写该信息；",
       "completion_date": "国内：登记人暂未填写该信息；",
-      "enrollment_target": "国内: 192 ；",
+      "enrollment_target": "国内: 登记人暂未填写该信息；",
       "enrollment_actual": "国内: 登记人暂未填写该信息；"
     }
   ],
   "updated": [
     {
-      "registry_id": "CTR20264227",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20264227",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c6059445413149108297afca6bd966ea"
-        }
-      }
-    },
-    {
       "registry_id": "CTR20263476",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263476",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8e1f900d432b4c758c4aba40031c2f06"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20263335",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263335",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=936bb17a587e4ae6b0d48a7b93660874"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20263154",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20263154",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=b45368d75fa049dc9c9356e1864aae41"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20262521",
       "changes": {
         "status": {
           "before": "NOT_YET_RECRUITING",
@@ -86,434 +50,20 @@
           "after": "进行中 招募中"
         },
         "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262521",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=9ed218c37b004420ad1dfe1b40d73e73"
+          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8e1f900d432b4c758c4aba40031c2f06",
+          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=307ae7779bf24549b50e1f7d68123b5d"
         },
         "first_consent_date": {
-          "before": "国内：登记人暂未填写该信息； 国际：2026-09-16；",
-          "after": "国内：2026-11-25； 国际：2026-09-16；"
+          "before": "国内：登记人暂未填写该信息；",
+          "after": "国内：2026-11-17；"
         },
         "first_enrollment_date": {
-          "before": "国内：登记人暂未填写该信息； 国际：2026-09-16；",
-          "after": "国内：2026-11-25； 国际：2026-09-16；"
+          "before": "国内：登记人暂未填写该信息；",
+          "after": "国内：2026-12-03；"
         },
         "enrollment_actual": {
-          "before": "国内: 登记人暂未填写该信息； 国际: 1 ；",
-          "after": "国内: 1 ； 国际: 2 ；"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20262520",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262520",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=123b461a8a804c679d7ed92c6da3e84d"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20262341",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262341",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=52f30d1fb5ac40c3a40e96a9a0bd1f53"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20262309",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262309",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=e8626c09a8f04561bee942e09bee782e"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20262306",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262306",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=db1db0af74524b8299478eb312b84981"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20262007",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20262007",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=9d9b290fb20d48639ff6389169a6de2e"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20255231",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255231",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=5576f3c3dcec4a06b714242472852e29"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20255007",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20255007",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=ec754ca9861f4de8bf41260d1f8f7e9f"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20254130",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20254130",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=9306668e603e4adbac11c919cd1b96d3"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20253934",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20253934",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c0f1b0eb7a0946ae86acec30086da06e"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20253415",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20253415",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=d0f618be2a6a4e73a8b9354a217d30c3"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20252892",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252892",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=b45aedf9875245c39c71f81b2ca5e713"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20252589",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252589",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=4bbd391ed5ba4eafa965f0f6b434a39c"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20252199",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252199",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=36d61e42977241beb18a9c1d5f1e685f"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20252198",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20252198",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=e3240cd5b5b9410a9821062af3d84e29"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20244895",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244895",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=2059748ad4a74b9eb82dab1e50756ad8"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20244175",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244175",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8700802fae254cecb9b48266b36a1974"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20244003",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20244003",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f43c77080b3a443ab6cda3a359214095"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20243878",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243878",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=08bec415b3054bb58193fa6ff7136420"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20243857",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243857",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=d92b4ed8654948768266feca429e6fc2"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20243185",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20243185",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=ddb1c766f74d4a1b8d03a11ca41abafd"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20242481",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20242481",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=6675374aeb2a4d0386b41dc1ddeca6f0"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20241295",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241295",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=df654f4ec4f34662a30d19876691ef31"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20241294",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20241294",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=68f03ef1282248c596ec65dbacbafaa9"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20240865",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240865",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=cd710b0bcb7d430db1392eba203e8ddf"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20240846",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240846",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=670d4ec8de184a869ad4ffa5f8981bce"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20240187",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20240187",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=23e9f9cfdcda49e5aa3378e8dd7bba24"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20232711",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232711",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=57e2f5fffffb4b8395cbbeaf688bd1d4"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20232530",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20232530",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c321336270614783be09bec4c95697bd"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20230340",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20230340",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=dc6a660fed204735be732fbd4af5dcd2"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20230297",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20230297",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=d6aad3cdb3284ebda10224afcea7f9c7"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20221213",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20221213",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=e283c1e042774d279d9e0d83dcb4afdb"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20220701",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220701",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=fd884ffcada64a938d677e85cf7c69ef"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20220329",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220329",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=46b53b15ab914d82901a9851c188d97e"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20220092",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20220092",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=1c71be2fcc57489483640fdb4ea216a5"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20213446",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20213446",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=cac58227dea74b57b76857dcd0f8ef16"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20213266",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20213266",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=7cad686a15f84bba83e5c7c8fca6c84b"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20212693",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212693",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=846af91f61a745d3be921565f52d0b7c"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20212099",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20212099",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=7f15028f40fd48e4b2f1448ccb64ada8"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20211952",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20211952",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=b6be01283ad9416b85badd4f38055b97"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20211805",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20211805",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=cc8cfbb4908343f58f736b9d5273df3b"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20210474",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20210474",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=9ef69f9347564c5295842e714e2ea237"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20201048",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20201048",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=0c68d30dc23e401380e177bd8f87d735"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20200317",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20200317",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c218880189194940a969024d0946ed6d"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20190650",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20190650",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=0a93822b04224e5a94c51722adc08d3e_p"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20182086",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20182086",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=af93dd539f2f46c6901186aea27a6d56_p"
-        }
-      }
-    },
-    {
-      "registry_id": "CTR20132669",
-      "changes": {
-        "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.prosearch.dhtml?searchtype=keyword&keyword=CTR20132669",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=7403d38162614987891ec41a7c17f15e_p"
+          "before": "国内: 登记人暂未填写该信息；",
+          "after": "国内: 1 ；"
         }
       }
     }

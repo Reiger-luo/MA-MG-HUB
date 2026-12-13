@@ -1,7 +1,7 @@
 window.MG_CLINICAL_TRIALS_DATA = {
   "meta": {
-    "generated_at": "2026-12-06",
-    "total_count": 494,
+    "generated_at": "2026-12-13",
+    "total_count": 495,
     "sources_order": [
       "ClinicalTrials.gov",
       "ChiCTR",
@@ -11,7 +11,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
   "decision_signals": [
     {
       "title": "招募中试验",
-      "detail": "当前共有 131 项招募中或邀请入组试验。",
+      "detail": "当前共有 133 项招募中或邀请入组试验。",
       "tag": "招募"
     },
     {
@@ -21,7 +21,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
     },
     {
       "title": "近 6 个月新登记",
-      "detail": "截至 2026-12-06，近 6 个月登记 50 项试验。",
+      "detail": "截至 2026-12-13，近 6 个月登记 48 项试验。",
       "tag": "近期登记"
     }
   ],
@@ -2073,21 +2073,21 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "registry": "ChinaDrugTrials",
         "registry_id": "CTR20263476",
         "title": "CG001 注射液在全身型重症肌无力（gMG）患者中的安全性、耐受性、有效性和药代动力学/药效动力学特征",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8e1f900d432b4c758c4aba40031c2f06"
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=307ae7779bf24549b50e1f7d68123b5d"
       },
       "trials": [
         {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20263476",
           "title": "CG001 注射液在全身型重症肌无力（gMG）患者中的安全性、耐受性、有效性和药代动力学/药效动力学特征",
-          "status_label": "尚未招募",
+          "status_label": "招募中",
           "status_class": "recruiting",
           "phase_label": "Phase 2",
           "start_date": "",
           "readout_date": "",
           "completion_date": "",
           "sponsor": "上海康景生物医药科技有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8e1f900d432b4c758c4aba40031c2f06"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=307ae7779bf24549b50e1f7d68123b5d"
         }
       ],
       "timeline": {
@@ -7655,6 +7655,49 @@ window.MG_CLINICAL_TRIALS_DATA = {
     },
     {
       "drug_class": "其他",
+      "name": "BTL-203注射液",
+      "highest_phase_label": "Phase 1",
+      "stage_number": 1,
+      "study_count": 1,
+      "status_summary": "招募 1 · 进行 0 · 完成 0",
+      "sponsors": [
+        "本道生物科技（杭州）有限公司"
+      ],
+      "sources": {
+        "ChinaDrugTrials": 1
+      },
+      "key_trial": {
+        "registry": "ChinaDrugTrials",
+        "registry_id": "CTR20262084",
+        "title": "一项在健康参与者中评估BTL-203安全性、耐受性、药代动力学、药效学及免疫原性的I期临床研究",
+        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f929c0de611840f4b8cd019dc493edfb"
+      },
+      "trials": [
+        {
+          "registry": "ChinaDrugTrials",
+          "registry_id": "CTR20262084",
+          "title": "一项在健康参与者中评估BTL-203安全性、耐受性、药代动力学、药效学及免疫原性的I期临床研究",
+          "status_label": "尚未招募",
+          "status_class": "recruiting",
+          "phase_label": "Phase 1",
+          "start_date": "",
+          "readout_date": "",
+          "completion_date": "",
+          "sponsor": "本道生物科技（杭州）有限公司",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f929c0de611840f4b8cd019dc493edfb"
+        }
+      ],
+      "timeline": {
+        "start": "2026-05-29",
+        "readout": "",
+        "completion": ""
+      },
+      "first_registered": "2026-05-29",
+      "latest_registered": "2026-05-29",
+      "linked_registries": []
+    },
+    {
+      "drug_class": "其他",
       "name": "G-CSF",
       "highest_phase_label": "Phase 1",
       "stage_number": 1,
@@ -9322,9 +9365,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ClinicalTrials.gov",
       "meta": {
-        "generated_at": "2026-12-06",
+        "generated_at": "2026-12-13",
         "mode": "cache",
-        "revision": "semantic-v1:7c437941f41ed418b0d7b664a569d3b721b6fec933bf4e2dcaaf605cb1036366"
+        "revision": "semantic-v1:d8571b4a1c9485112bf4a46452ddddbf9f40da259bb357e60c79fbe96b94a3ef"
       },
       "records": [
         {
@@ -15926,8 +15969,8 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry_id": "NCT07677852",
           "title": "Sexual and Urinary Dysfunctions in Generalized Myasthenia",
           "url": "https://clinicaltrials.gov/study/NCT07677852",
-          "status": "NOT_YET_RECRUITING",
-          "status_label": "尚未招募",
+          "status": "RECRUITING",
+          "status_label": "招募中",
           "status_class": "recruiting",
           "drug_class": "其他",
           "drug_name": "",
@@ -15935,9 +15978,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "indication": "重症肌无力",
           "phase_label": "未标注",
           "sponsor": "Centre Hospitalier Universitaire de Nice",
-          "start_date": "2026-07-30",
-          "readout_date": "2030-07-30",
-          "completion_date": "2030-07-30",
+          "start_date": "2026-11-12",
+          "readout_date": "2030-11-30",
+          "completion_date": "2030-11-30",
           "registered_date": "2026-07-01",
           "linked_registries": []
         },
@@ -18767,10 +18810,10 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ChinaDrugTrials",
       "meta": {
-        "generated_at": "2026-12-06",
+        "generated_at": "2026-12-13",
         "mode": "live_crawl",
         "warning": "",
-        "revision": "semantic-v1:752a69ec4f24c6af09394c82a86b7c64d08cd6ce93c4a3b1e409628b48fbbb09"
+        "revision": "semantic-v1:dbe4bbf3fb5fff962135c8e03a541995f00ac0c1208a1e9d54a37e251245507c"
       },
       "records": [
         {
@@ -19659,6 +19702,28 @@ window.MG_CLINICAL_TRIALS_DATA = {
         },
         {
           "registry": "ChinaDrugTrials",
+          "registry_id": "CTR20262084",
+          "title": "一项在健康参与者中评估BTL-203安全性、耐受性、药代动力学、药效学及免疫原性的I期临床研究",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f929c0de611840f4b8cd019dc493edfb",
+          "status": "NOT_YET_RECRUITING",
+          "status_label": "尚未招募",
+          "status_class": "recruiting",
+          "drug_class": "其他",
+          "drug_name": "BTL-203注射液",
+          "drug_names": [
+            "BTL-203注射液"
+          ],
+          "indication": "重症肌无力",
+          "phase_label": "Phase 1",
+          "sponsor": "本道生物科技（杭州）有限公司",
+          "start_date": "",
+          "readout_date": "",
+          "completion_date": "",
+          "registered_date": "2026-05-29",
+          "linked_registries": []
+        },
+        {
+          "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262306",
           "title": "溴吡斯的明片在中国健康试验参与者空腹状态下的单中心、随机、开放、两制剂、两周期、两序列、单次给药、交叉设计生物等效性研究",
           "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=db1db0af74524b8299478eb312b84981",
@@ -19843,9 +19908,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20263476",
           "title": "CG001 注射液在全身型重症肌无力（gMG）患者中的安全性、耐受性、有效性和药代动力学/药效动力学特征",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8e1f900d432b4c758c4aba40031c2f06",
-          "status": "NOT_YET_RECRUITING",
-          "status_label": "尚未招募",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=307ae7779bf24549b50e1f7d68123b5d",
+          "status": "RECRUITING",
+          "status_label": "招募中",
           "status_class": "recruiting",
           "drug_class": "补体抑制剂",
           "drug_name": "CG001注射液",

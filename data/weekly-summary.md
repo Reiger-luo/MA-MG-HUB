@@ -1,50 +1,47 @@
 # MA-MG-HUB 周更
 
-生成时间：2026-12-07 05:07:51
-文献窗口：2026-12-07 → 2026-12-07（口径 trueIngestAddedPmids）
+生成时间：2026-12-14 05:05:55
+文献窗口：2026-12-14 → 2026-12-14（口径 trueIngestAddedPmids）
 
 ## 本周文献信号（新发现 → KOL → 会前动作）
 
-1. **[中] efgartigimod在难治性AChR抗体阳性gMG中的全国真实世界多周期数据**（PMID 43125489）
-   KOL：Medeiros Luísa（末位作者；Neurology Department. Hospital de São José. Unidade Local de Saúde de São José. Lisboa. Po）
-   会前：会前核查该真实世界队列的基线难治性定义、既往生物制剂暴露比例及第5周期仅7例的随访完整性，避免将描述性结果表述为对照证据。
-2. **[弱] 补体C5抑制剂间NMA与NNT/成本间接比较的数值差异**（PMID 43136160）
-   KOL：Ogino Mieko（第一作者；Tokai University School of Medicine）
-   会前：会前核查三项III期试验的人群基线、终点定义和NMA可行性评估细节，确保不将间接估计的数值差异表述为疗效优劣。
-3. **[弱] 青少年MG达到最小症状表达的时间及基线预测因素**（PMID 43130095）
-   KOL：Xiang Wei（第一作者；Xiangya Hospital, Central South University）
-   会前：会前核查该队列的MSE定义、随访方案和AChR抗体检测方法，确认调整变量是否包含基线治疗，避免将关联表述为因果。
+1. **[中] FcRn阻断在gMG的长期维持与激素减量：nipocalimab开放扩展至84周**（PMID 43163849）
+   KOL：Antozzi Carlo（第一作者；Multiple Sclerosis Center）
+   会前：会前核对Vivacity-MG3双盲期与OLE的入组标准、AChR/MuSK血清状态分布及激素减量定义，避免与efgartigimod ADAPT系列数据做跨研究数值比较。
+2. **[中] MG妊娠并非默认高危：人群队列显示妊娠与活产率相当，但产后再入院与住院时长仍升高**（PMID 43159086）
+   KOL：Barnett-Tapia Carolina（末位作者；Ellen and Martin Prosserman Centre for Neuromuscular Diseases）
+   会前：会前核查该队列中MG诊断编码的验证方式、是否可区分gMG与OMG，以及产后再入院的主要原因分类是否可得。
+3. **[弱] 儿童起病MuSK-MG的亚型画像：女性优势、眼肌起病高泛化与利妥昔单抗一致获益**（PMID 43158715）
+   KOL：Reading Jacob（第一作者/通讯作者；Noah's Ark Children's Hospital for Wales）
+   会前：会前核查该队列中利妥昔单抗的剂量方案、是否与泼尼松同步起始，以及“临床改善”的判定标准是否统一。
 
 ## 临床试验信号
 
-1. [强] MIL62 注射液全身型重症肌无力 Phase 3 研究新登记（CTR20264604；Phase 3）｜ChinaDrugTrials 新增 MIL62 注射液治疗 AChR 或 MuSK 抗体阳性 gMG 的 Phase 3 研究，状态为尚未招募。｜ChinaDrugTrials 新增 MIL62 注射液治疗 AChR 或 MuSK 抗体阳性 gMG 的 Phase 3 研究，状态为尚未招募。
-2. [中] 罗泽利昔珠单抗眼肌型 MG 长期扩展研究更新为招募中（CTR20262521；Phase 3）｜该开放标签扩展 Phase 3 研究状态更新为招募中，聚焦眼肌型 MG 的长期安全性和有效性。｜该开放标签扩展 Phase 3 研究状态更新为招募中，聚焦眼肌型 MG 的长期安全性和有效性。
-3. [中] Rozanolixizumab 眼肌型重症肌无力 Phase 3 研究地点增至37个（NCT07463521 / CTR20262520；Phase 3）｜研究地点：36 → 37 个｜该 Phase 3 研究在 ClinicalTrials.gov 与 ChinaDrugTrials 双登记，本次更新为研究地点由36个增至37个，显示招募范围小幅扩大。
-4. [中] IMVT-1402 全身型重症肌无力 Phase 3 研究地点增至97个（NCT07039916；Phase 3）｜研究地点：93 → 97 个｜该 Phase 3 研究本次更新为研究地点由93个增至97个，招募范围扩大。
+1. [弱] BTL-203注射液gMG领域Phase 1研究中国登记新增（CTR20262084；Phase 1）｜中国登记平台新增一项BTL-203注射液在健康参与者中的Phase 1研究，适应症标注为全身型重症肌无力，当前状态为尚未招募。｜中国登记平台新增一项BTL-203注射液在健康参与者中的Phase 1研究，适应症标注为全身型重症肌无力，当前状态为尚未招募。
 
 强度口径（仅试验组内比较）：强=新增关键试验或关键试验高实质更新；中=关键试验中等更新等；弱=影响有限的早期/一般更新。
 注册/开发信号，不代表疗效证据；完成或上传结果也不等于达到主要终点。
 
 三源比较窗口：
-- ClinicalTrials.gov：原始变化 6（2026-11-29 → 2026-12-06）
-- ChiCTR：原始变化 0（2026-11-22 → 2026-12-06）
-- ChinaDrugTrials：原始变化 52（2026-11-29 → 2026-12-06）
+- ClinicalTrials.gov：原始变化 4（2026-12-06 → 2026-12-13）
+- ChiCTR：原始变化 0（- → 2026-12-06）
+- ChinaDrugTrials：原始变化 2（2026-12-06 → 2026-12-13）
 
 ## 中国情报 Top 3
 
-1. Dual targeting complement C5 and BAFF/APRIL in highly active myasthenia gravis: A prospective case series.（Therapeutic advances in neurological disorders；PMID 43144054；证据 IV）
-2. Clinical and Serological Factors Associated With Time to Minimal Symptom Expression in Juvenile Myasthenia Gravis: A Retrospective Cohort Study.（CNS neuroscience & therapeutics；PMID 43130095；证据 IV）
-3. Cell-type-specific Causal Genomics Identifies the lncRNA SAPCD1-AS1 in CD4+ T Cells as a Candidate Susceptibility Locus for Myasthenia Gravis.（Endocrine, metabolic & immune disorders drug targets；PMID 43114076；证据 未分类）
+1. Case Report: Multi-target immunotherapy for postoperative myasthenic crisis in AChR-Ab-positive thymoma-associated myasthenia gravis.（Frontiers in immunology；PMID 43178507；证据 IV）
+2. Nursing experience of durvalumab-induced myocarditis-myositis-myasthenia gravis overlap syndrome: A case report.（Medicine；PMID 43172244；证据 IV）
+3. Three-port subxiphoid and bilateral subcostal thoracoscopic resection of anterior mediastinal lesions: a retrospective study of 895 patients.（Frontiers in surgery；PMID 43168666；证据 IV）
 
 ## 热点主题
 
-疗效 9 · 真实世界 7 · 抗体分型 6 · 补体 4 · 机制 4
+真实世界 6 · 疗效 6 · 安全性 5 · B细胞 3 · 抗体分型 3
 
 ## 数据库存（状态呈现，非待办）
 
-- 文献：近1年 817 · 中国相关 224
-- 信号：文献 5 · 试验 4
-- 专家画像：40888
+- 文献：近1年 807 · 中国相关 228
+- 信号：文献 3 · 试验 1
+- 专家画像：40953
 - 内容模块 6 · 证据矩阵 6（均为自动生成草稿，对外使用前核对原文即可，无需逐项处理）
 
 ## 入口
