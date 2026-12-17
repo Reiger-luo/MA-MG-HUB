@@ -1704,7 +1704,8 @@
   function buildArticleBrief(articles, title, scope) {
     var now = new Date().toLocaleDateString('zh-CN');
     var md = '# ' + title + '\n生成日期: ' + now + '\n\n页面范围: ' + scope + '\n当前结果: ' + articles.length + ' 篇\n\n';
-    for (var i = 0; i < Math.min(articles.length, 50); i++) {
+    // 导出全量当前筛选文献，不按分页或固定条数裁剪
+    for (var i = 0; i < articles.length; i++) {
       var article = articles[i];
       var authors = (article.authors || []).slice(0, 3).join(', ');
       var tags = [];
@@ -1721,7 +1722,6 @@
       if (article.url) md += '   ' + article.url + '\n';
       md += '\n';
     }
-    if (articles.length > 50) md += '… 以及 ' + (articles.length - 50) + ' 篇\n';
     if (!articles.length) md += '当前筛选没有匹配内容。\n';
     return { title: title, md: md };
   }

@@ -163,6 +163,8 @@ def test_intelligence_brief_export_follows_active_tab_and_filters():
     assert "仅 efgar 相关" in literature_js
     assert "getFilteredSignalItems" in literature_js
     assert "buildCurrentBrief" in literature_js
+    assert "Math.min(articles.length, 50)" not in literature_js
+    assert "for (var i = 0; i < articles.length; i++)" in literature_js
     assert "activeIntelTab === 'signals'" in literature_js
     assert "activeIntelTab === 'china'" in literature_js
     assert "activeIntelTab === 'conference'" in literature_js
