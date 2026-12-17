@@ -78,15 +78,6 @@
         </div>
 
         <div class="filter-group">
-          <label class="filter-label">医学事务社区</label>
-          <details class="community-filter-menu" id="communityFilterMenu">
-            <summary id="communityFilterSummary">全部社区</summary>
-            <div class="filter-checkbox-list community-filter-list" id="filterCommunityList"></div>
-          </details>
-          <div class="filter-hint" id="communityFilterStatus">按需加载社区分片，不增加首屏负担。</div>
-        </div>
-
-        <div class="filter-group">
           <label class="filter-label">时间范围（多选）</label>
           <div class="filter-checkbox-list" id="filterTimeList"></div>
         </div>
@@ -147,9 +138,11 @@
         <div class="filter-group">
           <label class="filter-label">主题药物筛选</label>
           <div class="filter-radio-list" id="filterDrugToggleList">
-            <label class="filter-checkbox-item"><input type="checkbox" value="efgar" id="filterEfgarOnly"> 仅 efgar 相关</label>
+            <label class="filter-checkbox-item"><input type="radio" name="drugScope" value="all" checked id="filterDrugAll"> 全部</label>
+            <label class="filter-checkbox-item"><input type="radio" name="drugScope" value="efgar" id="filterEfgarOnly"> 仅 efgar 相关</label>
+            <label class="filter-checkbox-item"><input type="radio" name="drugScope" value="non-efgar" id="filterNonEfgar"> 非 efgar</label>
           </div>
-          <div class="filter-hint">默认关闭（不筛选）。点击一次仅保留标题/摘要命中 efgar 的文献，再点一次恢复全部内容。</div>
+          <div class="filter-hint">默认「全部」。选「仅 efgar 相关」只保留标题/摘要命中 efgar 的文献；选「非 efgar」则排除 efgar 命中文献。</div>
         </div>
 
         <div class="filter-stats">
@@ -391,7 +384,6 @@
 <script defer src="../assets/common.js?v=local-20261214-050040"></script>
 <script defer src="../data/literature-recent.js?v=local-20261214-050040"></script>
 <script defer src="../data/signals-weekly.js?v=local-20261214-050040"></script>
-<script defer src="../data/communityTaxonomy.js?v=local-20261214-050040"></script>
 <script defer src="../data/clinical-trials-data.js?v=local-20261214-050040"></script>
 <script defer src="../data/trial-signals-weekly.js?v=local-20261214-050040"></script>
 <script defer src="../assets/literature.js?v=local-20261214-050040"></script>
