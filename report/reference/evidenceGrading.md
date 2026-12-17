@@ -46,6 +46,15 @@
 - Post-marketing surveillance 只有在呈现为 non-randomized controlled cohort / follow-up 且有足够样本量（≥100，识别 `n=123`、`123 patients`、`consisted of 123 patients`）或 large-scale / nationwide / registry 信号时，升为官方伤害域 Level III；`Post-marketing Controlled Follow-up` 保留 III，普通 FAERS 等归无等级。
 - 信号准入门控 `scripts/studyClassifier.py::isSignalEligible`：有 I–V 等级，或属于上述 8 类无等级原始研究（`NO_LEVEL_ORIGINAL_TYPES`）；非原始证据不进。综述、评论、动物、体外等不进证据流，避免稀释信号。
 
+### 文献速览证据标签（2026-12-17）
+
+OCEBM I–V 只表达原始研究设计层级，不为叙述性综述或指南另造罗马数字。文献速览在 `evidence_level` 之外增加 `evidence_tag`，只用于筛选、排序、展示与文献级 `signal_strength`：
+
+- **指南共识**（`指南共识`）：`scripts/common/guideline_consensus.py::isGuidelineConsensus` 判定的指南/共识文件；固定 **强信号**。即使原分类为 IV（如专家指导意见被误判 Single Arm），标签仍优先作为有效证据类别。
+- **高分综述**（`高分综述`）：`study_types` 为 `Review`、PubMed `pub_types` 含 `Review`（防原始队列被误判为综述）、`evidence_level` 为空、且期刊 IF ≥ 10 或新锐 1 区的叙述性综述；固定 **中信号**。
+- 其余无等级文献（低分综述、评论、Letter、HEOR、动物、体外等）可留在文献速览供浏览，但不打标签、不进入信号证据流。
+- 标签由 `scripts/common/evidenceTags.py::classifyEvidenceTag` 确定性生成，写入近一年滚动层的 `evidence_tag`，同时 `classifySignalStrength` 按「指南共识 → 强、高分综述 → 中、I/II → 强、III/IV → 中、其余 → 弱」计算 `signal_strength`。标签不改写 `evidence_level`。
+
 ### 信号纳入决策的证据上限（第二道门）
 
 证据等级只回答“这篇研究在 CEBM 梯子上属于哪一级”，不直接决定它是否成为本周信号。文献进入 `signals-weekly.js` 之前，还要经过 `scripts/enrich-literature-narrative.py::apply_decision_evidence_ceiling` 这一道确定性闸门，在模型给出 include / background 判断后按研究设计二次收口。要点：

@@ -306,13 +306,17 @@ try {
   check('初始筛选状态条隐藏', filterBar && filterBar.hidden === true);
   const journal0 = topCount(0);
   const institution0 = topCount(1);
+  const chinaIndex = (chinaWin.MG_CHINA_DATA && chinaWin.MG_CHINA_DATA.filter_index) || [];
+  const expectedMonth = (month) => chinaIndex.filter((record) => record.month === month).length;
+  const marchExpected = expectedMonth('2026-03');
+  const marchAprilExpected = chinaIndex.filter((record) => record.month === '2026-03' || record.month === '2026-04').length;
 
   if (monthly && monthly.handlers && monthly.handlers.click) {
     const labels = monthly.option.xAxis.data;
     const monthIndex = labels.findIndex((label) => String(label).replace('\n', '-') === '2026-03');
     monthly.handlers.click({ seriesType: 'bar', dataIndex: monthIndex });
     check('点击月份后显示筛选 chip', chipTexts().some((text) => text.indexOf('2026-03') >= 0), chipTexts().join(' / '));
-    check('月份命中 18 篇', hitCount() === 18, chinaDoc.querySelector('#chinaFilterCount').textContent);
+    check('月份命中 ' + marchExpected + ' 篇', hitCount() === marchExpected, chinaDoc.querySelector('#chinaFilterCount').textContent);
     check('期刊榜按月份重算', topCount(0) < journal0, journal0 + ' -> ' + topCount(0));
     check('机构榜按月份重算', topCount(1) < institution0, institution0 + ' -> ' + topCount(1));
   }
@@ -321,7 +325,7 @@ try {
     evidence.handlers.click({ seriesType: 'bar', dataIndex: 3 });
     const afterEvidence = hitCount();
     check('点击证据等级新增 chip', chipTexts().some((text) => text.indexOf('IV') >= 0), chipTexts().join(' / '));
-    check('证据等级进一步收窄命中', afterEvidence > 0 && afterEvidence < 18, afterEvidence);
+    check('证据等级进一步收窄命中', afterEvidence > 0 && afterEvidence < marchExpected, afterEvidence);
   }
 
   if (quartile && quartile.handlers && quartile.handlers.click) {
@@ -354,7 +358,7 @@ try {
     const singleTop = topCount(0);
     monthly.handlers.click({ seriesType: 'bar', dataIndex: idxOf('2026-04') });
     check('月份多选保留两个 chip', chipTexts().length === 2, chipTexts().join(' / '));
-    check('月份多选命中为并集 33 篇', hitCount() === 33, singleHit + ' + 15 -> ' + hitCount());
+    check('月份多选命中为并集 ' + marchAprilExpected + ' 篇', hitCount() === marchAprilExpected, singleHit + ' -> ' + hitCount());
     check('月份多选期刊榜按并集重算', topCount(0) > singleTop, singleTop + ' -> ' + topCount(0));
     const marchChip = Array.from(chinaDoc.querySelectorAll('#chinaFilterBar .china-filter-chip'))
       .find((node) => node.textContent.indexOf('2026-03') >= 0);

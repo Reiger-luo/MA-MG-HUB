@@ -148,8 +148,13 @@
     return number.toFixed(1).replace(/\.0$/, '');
   }
 
+  function articleEvidenceCategory(article) {
+    if (!article) return '';
+    return article.evidence_tag || article.evidence_level || '';
+  }
+
   function evidenceRank(level) {
-    return { I: 6, II: 5, III: 4, IV: 3, V: 2 }[level || ''] || 0;
+    return { I: 8, II: 7, '指南共识': 6, '高分综述': 5, III: 4, IV: 3, V: 2 }[level || ''] || 0;
   }
 
   function articleTimeValue(article) {
@@ -163,11 +168,11 @@
       if (mode === 'if') {
         var ifDiff = toNumber(b.journal_if) - toNumber(a.journal_if);
         if (ifDiff !== 0) return ifDiff;
-        var ifEvidenceDiff = evidenceRank(b.evidence_level) - evidenceRank(a.evidence_level);
+        var ifEvidenceDiff = evidenceRank(articleEvidenceCategory(b)) - evidenceRank(articleEvidenceCategory(a));
         if (ifEvidenceDiff !== 0) return ifEvidenceDiff;
       }
       if (mode === 'evidence') {
-        var evidenceDiff = evidenceRank(b.evidence_level) - evidenceRank(a.evidence_level);
+        var evidenceDiff = evidenceRank(articleEvidenceCategory(b)) - evidenceRank(articleEvidenceCategory(a));
         if (evidenceDiff !== 0) return evidenceDiff;
         var evidenceIfDiff = toNumber(b.journal_if) - toNumber(a.journal_if);
         if (evidenceIfDiff !== 0) return evidenceIfDiff;
@@ -350,11 +355,12 @@
         if (!qMatch) continue;
       }
 
-      // 证据等级多选
+      // 证据等级 / 证据标签多选（指南共识、高分综述与 I–V 同列按有效类别匹配）
       if (!evState.isAll && evState.values.length > 0) {
         var evMatch = false;
+        var articleEvidence = articleEvidenceCategory(a);
         for (var ei = 0; ei < evState.values.length; ei++) {
-          if (a.evidence_level === evState.values[ei]) { evMatch = true; break; }
+          if (articleEvidence === evState.values[ei]) { evMatch = true; break; }
         }
         if (!evMatch) continue;
       }
@@ -425,7 +431,7 @@
     var entryDate = parseDate(article.entry_date);
     var dateStr = entryDate ? entryDate.toLocaleDateString('zh-CN') : (article.pub_date || '');
     var china = article.china_related;
-    var evLevel = article.evidence_level;
+    var evCategory = articleEvidenceCategory(article);
     var studyTypes = article.study_types || [];
 
     var div = document.createElement('div');
@@ -437,7 +443,8 @@
 
     var tagsHTML = '';
     if (china) tagsHTML += '<span class="badge-china">🇨🇳 中国</span>';
-    if (evLevel) tagsHTML += '<span class="badge-evidence">证据等级 ' + escapeHtml(evLevel) + '</span>';
+    if (article.evidence_tag) tagsHTML += '<span class="badge-evidence badge-evidence-tag">' + escapeHtml(article.evidence_tag) + '</span>';
+    else if (evCategory) tagsHTML += '<span class="badge-evidence">证据等级 ' + escapeHtml(evCategory) + '</span>';
     else if (studyTypes.length > 0 && studyTypes[0] !== 'Unclassified')
       tagsHTML += '<span class="badge-pending">' + escapeHtml(studyTypes[0]) + '</span>';
     var impactFactor = formatImpactFactor(article.journal_if);
@@ -507,7 +514,8 @@
     var meta = [escapeHtml(article.journal || 'Unknown')];
     if (dateStr) meta.push(escapeHtml(dateStr));
     meta.push('PMID ' + escapeHtml(article.pmid || '-'));
-    if (article.evidence_level) meta.push('证据等级 ' + escapeHtml(article.evidence_level));
+    if (article.evidence_tag) meta.push(escapeHtml(article.evidence_tag));
+    else if (article.evidence_level) meta.push('证据等级 ' + escapeHtml(article.evidence_level));
     var impactFactor = formatImpactFactor(article.journal_if);
     if (impactFactor) meta.push('IF ' + escapeHtml(impactFactor));
     if (article.journal_quartile) meta.push('新锐 ' + escapeHtml(String(article.journal_quartile)));
@@ -668,7 +676,7 @@
 
     var title = article.title || '';
     var text = (title + ' ' + (article.abstract || '') + ' ' + (article.pub_types || []).join(' ')).toLowerCase();
-    var ev = article.evidence_level || '';
+    var ev = articleEvidenceCategory(article);
     if (!ev) return null;
     var ifVal = Number(article.journal_if || 0);
     var topics = inferTopics(article);
@@ -685,7 +693,8 @@
     var strength = article.signal_strength;
     if (['强', '中', '弱'].indexOf(strength) === -1) {
       strength = '弱';
-      if (ev === 'I' || ev === 'II' || (ifVal >= 10 && ev !== 'V')) strength = '强';
+      if (ev === '指南共识' || ev === 'I' || ev === 'II' || (ifVal >= 10 && ev !== 'V')) strength = '强';
+      else if (ev === '高分综述') strength = '中';
       else if (hasAny(text, DRUG_NAMES[0].words)) strength = '中';
       else if (ifVal >= 5 || ev === 'III' || ev === 'IV' || article.china_related) strength = '中';
     }
@@ -1305,7 +1314,7 @@
   function chinaMatchesFilter(record, skipDim) {
     var state = chinaFilterState;
     if (skipDim !== 'month' && state.month.length && state.month.indexOf(record.month) < 0) return false;
-    if (skipDim !== 'evidence' && state.evidence.length && state.evidence.indexOf(record.evidence_level) < 0) return false;
+    if (skipDim !== 'evidence' && state.evidence.length && state.evidence.indexOf(record.evidence_tag || record.evidence_level || '') < 0) return false;
     if (skipDim !== 'quartile' && state.quartile.length && state.quartile.indexOf(chinaNormalizeQuartile(record.journal_quartile)) < 0) return false;
     return true;
   }
@@ -1480,8 +1489,8 @@
       for (var evRecordIdx = 0; evRecordIdx < detail.length; evRecordIdx++) {
         var evRecord = detail[evRecordIdx];
         if (!chinaMatchesFilter(evRecord, 'evidence')) continue;
-        var evLevel = evRecord.evidence_level;
-        if (evLevel) evidenceCounts[evLevel] = (evidenceCounts[evLevel] || 0) + 1;
+        var evCategory = evRecord.evidence_tag || evRecord.evidence_level;
+        if (evCategory) evidenceCounts[evCategory] = (evidenceCounts[evCategory] || 0) + 1;
       }
     } else if (chinaPayload && chinaPayload.evidence && chinaPayload.evidence.length) {
       for (var evIdx = 0; evIdx < chinaPayload.evidence.length; evIdx++) {
@@ -1489,11 +1498,11 @@
       }
     } else {
       for (var j = 0; j < chinaArticles.length; j++) {
-        var ev = chinaArticles[j].evidence_level;
+        var ev = articleEvidenceCategory(chinaArticles[j]);
         if (ev) evidenceCounts[ev] = (evidenceCounts[ev] || 0) + 1;
       }
     }
-    var evOrder = ['I', 'II', 'III', 'IV', 'V'];
+    var evOrder = ['I', 'II', 'III', 'IV', 'V', '指南共识', '高分综述'];
     var evValues = [];
     for (var e = 0; e < evOrder.length; e++) evValues.push(evidenceCounts[evOrder[e]] || 0);
 
@@ -1652,18 +1661,19 @@
       document.getElementById('statChina30d').textContent = china30d;
 
       var evCounts = {};
-      var evTotal = 0;
+      var evTotal = allArticles.length;
       for (var i = 0; i < allArticles.length; i++) {
-        var ev = allArticles[i].evidence_level;
-        if (ev) { evCounts[ev] = (evCounts[ev] || 0) + 1; evTotal++; }
+        var ev = articleEvidenceCategory(allArticles[i]) || '其他无等级';
+        evCounts[ev] = (evCounts[ev] || 0) + 1;
       }
-      var evOrder = ['I','II','III','IV','V'];
+      var evOrder = ['I','II','III','IV','V','指南共识','高分综述','其他无等级'];
       var evParts = [];
       for (var k = 0; k < evOrder.length; k++) {
         var key = evOrder[k];
         if (evCounts[key]) {
           var pct = (evCounts[key] / evTotal * 100).toFixed(1);
-          evParts.push(key + '级 ' + evCounts[key] + '篇（' + pct + '%）');
+          var prefix = (key === '指南共识' || key === '高分综述' || key === '其他无等级') ? key : key + '级';
+          evParts.push(prefix + ' ' + evCounts[key] + '篇（' + pct + '%）');
         }
       }
       document.getElementById('statEvDist').textContent = evParts.join(' · ');
@@ -1709,7 +1719,8 @@
       var article = articles[i];
       var authors = (article.authors || []).slice(0, 3).join(', ');
       var tags = [];
-      if (article.evidence_level) tags.push('证据等级 ' + article.evidence_level);
+      if (article.evidence_tag) tags.push(article.evidence_tag);
+      else if (article.evidence_level) tags.push('证据等级 ' + article.evidence_level);
       var impactFactor = formatImpactFactor(article.journal_if);
       if (impactFactor) tags.push('IF ' + impactFactor);
       if (article.journal_quartile) tags.push('新锐 ' + article.journal_quartile);
@@ -1757,10 +1768,12 @@
     var brief = buildArticleBrief(articles, 'MA-MG-HUB 中国情报简报', '中国情报 · 近一年中国相关文献');
     var evidenceCounts = {};
     articles.forEach(function(article) {
-      if (article.evidence_level) evidenceCounts[article.evidence_level] = (evidenceCounts[article.evidence_level] || 0) + 1;
+      var category = articleEvidenceCategory(article);
+      if (category) evidenceCounts[category] = (evidenceCounts[category] || 0) + 1;
     });
-    var distribution = ['I', 'II', 'III', 'IV', 'V'].map(function(level) {
-      return level + '级 ' + (evidenceCounts[level] || 0) + ' 篇';
+    var distribution = ['I', 'II', 'III', 'IV', 'V', '指南共识', '高分综述'].map(function(level) {
+      var prefix = (level === '指南共识' || level === '高分综述') ? level : level + '级';
+      return prefix + ' ' + (evidenceCounts[level] || 0) + ' 篇';
     }).join(' · ');
     brief.md = brief.md.replace('\n\n页面范围:', '\n证据分布: ' + distribution + '\n\n页面范围:');
     return brief;

@@ -16,6 +16,7 @@ from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from common.evidenceTags import applyEvidenceTag
 from common.io import atomic_write_json, atomic_write_text
 from common.signalStrength import classifySignalStrength
 
@@ -27,6 +28,7 @@ DAYS_RECENT = 365
 def main():
     parser = argparse.ArgumentParser(description="Rebuild public recent literature data from local full snapshot")
     parser.add_argument("--write-json-cache", action="store_true", help="同时写本地 literature-recent.json 调试缓存")
+    parser.add_argument("--as-of", help="以指定日期作为窗口终点（YYYY-MM-DD，默认当前时间），用于可复现重建")
     args = parser.parse_args()
 
     full_path = DATA_DIR / "literature-full.json"
@@ -37,11 +39,12 @@ def main():
     with open(full_path) as f:
         articles = json.load(f)
 
-    generatedAt = datetime.now()
+    generatedAt = datetime.strptime(args.as_of, "%Y-%m-%d") if args.as_of else datetime.now()
     cutoffDate = generatedAt.date() - timedelta(days=DAYS_RECENT)
 
     recent = []
     strengthCounts = Counter()
+    tagCounts = Counter()
     for source in articles:
         article = dict(source)
         ed = article.get("entry_date", "")
@@ -54,6 +57,9 @@ def main():
             continue
         if dt.date() < cutoffDate:
             continue
+        tag = applyEvidenceTag(article)
+        if tag:
+            tagCounts[tag] += 1
         signalStrength = classifySignalStrength(article)
         if signalStrength:
             article["signal_strength"] = signalStrength
@@ -104,6 +110,12 @@ def main():
             medium=strengthCounts["中"],
             weak=strengthCounts["弱"],
             untagged=len(recent) - sum(strengthCounts.values()),
+        )
+    )
+    print(
+        "🏷️  证据标签：指南共识 {guideline} · 高分综述 {review}".format(
+            guideline=tagCounts["指南共识"],
+            review=tagCounts["高分综述"],
         )
     )
 

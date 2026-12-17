@@ -31,7 +31,7 @@ MG Intelligence Hub 是面向 MG 医学事务团队的静态情报工作站。�
 | 页面 | 文件 | 核心任务 |
 | --- | --- | --- |
 | 首页（工作台） | `index.html` | 全宽分组扫描本周文献信号与临床试验信号；每张信号卡支持"传递卡"导出；发布状态条查看数据源与更新时间 |
-| 情报中心 | `pages/literature.html` | 浏览公开文献、中国情报、会议、临床试验与领域重大事件（新III期/获批/新指南/周更强中试验信号，按时间降序），并按当前标签与筛选条件生成简报；中国情报支持月份 / 证据等级 / 新锐分区交叉筛选并重算期刊与机构榜单；临床试验底部常驻「更新进展」，沉淀最近 10 条跨周信号供错过周更时回溯 |
+| 情报中心 | `pages/literature.html` | 浏览公开文献、中国情报、会议、临床试验与领域重大事件（新III期/获批/新指南/周更强中试验信号，按时间降序），并按当前标签与筛选条件生成简报；文献证据等级筛选含 I–V 与「指南共识 / 高分综述」两类标签；中国情报支持月份 / 证据等级（含两类标签）/ 新锐分区交叉筛选并重算期刊与机构榜单；临床试验底部常驻「更新进展」，沉淀最近 10 条跨周信号供错过周更时回溯 |
 | 诊治格局 | `pages/landscape.html` | 解释竞争定位、诊疗现状章节（中外指南综合框架+分歧分支）、临床问题库（未解决问题+证据回答）、两个独立差异模块（近一年文献主题差异 / 指南共识差异）；领域重大事件时间线已迁移至情报中心 |
 | 知识库 | `pages/knowledge.html` | 沉淀层：同心圆概念图（中心 MG + 五环）+ 大白话控制区 + 精读三镜（知识 / 连接 / 思考）；编辑层每周 LLM 校对、人工批准后更新；另有中国医院网络（文章合作 / 作者合作 / 试验执行 / 交叉分层四视角） |
 | MSL 工作台 | `pages/msl.html` | China-only 专家检索与拜访前准备 |
@@ -95,7 +95,7 @@ MG-core 与证据门控
 | 产物 | 用途 |
 | --- | --- |
 | `dashboard-data.js` | 工作台近期信号、页面摘要和数据健康 |
-| `literature-recent.js` | 严格 MG-core + 信号准入文献（OCEBM 官方 I–V 等级，或无等级的原始临床研究；非原始证据不进） |
+| `literature-recent.js` | 近一年 MG-core 滚动浏览池（由本地 full 经 `reclassify-existing-iii.py → split-recent-data.py` 派生）：保留 OCEBM I–V、无等级原始临床研究及无等级综述/评论/HEOR 等可浏览记录；其中指南共识与高分综述写入 `evidence_tag`（不改写 `evidence_level`）并分别赋强/中 `signal_strength` |
 | `signals-weekly.js` | 当前周 Signal、证据项和 KOL key points |
 | `trial-signals-weekly.js` | 三源试验冻结窗口、逐项裁决、来源内强度与 MG 专家解读 |
 | `source-signals.js` | 文献、指南/共识、监管、三源试验注册、会议独立频道 |
@@ -118,7 +118,7 @@ MG-core 与证据门控
 
 ## 5. 证据与来源边界
 
-PubMed 主文献流必须先通过 MG-core，再通过证据等级 I–V 门控。证据等级分类由 `scripts/studyClassifier.py` 执行，方法学依据见 [evidenceGrading.md](../reference/evidenceGrading.md)。文献进入周信号前还有第二道确定性闸门：模型给出 include / background 判断后，`scripts/enrich-literature-narrative.py::apply_decision_evidence_ceiling` 按研究设计二次收口，病例级、非对照、亚组事件不足、单中心描述与体外/计算探索降为背景，并写入可审计的 `ceilingRule` 与原判断字段。这道闸门只读分级结果、不复读原文猜设计，综述里的 case series 视为被纳入研究而非本文设计；触发规则与审计字段口径见 [evidenceGrading.md 的信号纳入决策节](../reference/evidenceGrading.md)。
+PubMed 主文献流必须先通过 MG-core，再通过证据等级分类。证据等级分类由 `scripts/studyClassifier.py` 执行，方法学依据见 [evidenceGrading.md](../reference/evidenceGrading.md)。文献速览公开层（`literature-recent.js`）是近一年 MG-core 全量浏览池：除 I–V 与无等级原始临床研究外，也保留无等级综述、评论、HEOR 等记录供检索；周更管线末尾由 `reclassify-existing-iii.py → split-recent-data.py` 从本地 full 重建该文件，`merge-weekly-literature.py` 的 I–V 门控只约束周增量合入与无 full 的 fallback，不改变发布口径。速览层对指南共识与高分综述写入独立 `evidence_tag`：指南共识固定强信号，高分综述（IF ≥ 10 或新锐 1 区的无等级叙述性综述）固定中信号；两类标签不改写 `evidence_level`，除这两类外其余非原始证据仍不进入信号证据流。文献进入周信号前还有第二道确定性闸门：模型给出 include / background 判断后，`scripts/enrich-literature-narrative.py::apply_decision_evidence_ceiling` 按研究设计二次收口，病例级、非对照、亚组事件不足、单中心描述与体外/计算探索降为背景，并写入可审计的 `ceilingRule` 与原判断字段。这道闸门只读分级结果、不复读原文猜设计，综述里的 case series 视为被纳入研究而非本文设计；触发规则与审计字段口径见 [evidenceGrading.md 的信号纳入决策节](../reference/evidenceGrading.md)。
 
 指南/共识、监管、临床试验注册和会议来源不赋 Oxford 等级，统一通过 `source-signals.js` 保留独立来源身份。临床试验信号另按“试验重要性 × 本轮更新实质性”给出来源内强/中/弱；它表示注册与开发里程碑的跟踪优先级，不与文献证据强度比较，也不代表疗效结论。
 
@@ -162,9 +162,9 @@ PubMed 主文献流必须先通过 MG-core，再通过证据等级 I–V 门控�
 
 中国情报标签支持柱形点击交叉筛选：点击「近一年中国相关文献趋势」的月份柱子，按所选月份重算证据等级、新锐分区分布与期刊/机构榜单；点击证据等级或新锐分区柱子，再按该维度重算期刊与机构榜单。三个维度均可多选：同一维度内取并集（如两个月合并命中），跨维度取交集；重复点击同一柱子取消该项，筛选状态条按每个选中值生成 chip，可单独移除或清除全部。被点选维度自身不过滤自己，保证其他柱形仍可继续点选。
 
-所有筛选基于 `data/china-intelligence.js` 的 `filter_index`（近一年 227 篇文章级明细，机构维度复用榜单同一套归一化规则），初次渲染的期刊/机构/证据数字与原预聚合榜单一致；数据缺少该索引时回退为静态图表与榜单，不显示可点提示。联动只作用于中国情报板块的图表与榜单展示；简报仍按当前标签与侧栏筛选条件生成，不把图表点选状态当作简报筛选条件。
+所有筛选基于 `data/china-intelligence.js` 的 `filter_index`（近一年中国相关文章级明细，机构维度复用榜单同一套归一化规则；证据类别含 I–V 及指南共识/高分综述标签），初次渲染的期刊/机构/证据数字与原预聚合榜单一致；数据缺少该索引时回退为静态图表与榜单，不显示可点提示。联动只作用于中国情报板块的图表与榜单展示；简报仍按当前标签与侧栏筛选条件生成，不把图表点选状态当作简报筛选条件。
 
-文献信号只使用 `literature-ingest-latest.json` 的 `added_pmids`，窗口起止日期沿用该 ingest manifest，不再按文献最大日期反推“最近 7 天”。信号在首页“文献信号”组呈现，按主题聚合，并保留强度、证据项、证据边界、KOL 讨论问题、PMID、作者和机构线索。文献列表通过 PMID 关联信号强度，可按强、中、弱信号筛选。侧栏主题药物筛选为三选一单选：默认“全部”不筛选；选“仅 efgar 相关”只保留标题/摘要命中 efgar（含 efgartigimod、VYVGART、ARGX-113、艾加莫德）的文献；选“非 efgar”则只保留未命中 efgar 的文献；该状态同时写入简报筛选条件。
+文献信号只使用 `literature-ingest-latest.json` 的 `added_pmids`，窗口起止日期沿用该 ingest manifest，不再按文献最大日期反推“最近 7 天”。信号在首页“文献信号”组呈现，按主题聚合，并保留强度、证据项、证据边界、KOL 讨论问题、PMID、作者和机构线索。文献列表通过 PMID 关联信号强度，可按强、中、弱信号筛选；侧栏证据等级筛选除 I–V 外含「指南共识（强信号）」与「高分综述（中信号）」两个标签项，卡片、统计条、简报与排序按有效证据类别（标签优先于 OCEBM 等级）展示。侧栏主题药物筛选为三选一单选：默认“全部”不筛选；选“仅 efgar 相关”只保留标题/摘要命中 efgar（含 efgartigimod、VYVGART、ARGX-113、艾加莫德）的文献；选“非 efgar”则只保留未命中 efgar 的文献；该状态同时写入简报筛选条件。
 
 页面右上角的简报操作读取当前标签和筛选状态：
 

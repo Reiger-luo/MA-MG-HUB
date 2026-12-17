@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+from .evidenceTags import TAG_GUIDELINE_CONSENSUS, TAG_HIGH_IMPACT_REVIEW, classifyEvidenceTag
+
 
 EFGAR_TERMS = ("efgar", "vyvgart", "argx-113", "argx113", "艾加莫德")
 
@@ -24,7 +26,15 @@ def isEfgarRelated(article):
 
 
 def classifySignalStrength(article):
-    """按证据设计提供强度基线；产品、地区和期刊声望不直接抬高价值。"""
+    """按证据设计提供强度基线；产品、地区和期刊声望不直接抬高价值。
+
+    指南共识固定为强信号，高分综述固定为中信号，其余沿用 OCEBM I–V 基线。
+    """
+    tag = article.get("evidence_tag") or classifyEvidenceTag(article)
+    if tag == TAG_GUIDELINE_CONSENSUS:
+        return "强"
+    if tag == TAG_HIGH_IMPACT_REVIEW:
+        return "中"
     evidenceLevel = str(article.get("evidence_level") or "")
     if evidenceLevel in {"I", "II"}:
         return "强"

@@ -1124,6 +1124,7 @@ def compact_article(article, topics=None, drugs=None):
         "pub_date": article.get("pub_date", ""),
         "url": article.get("url", ""),
         "evidence_level": article.get("evidence_level"),
+        "evidence_tag": article.get("evidence_tag"),
         "journal_if": article.get("journal_if"),
         "journal_quartile": article.get("journal_quartile"),
         "china_related": bool(article.get("china_related")),
@@ -1721,7 +1722,7 @@ def build_china(recent):
         article
         for article in recent
         if article.get("china_related")
-        and isSignalEligible(article)
+        and (isSignalEligible(article) or article.get("evidence_tag"))
         and assess_mg_core(article).is_core
     ]
     monthly = Counter()
@@ -1735,7 +1736,7 @@ def build_china(recent):
         dt = parse_date(article.get("entry_date"))
         if dt:
             monthly[dt.strftime("%Y-%m")] += 1
-        evidence[article.get("evidence_level") or "未分类"] += 1
+        evidence[article.get("evidence_tag") or article.get("evidence_level") or "未分类"] += 1
         quartile = article.get("journal_quartile")
         if quartile:
             match = re.match(r"([1-4])", str(quartile))
@@ -1767,6 +1768,7 @@ def build_china(recent):
             "pub_date": article.get("pub_date", ""),
             "url": article.get("url", ""),
             "evidence_level": article.get("evidence_level"),
+            "evidence_tag": article.get("evidence_tag"),
             "journal_if": article.get("journal_if"),
             "journal_quartile": article.get("journal_quartile"),
             "month": dt.strftime("%Y-%m") if dt else "",
@@ -1786,7 +1788,7 @@ def build_china(recent):
             "top_journal": journals.most_common(1)[0][0] if journals else "",
         },
         "monthly": [{"month": k, "count": monthly[k]} for k in sorted(monthly)],
-        "evidence": [{"level": k, "count": evidence[k]} for k in ["I", "II", "III", "IV", "V", "未分级"] if evidence[k]],
+        "evidence": [{"level": k, "count": evidence[k]} for k in ["I", "II", "III", "IV", "V", "指南共识", "高分综述", "未分级", "未分类"] if evidence[k]],
         "quartile": [{"level": k, "count": quartiles[k]} for k in ["1区", "2区", "3区", "4区"] if quartiles[k]],
         "top_journals": build_rank_items(journals, journal_articles, limit=10),
         "top_institutions": build_rank_items(institutions, institution_articles, limit=12),

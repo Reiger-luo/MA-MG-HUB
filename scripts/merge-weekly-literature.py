@@ -21,6 +21,7 @@ import re
 from datetime import datetime, timedelta
 from pathlib import Path
 
+from common.evidenceTags import applyEvidenceTag
 from common.guideline_consensus import isGuidelineConsensus, updateGuidelineCache
 from common.io import atomic_write_json, atomic_write_text, load_json
 from common.mg_relevance import assess_mg_core
@@ -182,7 +183,7 @@ def writeRecentJs(articles, totalCount=None, generatedAt=None, sourceMode=""):
 
 
 def filterEligibleIncoming(articles):
-    """合并前防御性复核 MG-core 与 Oxford I–V 门控。"""
+    """合并前防御性复核 MG-core 与证据门控；指南共识/高分综述标签放行。"""
     eligible = []
     counters = {"not_mg_core": 0, "missing_evidence_level": 0}
     for source in articles:
@@ -191,7 +192,8 @@ def filterEligibleIncoming(articles):
         if not assessment.is_core:
             counters["not_mg_core"] += 1
             continue
-        if not isSignalEligible(article):
+        tag = applyEvidenceTag(article)
+        if not (isSignalEligible(article) or tag):
             counters["missing_evidence_level"] += 1
             continue
         article["mg_core"] = True
@@ -229,8 +231,8 @@ def derivePublicArticles(
         if isGuidelineConsensus(article):
             guidelines.append(article)
             counters["guideline_consensus"] += 1
-            continue
-        if not isSignalEligible(article):
+        tag = applyEvidenceTag(article)
+        if not (isSignalEligible(article) or tag):
             counters["missing_evidence_level"] += 1
             continue
         signalStrength = classifySignalStrength(article)

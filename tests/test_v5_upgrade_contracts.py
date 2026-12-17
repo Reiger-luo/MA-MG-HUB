@@ -303,7 +303,7 @@ def test_china_builder_counts_each_institution_pmid_once():
     assert [article["pmid"] for article in institution["articles"]] == ["institution-dedup"]
 
 
-def test_weekly_processing_applies_mg_gate_before_evidence_and_routes_guidelines(tmp_path):
+def test_weekly_processing_keeps_guideline_consensus_tagged_as_strong_signal(tmp_path):
     module = load_script("enrich-weekly-literature.py")
     guideline_cache = tmp_path / "guidelines.json"
     articles = [
@@ -332,9 +332,13 @@ def test_weekly_processing_applies_mg_gate_before_evidence_and_routes_guidelines
 
     result = module.processArticles(articles, {}, {}, guideline_cache)
 
-    assert [item["pmid"] for item in result["kept"]] == ["2"]
+    keptByPmid = {item["pmid"]: item for item in result["kept"]}
+    assert set(keptByPmid) == {"1", "2"}
+    assert keptByPmid["1"]["evidence_tag"] == "指南共识"
+    assert keptByPmid["2"]["evidence_level"] == "II"
     assert result["counters"]["dropped_not_mg_core"] == 1
     assert result["counters"]["routed_guideline_consensus"] == 1
+    assert result["counters"]["tagged_guideline_consensus"] == 1
     cached = json.loads(guideline_cache.read_text(encoding="utf-8"))
     assert [item["pmid"] for item in cached["records"]] == ["1"]
 
@@ -418,8 +422,11 @@ def test_public_derivation_filters_mixed_historical_base_and_routes_only_mg_guid
 
     eligible, counters = module.derivePublicArticles(records, guidelineCachePath=cache)
 
-    assert [item["pmid"] for item in eligible] == ["keep"]
-    assert counters["kept"] == 1
+    byPmid = {item["pmid"]: item for item in eligible}
+    assert set(byPmid) == {"keep", "guide"}
+    assert byPmid["guide"]["evidence_tag"] == "指南共识"
+    assert byPmid["guide"]["signal_strength"] == "强"
+    assert counters["kept"] == 2
     assert counters["not_mg_core"] == 2
     assert counters["guideline_consensus"] == 1
     assert counters["missing_evidence_level"] == 1
@@ -608,6 +615,7 @@ def test_split_recent_data_preserves_unclassified_records_and_adds_signal_tags(t
     assert by_pmid["strong"]["signal_strength"] == "强"
     assert by_pmid["efgar-review"]["signal_strength"] == "弱"
     assert by_pmid["general-review"]["signal_strength"] == "弱"
+    assert "evidence_tag" not in by_pmid["general-review"]
 
 
 def test_cloud_expert_fallback_loads_existing_nonempty_regional_shards(tmp_path, monkeypatch):

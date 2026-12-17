@@ -15,6 +15,7 @@ import json
 import re
 from pathlib import Path
 
+from common.evidenceTags import applyEvidenceTag
 from common.io import atomic_write_json
 from common.guideline_consensus import isGuidelineConsensus, updateGuidelineCache
 from common.mg_relevance import assess_mg_core
@@ -139,7 +140,11 @@ def enrichMetrics(article, cache, normalized):
 
 
 def processArticles(articles, cache, normalized, guidelineCachePath=GUIDELINE_CACHE_PATH):
-    """先执行 MG-core，再分类并应用 I–V 门控，同时路由指南/共识。"""
+    """先执行 MG-core，再分类并应用证据门控，同时路由指南/共识。
+
+    指南共识与高分综述不属于 OCEBM I–V 原始证据，但打上 evidence_tag 后
+    允许进入文献速览公开流；其余无等级非原始证据仍剔除。
+    """
     kept = []
     guidelines = []
     counters = {
@@ -149,6 +154,8 @@ def processArticles(articles, cache, normalized, guidelineCachePath=GUIDELINE_CA
         "dropped_not_mg_core": 0,
         "dropped_no_evidence": 0,
         "routed_guideline_consensus": 0,
+        "tagged_guideline_consensus": 0,
+        "tagged_high_impact_review": 0,
     }
     reason_codes = {}
     for source in articles:
@@ -166,11 +173,15 @@ def processArticles(articles, cache, normalized, guidelineCachePath=GUIDELINE_CA
         if isGuidelineConsensus(article):
             guidelines.append(article)
             counters["routed_guideline_consensus"] += 1
-            continue
-        if not isSignalEligible(article):
+        counters["metrics_filled"] += int(enrichMetrics(article, cache, normalized))
+        tag = applyEvidenceTag(article)
+        if tag == "指南共识":
+            counters["tagged_guideline_consensus"] += 1
+        elif tag == "高分综述":
+            counters["tagged_high_impact_review"] += 1
+        if not (isSignalEligible(article) or tag):
             counters["dropped_no_evidence"] += 1
             continue
-        counters["metrics_filled"] += int(enrichMetrics(article, cache, normalized))
         kept.append(article)
     updateGuidelineCache(guidelineCachePath, guidelines)
     counters["mg_core_reason_codes"] = reason_codes
@@ -191,7 +202,8 @@ def main():
     print(f"   有可判断摘要: {counters['assessable']}")
     print(f"   补充研究类型/证据等级: {counters['classified']}")
     print(f"   指南/共识独立路由: {counters['routed_guideline_consensus']}")
-    print(f"   无 I–V 证据等级剔除: {counters['dropped_no_evidence']}")
+    print(f"   指南共识标签: {counters['tagged_guideline_consensus']}；高分综述标签: {counters['tagged_high_impact_review']}")
+    print(f"   无等级且非两类标签剔除: {counters['dropped_no_evidence']}")
     print(f"   补充 IF/新锐分区: {counters['metrics_filled']}")
 
 

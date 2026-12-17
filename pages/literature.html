@@ -121,7 +121,10 @@
             <label class="filter-checkbox-item"><input type="checkbox" value="III"> III</label>
             <label class="filter-checkbox-item"><input type="checkbox" value="IV"> IV</label>
             <label class="filter-checkbox-item"><input type="checkbox" value="V"> V</label>
+            <label class="filter-checkbox-item"><input type="checkbox" value="指南共识"> 指南共识（强信号）</label>
+            <label class="filter-checkbox-item"><input type="checkbox" value="高分综述"> 高分综述（中信号）</label>
           </div>
+          <div class="filter-hint">指南共识 = 强信号；高分综述 = 中信号。两者是独立证据标签，不改写 OCEBM 罗马数字等级。</div>
         </div>
 
         <div class="filter-group">
@@ -166,7 +169,7 @@
         证据等级分类说明 <span id="evidenceArrow">▸</span>
       </button>
       <div class="evidence-ref-content" id="evidenceContent">
-        <p>文献证据等级以 <strong>Oxford CEBM 2011 v2.1 官方表</strong>为准的自动筛选标签：先区分治疗/伤害、预后、诊断/监测、患病率/筛查、机制问题域，再按标题/摘要可识别的研究设计映射。罗马数字<strong>只在各自问题域内可比</strong>，不同域同为 III 级不代表证据强度相同。官方表没有对应的研究设计一律标为<strong>无等级</strong>，不强行给出罗马数字。正式引用和医学决策仍需核查原文。</p>
+        <p>文献证据等级以 <strong>Oxford CEBM 2011 v2.1 官方表</strong>为准的自动筛选标签：先区分治疗/伤害、预后、诊断/监测、患病率/筛查、机制问题域，再按标题/摘要可识别的研究设计映射。罗马数字<strong>只在各自问题域内可比</strong>，不同域同为 III 级不代表证据强度相同。官方表没有对应的研究设计一律标为<strong>无等级</strong>，不强行给出罗马数字。另设两类速览标签：<strong>指南共识</strong>（实际指南/共识文件，强信号）与<strong>高分综述</strong>（IF ≥ 10 或新锐 1 区的无等级叙述性综述，中信号），不写入罗马数字；正式引用和医学决策仍需核查原文。</p>
         <table class="evidence-table">
           <tr><th>等级</th><th>分类</th><th>说明</th></tr>
           <tr><td><strong>I</strong></td><td>Systematic Review / Meta-Analysis / ITC / Prevalence Survey (Random Sample)</td><td>随机试验系统综述 / 荟萃分析 / 间接治疗比较；预后 inception cohort 系统综述；患病率域本地当前随机抽样调查 / 普查</td></tr>
@@ -189,7 +192,7 @@
           <tr><td><strong>V</strong></td><td>Mechanism-based Reasoning</td><td>官方 L5：机制推理；不能直接外推为疗效或安全性结论</td></tr>
           <tr><td rowspan="3"><strong>无等级</strong><br>（官方表无条目）</td><td>Biomarker / Prediction Model / Genetic-Omics</td><td>biomarker 结局关联、预测模型开发与外部验证、GWAS/omics/遗传关联：OCEBM 2011 官方表没有这些设计，不给罗马数字；原始研究仍可进入信号候选（按弱信号）</td></tr>
           <tr><td>Cross-Sectional / DCE / Scale Validation / Pharmacovigilance</td><td>无法归入诊断域或患病率域的横断面（如患者偏好、DCE）、量表验证、FAERS 药物警戒：官方表无对应条目，归无等级。有诊断/患病率线索的横断面已按域归 L1/L2/L3</td></tr>
-          <tr><td>Narrative Review / Protocol / HEOR / Guideline / Consensus / Editorial / Letter / Comment / Animal / In Vitro</td><td>非原始临床证据，不属于证据等级体系；不进入证据流</td></tr>
+          <tr><td>Narrative Review / Protocol / HEOR / Guideline / Consensus / Editorial / Letter / Comment / Animal / In Vitro</td><td>非原始临床证据，不属于 OCEBM 证据等级体系。其中<strong>指南共识</strong>（实际指南/共识文件）打「指南共识」标签，固定强信号；<strong>无等级叙述性综述</strong>若期刊 IF ≥ 10 或新锐 1 区，打「高分综述」标签，固定中信号。其余无等级条目仅可浏览，不进入信号流</td></tr>
         </table>
         <p style="margin-top:0.5rem;font-size:0.8rem;color:var(--fg3);">分类结果来自规则程序自动判定，仅供快速过滤参考。「无等级」不等于低质量，只表示 OCEBM 官方表没有对应设计；自动口径与方法学限制见本报告参考文档；重要决策请核查原文。</p>
       </div>

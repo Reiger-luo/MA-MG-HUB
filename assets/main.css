@@ -4584,6 +4584,9 @@ body.pmid-modal-open { overflow: hidden; }
   border-radius: 4px; font-size: 0.75rem;
   background: rgba(37,99,235,0.08); color: var(--accent);
 }
+.badge-evidence-tag {
+  background: rgba(15,118,110,0.10); color: #0f766e;
+}
 .badge-pending {
   display: inline-block; padding: 0.15rem 0.4rem;
   border-radius: 4px; font-size: 0.75rem;
