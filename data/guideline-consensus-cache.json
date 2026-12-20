@@ -406,7 +406,8 @@
       "mg_core_reason": "explicit_mg_title",
       "journal_if": 4.3,
       "journal_quartile": "2区",
-      "signal_strength": "中"
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "42137634",
@@ -595,7 +596,8 @@
       ],
       "mg_core": true,
       "mg_core_reason": "repeated_mg_core_mentions",
-      "signal_strength": "弱"
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "41947805",
@@ -733,7 +735,8 @@
       ],
       "mg_core": true,
       "mg_core_reason": "explicit_mg_title",
-      "signal_strength": "弱"
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "40762789",
@@ -844,7 +847,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "40069719",
@@ -1074,7 +1079,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "39806659",
@@ -1177,7 +1184,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "38967883",
@@ -1318,7 +1327,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "38523419",
@@ -1388,7 +1399,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "37197966",
@@ -1425,7 +1438,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "36869326",
@@ -1517,7 +1532,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "repeated_mg_core_mentions"
+      "mg_core_reason": "repeated_mg_core_mentions",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "33597816",
@@ -1653,7 +1670,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "33144515",
@@ -1814,7 +1833,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "32247193",
@@ -1965,7 +1986,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "29121404",
@@ -2047,7 +2070,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "29050154",
@@ -2080,7 +2105,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "28138082",
@@ -2136,7 +2163,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "28138081",
@@ -2192,7 +2221,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "27358333",
@@ -2344,7 +2375,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "explicit_mg_title"
+      "mg_core_reason": "explicit_mg_title",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "24025471",
@@ -2379,7 +2412,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "repeated_mg_core_mentions"
+      "mg_core_reason": "repeated_mg_core_mentions",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "23540178",
@@ -2458,7 +2493,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "repeated_mg_core_mentions"
+      "mg_core_reason": "repeated_mg_core_mentions",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "20402760",
@@ -2555,7 +2592,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "repeated_mg_core_mentions"
+      "mg_core_reason": "repeated_mg_core_mentions",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     },
     {
       "pmid": "18796075",
@@ -2653,7 +2692,9 @@
         }
       ],
       "mg_core": true,
-      "mg_core_reason": "repeated_mg_core_mentions"
+      "mg_core_reason": "repeated_mg_core_mentions",
+      "evidence_tag": "指南共识",
+      "signal_strength": "强"
     }
   ]
 }

@@ -1,6 +1,6 @@
 window.MG_CLINICAL_TRIALS_DATA = {
   "meta": {
-    "generated_at": "2026-12-13",
+    "generated_at": "2026-12-20",
     "total_count": 495,
     "sources_order": [
       "ClinicalTrials.gov",
@@ -21,7 +21,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
     },
     {
       "title": "近 6 个月新登记",
-      "detail": "截至 2026-12-13，近 6 个月登记 48 项试验。",
+      "detail": "截至 2026-12-20，近 6 个月登记 45 项试验。",
       "tag": "近期登记"
     }
   ],
@@ -1294,7 +1294,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "readout_date": "",
           "completion_date": "",
           "sponsor": "Alexion Europe SAS/ 阿斯利康全球研发（中国）有限公司/ Alexion Pharma International Operations Limited, Alexion Athlone Manufacturing Facility (AAMF)",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=90b6ca6dbba040fbbd16eeab8e9e1b06"
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c864c6f3da344c24b941b4eb154a7c01"
         },
         {
           "registry": "ClinicalTrials.gov",
@@ -1567,7 +1567,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "study_count": 8,
       "status_summary": "招募 1 · 进行 0 · 完成 6 · 终止 1",
       "sponsors": [
-        "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operation Unlimited Company (APIOUC)/ Alexion Pharma International Operations Unlimited Company (APIOUC)",
+        "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operations Unlimited Company (APIOUC)/ Alexion Pharma International Operation Unlimited Company (APIOUC)",
         "Alexion Pharmaceuticals, Inc.",
         "Shijiazhuang People’s Hospital"
       ],
@@ -1619,7 +1619,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "start_date": "",
           "readout_date": "",
           "completion_date": "",
-          "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operation Unlimited Company (APIOUC)/ Alexion Pharma International Operations Unlimited Company (APIOUC)",
+          "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operations Unlimited Company (APIOUC)/ Alexion Pharma International Operation Unlimited Company (APIOUC)",
           "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f43c77080b3a443ab6cda3a359214095"
         },
         {
@@ -1702,36 +1702,21 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "name": "Gefurulimab (戈鲁利单抗)",
       "highest_phase_label": "Phase 3",
       "stage_number": 3,
-      "study_count": 4,
-      "status_summary": "招募 2 · 进行 2 · 完成 0",
+      "study_count": 3,
+      "status_summary": "招募 2 · 进行 1 · 完成 0",
       "sponsors": [
-        "Alexion Pharmaceuticals, Inc.",
-        "不适用/ 阿斯利康全球研发（中国）有限公司"
+        "Alexion Pharmaceuticals, Inc."
       ],
       "sources": {
-        "ChinaDrugTrials": 1,
         "ClinicalTrials.gov": 3
       },
       "key_trial": {
-        "registry": "ChinaDrugTrials",
-        "registry_id": "CTR20232711",
-        "title": "ALXN1720治疗全身型重症肌无力成人患者",
-        "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=57e2f5fffffb4b8395cbbeaf688bd1d4"
+        "registry": "ClinicalTrials.gov",
+        "registry_id": "NCT05556096",
+        "title": "Safety and Efficacy of ALXN1720 in Adults With Generalized Myasthenia Gravis",
+        "url": "https://clinicaltrials.gov/study/NCT05556096"
       },
       "trials": [
-        {
-          "registry": "ChinaDrugTrials",
-          "registry_id": "CTR20232711",
-          "title": "ALXN1720治疗全身型重症肌无力成人患者",
-          "status_label": "进行中",
-          "status_class": "active",
-          "phase_label": "Phase 3",
-          "start_date": "",
-          "readout_date": "",
-          "completion_date": "",
-          "sponsor": "不适用/ 阿斯利康全球研发（中国）有限公司",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=57e2f5fffffb4b8395cbbeaf688bd1d4"
-        },
         {
           "registry": "ClinicalTrials.gov",
           "registry_id": "NCT05556096",
@@ -1741,7 +1726,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "phase_label": "Phase 3",
           "start_date": "2022-11-21",
           "readout_date": "2025-05-27",
-          "completion_date": "2027-08-31",
+          "completion_date": "2027-06-15",
           "sponsor": "Alexion Pharmaceuticals, Inc.",
           "url": "https://clinicaltrials.gov/study/NCT05556096"
         },
@@ -2248,15 +2233,15 @@ window.MG_CLINICAL_TRIALS_DATA = {
       "name": "Telitacicept (泰它西普)",
       "highest_phase_label": "Phase 4",
       "stage_number": 4,
-      "study_count": 16,
+      "study_count": 17,
       "status_summary": "招募 6 · 进行 1 · 完成 3",
       "sponsors": [
+        "Beijing Hospital",
         "First Affiliated Hospital of Wenzhou Medical University",
-        "Huashan Hospital, Fudan University",
-        "RemeGen Co., Ltd."
+        "Huashan Hospital, Fudan University"
       ],
       "sources": {
-        "ChiCTR": 6,
+        "ChiCTR": 7,
         "ChinaDrugTrials": 3,
         "ClinicalTrials.gov": 7
       },
@@ -2344,6 +2329,19 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "completion_date": "",
           "sponsor": "The Affiliated Hospital of Xuzhou Medical University",
           "url": "https://www.chictr.org.cn/showproj.html?proj=339095"
+        },
+        {
+          "registry": "ChiCTR",
+          "registry_id": "ChiCTR2600139745",
+          "title": "An observational study on the efficacy and safety of short-term eculizumab combined with telitacicept in the treatment of refractory acetylcholine receptor antibody-positive gMG",
+          "status_label": "Pending",
+          "status_class": "other",
+          "phase_label": "Phase 4",
+          "start_date": "2026-12-17",
+          "readout_date": "",
+          "completion_date": "",
+          "sponsor": "Beijing Hospital",
+          "url": "https://www.chictr.org.cn/showproj.html?proj=360618"
         },
         {
           "registry": "ChinaDrugTrials",
@@ -2482,7 +2480,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
         "completion": "2027-02-28"
       },
       "first_registered": "2020-03-10",
-      "latest_registered": "2026-09-10",
+      "latest_registered": "2026-12-17",
       "linked_registries": [
         {
           "registry": "ChinaDrugTrials",
@@ -9365,9 +9363,9 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ClinicalTrials.gov",
       "meta": {
-        "generated_at": "2026-12-13",
+        "generated_at": "2026-12-20",
         "mode": "cache",
-        "revision": "semantic-v1:d8571b4a1c9485112bf4a46452ddddbf9f40da259bb357e60c79fbe96b94a3ef"
+        "revision": "semantic-v1:d7cefc93353f207816f25b2b276a26f4b4c9061f08dc332938ab0c80b6b43a2d"
       },
       "records": [
         {
@@ -12485,7 +12483,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "sponsor": "Alexion Pharmaceuticals, Inc.",
           "start_date": "2022-11-21",
           "readout_date": "2025-05-27",
-          "completion_date": "2027-08-31",
+          "completion_date": "2027-06-15",
           "registered_date": "2022-09-27",
           "linked_registries": []
         },
@@ -16241,10 +16239,10 @@ window.MG_CLINICAL_TRIALS_DATA = {
     {
       "source": "ChiCTR",
       "meta": {
-        "generated_at": "2026-12-06",
+        "generated_at": "2026-12-20",
         "mode": "live",
         "warning": "",
-        "revision": "semantic-v1:e495a098e053e042aa759462249968ccc677f99dcc2753682682189b927b6222"
+        "revision": "semantic-v1:17b1c6f514352902bbcbb2ea295b0dbb601a725493799af0f5f71ac276653f21"
       },
       "records": [
         {
@@ -18804,16 +18802,36 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "completion_date": "",
           "registered_date": "2026-11-13",
           "linked_registries": []
+        },
+        {
+          "registry": "ChiCTR",
+          "registry_id": "ChiCTR2600139745",
+          "title": "An observational study on the efficacy and safety of short-term eculizumab combined with telitacicept in the treatment of refractory acetylcholine receptor antibody-positive gMG",
+          "url": "https://www.chictr.org.cn/showproj.html?proj=360618",
+          "status": "Pending",
+          "status_label": "Pending",
+          "status_class": "other",
+          "drug_class": "补体抑制剂",
+          "drug_name": "",
+          "drug_names": [],
+          "indication": "重症肌无力",
+          "phase_label": "Phase 4",
+          "sponsor": "Beijing Hospital",
+          "start_date": "2026-12-17",
+          "readout_date": "",
+          "completion_date": "",
+          "registered_date": "2026-12-17",
+          "linked_registries": []
         }
       ]
     },
     {
       "source": "ChinaDrugTrials",
       "meta": {
-        "generated_at": "2026-12-13",
+        "generated_at": "2026-12-20",
         "mode": "live_crawl",
         "warning": "",
-        "revision": "semantic-v1:dbe4bbf3fb5fff962135c8e03a541995f00ac0c1208a1e9d54a37e251245507c"
+        "revision": "semantic-v1:ec4addc57f0737f6daf1a53e0c37336d342250dc389a74568dff82314eb7609d"
       },
       "records": [
         {
@@ -19236,28 +19254,6 @@ window.MG_CLINICAL_TRIALS_DATA = {
         },
         {
           "registry": "ChinaDrugTrials",
-          "registry_id": "CTR20232711",
-          "title": "ALXN1720治疗全身型重症肌无力成人患者",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=57e2f5fffffb4b8395cbbeaf688bd1d4",
-          "status": "ACTIVE_NOT_RECRUITING",
-          "status_label": "进行中",
-          "status_class": "active",
-          "drug_class": "补体抑制剂",
-          "drug_name": "ALXN1720注射液",
-          "drug_names": [
-            "Gefurulimab (戈鲁利单抗)"
-          ],
-          "indication": "重症肌无力",
-          "phase_label": "Phase 3",
-          "sponsor": "不适用/ 阿斯利康全球研发（中国）有限公司",
-          "start_date": "",
-          "readout_date": "",
-          "completion_date": "",
-          "registered_date": "2023-08-30",
-          "linked_registries": []
-        },
-        {
-          "registry": "ChinaDrugTrials",
           "registry_id": "CTR20240187",
           "title": "溴吡斯的明片人体生物等效性试验",
           "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=23e9f9cfdcda49e5aa3378e8dd7bba24",
@@ -19451,7 +19447,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           ],
           "indication": "重症肌无力",
           "phase_label": "Phase 3",
-          "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operation Unlimited Company (APIOUC)/ Alexion Pharma International Operations Unlimited Company (APIOUC)",
+          "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operations Unlimited Company (APIOUC)/ Alexion Pharma International Operation Unlimited Company (APIOUC)",
           "start_date": "",
           "readout_date": "",
           "completion_date": "",
@@ -19842,7 +19838,7 @@ window.MG_CLINICAL_TRIALS_DATA = {
           "registry": "ChinaDrugTrials",
           "registry_id": "CTR20262539",
           "title": "瑞利珠单抗在中国成人全身型重症肌无力患者中的有效性和安全性研究",
-          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=90b6ca6dbba040fbbd16eeab8e9e1b06",
+          "url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c864c6f3da344c24b941b4eb154a7c01",
           "status": "RECRUITING",
           "status_label": "招募中",
           "status_class": "recruiting",

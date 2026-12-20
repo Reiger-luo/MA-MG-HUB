@@ -3,9 +3,9 @@
   "source": "ChinaDrugTrials.org.cn",
   "source_url": "https://www.chinadrugtrials.org.cn/",
   "mode": "live_crawl",
-  "generated_at": "2026-12-13T21:01:45.576604+00:00",
+  "generated_at": "2026-12-20T21:04:52.784235+00:00",
   "query": "重症肌无力",
-  "total": 54,
+  "total": 53,
   "inputs": [
     {
       "name": "cde-live-crawl",
@@ -124,14 +124,14 @@
       "phase": "3",
       "sponsor": "Alexion Europe SAS/ 阿斯利康全球研发（中国）有限公司/ Alexion Pharma International Operations Limited, Alexion Athlone Manufacturing Facility (AAMF)",
       "registered_date": "2026-07-07",
-      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=90b6ca6dbba040fbbd16eeab8e9e1b06",
+      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c864c6f3da344c24b941b4eb154a7c01",
       "protocol_version": "方案修订案1.0",
       "protocol_version_date": "2026-08-05",
       "first_consent_date": "国内：2026-07-20；",
       "first_enrollment_date": "国内：2026-09-01；",
       "completion_date": "国内：登记人暂未填写该信息；",
       "enrollment_target": "国内: 20 ；",
-      "enrollment_actual": "国内: 10 ；"
+      "enrollment_actual": "国内: 11 ；"
     },
     {
       "registry": "ChinaDrugTrials",
@@ -502,7 +502,7 @@
       "status": "COMPLETED",
       "status_raw": "已完成",
       "phase": "3",
-      "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operation Unlimited Company (APIOUC)/ Alexion Pharma International Operations Unlimited Company (APIOUC)",
+      "sponsor": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operations Unlimited Company (APIOUC)/ Alexion Pharma International Operation Unlimited Company (APIOUC)",
       "registered_date": "2024-11-01",
       "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f43c77080b3a443ab6cda3a359214095",
       "protocol_version": "方案修订案1",
@@ -692,26 +692,6 @@
       "completion_date": "国内：2024-04-18；",
       "enrollment_target": "国内: 68 ；",
       "enrollment_actual": "国内: 68 ；"
-    },
-    {
-      "registry": "ChinaDrugTrials",
-      "registry_id": "CTR20232711",
-      "title": "ALXN1720治疗全身型重症肌无力成人患者",
-      "drug_name": "ALXN1720注射液",
-      "indication": "全身型重症肌无力",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "status_raw": "进行中 招募完成",
-      "phase": "3",
-      "sponsor": "不适用/ 阿斯利康全球研发（中国）有限公司",
-      "registered_date": "2023-08-30",
-      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=57e2f5fffffb4b8395cbbeaf688bd1d4",
-      "protocol_version": "6.0",
-      "protocol_version_date": "2026-03-05",
-      "first_consent_date": "国内：2023-10-18； 国际：2022-11-21；",
-      "first_enrollment_date": "国内：2023-11-17； 国际：2022-12-22；",
-      "completion_date": "国内：登记人暂未填写该信息； 国际：登记人暂未填写该信息；",
-      "enrollment_target": "国内: 20 ； 国际: 254 ；",
-      "enrollment_actual": "国内: 31 ； 国际: 260 ；"
     },
     {
       "registry": "ChinaDrugTrials",

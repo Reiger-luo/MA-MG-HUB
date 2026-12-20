@@ -1,73 +1,66 @@
 {
   "schema_version": "1.0",
   "source": "ChinaDrugTrials.org.cn",
-  "generated_at": "2026-12-13T21:01:45.576604+00:00",
+  "generated_at": "2026-12-20T21:04:52.784235+00:00",
   "inputs": [
     {
       "name": "cde-live-crawl",
       "sha256": ""
     }
   ],
-  "old_count": 53,
-  "new_count": 54,
-  "added_count": 1,
-  "updated_count": 1,
-  "removed_count": 0,
+  "old_count": 54,
+  "new_count": 53,
+  "added_count": 0,
+  "updated_count": 2,
+  "removed_count": 1,
   "enriched_count": 0,
-  "unchanged_count": 52,
-  "added": [
-    {
-      "registry": "ChinaDrugTrials",
-      "registry_id": "CTR20262084",
-      "title": "一项在健康参与者中评估BTL-203安全性、耐受性、药代动力学、药效学及免疫原性的I期临床研究",
-      "drug_name": "BTL-203注射液",
-      "indication": "全身型重症肌无力",
-      "status": "NOT_YET_RECRUITING",
-      "status_raw": "进行中 尚未招募",
-      "phase": "1",
-      "sponsor": "本道生物科技（杭州）有限公司",
-      "registered_date": "2026-05-29",
-      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=f929c0de611840f4b8cd019dc493edfb",
-      "protocol_version": "2.0",
-      "protocol_version_date": "2026-10-21",
-      "first_consent_date": "国内：登记人暂未填写该信息；",
-      "first_enrollment_date": "国内：登记人暂未填写该信息；",
-      "completion_date": "国内：登记人暂未填写该信息；",
-      "enrollment_target": "国内: 登记人暂未填写该信息；",
-      "enrollment_actual": "国内: 登记人暂未填写该信息；"
-    }
-  ],
+  "unchanged_count": 51,
+  "added": [],
   "updated": [
     {
-      "registry_id": "CTR20263476",
+      "registry_id": "CTR20262539",
       "changes": {
-        "status": {
-          "before": "NOT_YET_RECRUITING",
-          "after": "RECRUITING"
-        },
-        "status_raw": {
-          "before": "进行中 尚未招募",
-          "after": "进行中 招募中"
-        },
         "official_url": {
-          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=8e1f900d432b4c758c4aba40031c2f06",
-          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=307ae7779bf24549b50e1f7d68123b5d"
-        },
-        "first_consent_date": {
-          "before": "国内：登记人暂未填写该信息；",
-          "after": "国内：2026-11-17；"
-        },
-        "first_enrollment_date": {
-          "before": "国内：登记人暂未填写该信息；",
-          "after": "国内：2026-12-03；"
+          "before": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=90b6ca6dbba040fbbd16eeab8e9e1b06",
+          "after": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=c864c6f3da344c24b941b4eb154a7c01"
         },
         "enrollment_actual": {
-          "before": "国内: 登记人暂未填写该信息；",
-          "after": "国内: 1 ；"
+          "before": "国内: 10 ；",
+          "after": "国内: 11 ；"
+        }
+      }
+    },
+    {
+      "registry_id": "CTR20244003",
+      "changes": {
+        "sponsor": {
+          "before": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operation Unlimited Company (APIOUC)/ Alexion Pharma International Operations Unlimited Company (APIOUC)",
+          "after": "Alexion Europe SAS/ 阿斯利康投资（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)/ Alexion Pharma International Operations Unlimited Company (APIOUC)/ Alexion Pharma International Operation Unlimited Company (APIOUC)"
         }
       }
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "registry": "ChinaDrugTrials",
+      "registry_id": "CTR20232711",
+      "title": "ALXN1720治疗全身型重症肌无力成人患者",
+      "drug_name": "ALXN1720注射液",
+      "indication": "全身型重症肌无力",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "status_raw": "进行中 招募完成",
+      "phase": "3",
+      "sponsor": "不适用/ 阿斯利康全球研发（中国）有限公司",
+      "registered_date": "2023-08-30",
+      "official_url": "https://www.chinadrugtrials.org.cn/clinicaltrials.searchlistdetail.dhtml?id=57e2f5fffffb4b8395cbbeaf688bd1d4",
+      "protocol_version": "6.0",
+      "protocol_version_date": "2026-03-05",
+      "first_consent_date": "国内：2023-10-18； 国际：2022-11-21；",
+      "first_enrollment_date": "国内：2023-11-17； 国际：2022-12-22；",
+      "completion_date": "国内：登记人暂未填写该信息； 国际：登记人暂未填写该信息；",
+      "enrollment_target": "国内: 20 ； 国际: 254 ；",
+      "enrollment_actual": "国内: 31 ； 国际: 260 ；"
+    }
+  ],
   "enriched": []
 }
