@@ -845,6 +845,72 @@ def test_mg_expert_strength_and_type_are_bounded_by_evidence_design():
     assert descriptive_decision["decision"] == "background"
 
 
+def test_national_mg_registry_or_database_study_gets_medium_signal_floor():
+    module = load_enrichment_module()
+    registry_article = sample_article("43198016", "IV")
+    registry_article.update({
+        "title": "Identifying Factors Associated With Exacerbation and Symptom Worsening in Myasthenia Gravis: A US Retrospective Cohort Study.",
+        "abstract": (
+            "This retrospective, observational cohort study analyzed MGFAPR surveys from the "
+            "United States-based Myasthenia Gravis Foundation of America Global MG Patient Registry (MGFAPR)."
+        ),
+        "study_types": ["Single Arm"],
+        "pub_types": ["Journal Article", "Observational Study"],
+    })
+    assert module.isNationalCohortOrDatabaseStudy(registry_article)
+    assert module.expert_signal_score_floor([registry_article]) == 4
+    signal = module.normalize_signal(
+        {
+            "type": "预后与流行病学",
+            "strength": "弱",
+            "signalScore": 3,
+            "title": "美国 MG 登记队列识别自我报告加重与 MG-ADL 恶化的相关因素",
+            "refPmids": ["43198016"],
+            "talkingPoints": [],
+        },
+        1,
+        {"43198016": registry_article},
+        {},
+        FakeBuilder(),
+    )
+    assert signal["strength"] == "中"
+    assert signal["signalScore"] == 4
+
+    # 单中心登记队列、非 MG 方向的全国数据库、病例报告、综述均不能拿到该下限
+    single_center = {
+        **registry_article,
+        "pmid": "43198017",
+        "title": "Single-center myasthenia gravis registry cohort study",
+        "abstract": "We analyzed a retrospective single-center registry cohort of patients with myasthenia gravis.",
+    }
+    non_mg = {
+        **registry_article,
+        "pmid": "43198018",
+        "title": "Nationwide diabetes database cohort study",
+        "abstract": "A nationwide diabetes registry cohort study of 20,000 adults in the United States.",
+        "mesh_terms": [],
+        "keywords": [],
+    }
+    case_report = {
+        **registry_article,
+        "pmid": "43198019",
+        "title": "A national registry case report in myasthenia gravis",
+        "study_types": ["Case Report"],
+    }
+    review = {
+        **registry_article,
+        "pmid": "43198020",
+        "title": "National registry cohort evidence in myasthenia gravis: a systematic review",
+        "study_types": ["Systematic Review"],
+    }
+    assert not module.isNationalCohortOrDatabaseStudy(single_center)
+    assert not module.isNationalCohortOrDatabaseStudy(non_mg)
+    assert not module.isNationalCohortOrDatabaseStudy(case_report)
+    assert not module.isNationalCohortOrDatabaseStudy(review)
+    for article in (single_center, non_mg, case_report, review):
+        assert module.expert_signal_score_floor([article]) == 0
+
+
 def test_noncomparative_language_cannot_imply_standard_rescue_replacement_or_screening_policy():
     module = load_enrichment_module()
     single_arm = sample_article("4351", "IV")

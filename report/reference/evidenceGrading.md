@@ -41,7 +41,7 @@
 - 官方表内条目：治疗/伤害域 RCT=II、非随机对照队列=III、病例系列/病例对照/历史对照=IV；预后域 inception cohort=II、普通队列=III、低质量预后队列=IV；诊断域合格横断面（一致参考标准+盲法+前瞻/连续入组）=L2、非连续入组/参考标准不一致=L3、病例对照=IV；患病率域随机抽样调查/普查=L1、本地非随机抽样=L3；筛查域 RCT=L2；机制推理=L5。
 - 横断面/调查按问题域归位，不整体沉无等级：有诊断词走诊断域（L2/L3/L4），有患病率/调查词走患病率域（L1/L3），两者皆无（如纯 DCE、患者偏好）才归无等级。回顾性队列即使出现 prevalence 词也不判患病率。
 - 诊断准确性 L2 判定须摘要同时具备：盲法（double-blind/blinded/masked）+ 参考标准或敏感特异度线索 + 前瞻或连续入组；缺一保守 L3。此 L2 不是 RCT——诊断域 L2 不要求随机分组，SCREAM（PMID 37554174，前瞻多中心双盲、2272 例）即属此类。
-- **无等级（原始临床研究，官方表无对应设计，但保留 study_type 且可进信号证据流）**：biomarker 结局关联（Biomarker Prognostic Study）、预测模型开发与外部验证（Prediction Model Development / External Validation）、GWAS/omics/遗传关联（Genetic/Omics Association）、量表验证（Scale Validation）、普通药物警戒（Pharmacovigilance：FAERS/disproportionality/spontaneous report）、无诊断/患病率线索的横断面与 DCE/患者偏好（Cross-Sectional）。这些设计官方表均无条目，不给罗马数字；信号强度按弱处理。有诊断或患病率线索的横断面已按域归 L1/L2/L3，不在无等级内。
+- **无等级（原始临床研究，官方表无对应设计，但保留 study_type 且可进信号证据流）**：biomarker 结局关联（Biomarker Prognostic Study）、预测模型开发与外部验证（Prediction Model Development / External Validation）、GWAS/omics/遗传关联（Genetic/Omics Association）、量表验证（Scale Validation）、普通药物警戒（Pharmacovigilance：FAERS/disproportionality/spontaneous report）、无诊断/患病率线索的横断面与 DCE/患者偏好（Cross-Sectional）。这些设计官方表均无条目，不给罗马数字；信号强度按弱处理（例外：MG 关注方向内的国家级队列/登记/数据库研究，如全国医保、住院或理赔数据库分析，文献级信号强度按中等信号，见下文）。有诊断或患病率线索的横断面已按域归 L1/L2/L3，不在无等级内。
 - **无等级（非原始临床证据，不进证据流）**：narrative review、editorial、letter、comment、protocol、guideline/consensus、HEOR、animal、in vitro 等。
 - Post-marketing surveillance 只有在呈现为 non-randomized controlled cohort / follow-up 且有足够样本量（≥100，识别 `n=123`、`123 patients`、`consisted of 123 patients`）或 large-scale / nationwide / registry 信号时，升为官方伤害域 Level III；`Post-marketing Controlled Follow-up` 保留 III，普通 FAERS 等归无等级。
 - 信号准入门控 `scripts/studyClassifier.py::isSignalEligible`：有 I–V 等级，或属于上述 8 类无等级原始研究（`NO_LEVEL_ORIGINAL_TYPES`）；非原始证据不进。综述、评论、动物、体外等不进证据流，避免稀释信号。
@@ -64,6 +64,17 @@ OCEBM I–V 只表达原始研究设计层级，不为叙述性综述或指南�
 - **触发降级的规则**：病例级（`case_level`）、病例级系统综述（`case_based_review`）、V 级证据（`evidence_level_v`）、MG 亚组事件不足（`insufficient_mg_subgroup`）、无对照的单中心回顾性描述队列（`descriptive_single_center`）、体外或计算性探索（`laboratory_or_computational`）；动物证据与缺少有效风险集的死亡者比较直接 `exclude`。明确标注的安全性新信号可豁免上限。
 - **降级必须可审计**：降级时覆写 `reason`，另写 `ceilingRule`（命中的规则名）、`preCeilingDecision`、`preCeilingValueScore`、`preCeilingReason`（模型原判断）四个字段，不允许把上限理由拼接在模型原句之后，避免产出“建议纳入…按上限降为背景”的自相矛盾记录。
 - 闸门只决定信号层级归属，不改 `evidence_level`；强度与证据等级的封顶关系另见 `normalize_signal_strength`。
+
+### 信号强度下限：国家级 MG 队列与数据库研究（2026-12-23）
+
+国家级 MG 队列/数据库研究的识别统一定义在 `scripts/common/signalStrength.py::isNationalCohortOrDatabaseStudy`，由文献级 `classifySignalStrength`（近一年公开库 `signal_strength`）与周信号 `scripts/enrich-literature-narrative.py::expert_signal_score_floor` 共用：
+
+- **命中条件**：`assess_mg_core` 判定为 MG 主体；标题/摘要/研究类型显示全国性数据源（`nationwide`、`national registry/database/cohort`、`population-based`、全国性登记库或医保/住院/理赔数据库，如 MGFAPR、Medicare、NHIS、NHIRD、HCUP、MarketScan、Optum、NIS、美国 claims database 等）；设计为队列、登记、数据库、claims、真实世界或行政数据库分析。
+- **排除条件**：单中心/单机构；病例报告/病例系列、综述/荟萃分析、评论/信件、研究方案；横断面、遗传/组学、biomarker、预测模型、机制推理、药物警戒（FAERS/disproportionality）；经济评价、成本效果或 Markov 模型；动物、体外或纯计算研究。
+- **文献级**：`classifySignalStrength` 仍按「指南共识→强、高分综述→中、I/II→强、III/IV→中」优先收口；无等级或 V 级文献若命中上述国家级队列/数据库研究则判为「中」信号（如文献速览中标记为 HEOR 的美国 claims/NIS 数据库队列分析），否则维持「弱」。
+- **周信号**：`expert_signal_score_floor` 为命中文献给 `signalScore` 下限 4 并把请求强度置为「中」，最终仍由 `normalize_signal_strength` 按证据等级收口；不会改写 `evidence_level`，也不会把 III/IV 级抬成强信号。
+
+例：PMID 43198016（美国 MGFAPR 回顾性 MG 队列，IV 级）由弱信号修正为中等信号；近一年公开库中 4 篇无 OCEBM 等级的美国 claims/NIS 数据库 MG 研究（PMID 42043767、41861184、41680656、41422493）同步由弱修正为中等信号。
 
 ### 自动化局限
 

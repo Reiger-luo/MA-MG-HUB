@@ -114,3 +114,47 @@ def test_literature_filter_exposes_two_new_evidence_options():
     assert 'value="高分综述"' in html
     assert "articleEvidenceCategory" in js
     assert "article.evidence_tag" in js
+
+
+def test_national_mg_database_study_without_ocebm_level_is_medium_signal():
+    claims = {
+        "pmid": "n1",
+        "title": "Treatment Characteristics Among Patients with Myasthenia Gravis: A US Claims Database Analysis",
+        "abstract": "This retrospective cohort study used de-identified US claims data from a national database.",
+        "study_types": ["HEOR"],
+        "pub_types": ["Journal Article"],
+        "evidence_level": None,
+    }
+    single_center = {
+        **claims,
+        "pmid": "n2",
+        "title": "Single-center myasthenia gravis claims cohort",
+        "abstract": "A single-center retrospective cohort using claims data.",
+    }
+    economic = {
+        **claims,
+        "pmid": "n3",
+        "title": "Cost-effectiveness of thymectomy in myasthenia gravis using a national database",
+        "abstract": "A Markov model economic evaluation used a national database.",
+    }
+    non_mg = {
+        **claims,
+        "pmid": "n4",
+        "title": "Nationwide diabetes registry cohort study",
+        "abstract": "A nationwide diabetes registry cohort study.",
+        "study_types": ["Single Arm"],
+        "mesh_terms": [],
+        "keywords": [],
+    }
+    review = {
+        **claims,
+        "pmid": "n5",
+        "study_types": ["Review"],
+        "pub_types": ["Journal Article", "Review"],
+        "title": "Nationwide myasthenia gravis claims database cohort: a narrative review",
+    }
+    assert classifySignalStrength(claims) == "中"
+    assert classifySignalStrength(single_center) == "弱"
+    assert classifySignalStrength(economic) == "弱"
+    assert classifySignalStrength(non_mg) == "弱"
+    assert classifySignalStrength(review) == "弱"

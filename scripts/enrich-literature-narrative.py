@@ -25,6 +25,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 from common.io import atomic_write_js_global, load_js_global  # noqa: E402
+from common.signalStrength import isNationalCohortOrDatabaseStudy  # noqa: E402
 from llm_client import complete  # noqa: E402
 
 SIGNALS_PATH = PROJECT / "data" / "signals-weekly.js"
@@ -70,6 +71,7 @@ SYSTEM = """你是一名长期从事重症肌无力（myasthenia gravis, MG）�
 
 SELECTION_RULES = """纳入必须保守：
 - include 通常必须能回答一个具体且当前可讨论的 MG 临床决策问题，valueScore 必须为 3–5。优先包括比较性治疗试验、MG 为主要研究对象的大型调整队列、具有临床性能指标的前瞻性诊断研究，或未满足场景中的前瞻性干预数据。
+- 国家级（全国性）MG 队列、登记或医保/住院/理赔数据库研究（如全国性登记库、national health insurance 数据库、population-based 全国队列），只要聚焦具体 MG 临床问题、非单中心且非病例级，即使没有对照组也应按中等信号 include（valueScore 3–4、strength=中、signalScore≥4），并在 reason 中说明其全国代表性。
 - 另设“概念/战略信号”例外：只用于原本会因纯计算、机制或模型设计而进入 background 的研究。若研究提出一个具体、可证伪且可能改变 MG 药理、疾病分层、治疗监测或开发框架的新命题，可以 include；但必须 strategicNoveltyScore≥4、noveltyType 为 concept_reframing 或 pharmacology_threshold，并分别写清 conceptAdvance、clinicalImplication 和验证路径。此类信号 strength 必须为弱、signalScore 最高为3，不得写成可改变当前临床实践。前瞻性临床干预、诊断研究或调整队列若已满足常规 include 条件，仍按直接临床证据评分，不得改套概念例外而降级。
 - “新术语”本身不等于新概念。需区分既有上位分类与真正新增命题：例如沿用“补体介导疾病”这一既有总称不构成新概念；若研究以跨适应证数据挑战既有 C5 抑制浓度阈值，则新颖性来自可验证的药理阈值假说，而不是重新命名疾病。
 - background 的 valueScore 为 1–2。普通病例/小病例系列、基于病例报告的综述、小样本发现型组学或生物标志物、无比较组的单中心回顾性描述队列、纯计算/体外机制、重复已知标准治疗结论、MG 仅为很小且无法解释的亚组，默认均为 background。
@@ -814,7 +816,7 @@ def normalize_signal_strength(value: Any, articles: list[dict], signal_score: in
 
 
 def expert_signal_score_floor(articles: list[dict]) -> int:
-    """为明确的未满足临床场景和高质量比较队列提供通用价值下限。"""
+    """为明确的未满足临床场景、高质量比较队列和国家级 MG 队列/数据库研究提供通用价值下限。"""
     blob = " ".join(
         [str(article.get("title") or "") for article in articles]
         + [str(article.get("abstract") or "") for article in articles]
@@ -825,6 +827,9 @@ def expert_signal_score_floor(articles: list[dict]) -> int:
         bool(levels.intersection({"III", "IV"}))
         and any(term in blob for term in ("propensity", "nationwide", "national database", "matched control", "matched cohort"))
         and any(term in blob for term in ("control", "matched", "propensity"))
+    )
+    national_registry_or_database_study = any(
+        isNationalCohortOrDatabaseStudy(article) for article in articles
     )
     prospective_unmet_clinical_scenario = (
         "prospective" in blob
@@ -838,7 +843,12 @@ def expert_signal_score_floor(articles: list[dict]) -> int:
         and "sensitivity" in blob
         and "specificity" in blob
     )
-    return 4 if high_quality_comparative_cohort or prospective_unmet_clinical_scenario or prospective_diagnostic_performance else 0
+    return 4 if (
+        high_quality_comparative_cohort
+        or national_registry_or_database_study
+        or prospective_unmet_clinical_scenario
+        or prospective_diagnostic_performance
+    ) else 0
 
 
 def evidence_level_text(articles: list[dict]) -> str:
